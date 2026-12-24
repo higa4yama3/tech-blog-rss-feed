@@ -15,8 +15,8 @@ concurrency:
   cancel-in-progress: false
 
 env:
-  # 一時停止中は 'true'。フィード生成を止め、停止中ページだけを公開する。再開時は 'false' に戻す
-  SITE_OFFLINE: 'true'
+  # 'true' にすると一時停止。フィード生成を止め、停止中ページだけを公開する
+  SITE_OFFLINE: 'false'
 
 jobs:
   generate-feed:
