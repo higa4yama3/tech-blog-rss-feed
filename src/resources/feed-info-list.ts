@@ -67,8 +67,8 @@ export const FEED_INFO_LIST: FeedInfo[] = [
     shelf: 'papers',
   }),
   defineFeed({ label: 'joisino', url: 'https://joisino.hatenablog.com/feed', shelf: 'papers' }),
-  defineFeed({ label: 'AI-SCHOLAR', url: 'https://ai-scholar.tech/feed', shelf: 'papers', maxItemsInAggregate: 5 }),
-  defineFeed({ label: 'Import AI', url: 'https://importai.substack.com/feed', shelf: 'papers' }),
+  // importai.substack.com は GitHub Actions から 403 になるので、同じ号が載る著者のサイトから取る
+  defineFeed({ label: 'Import AI', url: 'https://jack-clark.net/feed/', shelf: 'papers' }),
   defineFeed({ label: "Lil'Log", url: 'https://lilianweng.github.io/index.xml', shelf: 'papers' }),
   defineFeed({ label: 'Ahead of AI', url: 'https://magazine.sebastianraschka.com/feed', shelf: 'papers' }),
   defineFeed({ label: 'The Gradient', url: 'https://thegradient.pub/rss/', shelf: 'papers' }),
@@ -103,12 +103,6 @@ export const FEED_INFO_LIST: FeedInfo[] = [
   defineFeed({ label: 'デジタル庁 note', url: 'https://digital-gov.note.jp/rss', shelf: 'policy', weight: 1.3 }),
   defineFeed({ label: '総務省', url: 'https://www.soumu.go.jp/news.rdf', shelf: 'policy', maxItemsInAggregate: 5 }),
   defineFeed({
-    label: '経済産業省',
-    url: 'https://www.meti.go.jp/ml_index_release_atom.xml',
-    shelf: 'policy',
-    maxItemsInAggregate: 5,
-  }),
-  defineFeed({
     label: 'e-Gov 意見募集',
     url: 'https://public-comment.e-gov.go.jp/rss/pcm_list.xml',
     shelf: 'policy',
@@ -125,7 +119,6 @@ export const FEED_INFO_LIST: FeedInfo[] = [
 
   // 遠い分野: 技術から離れた長文。反応の数では選ばない
   defineFeed({ label: '安宅和人', url: 'https://kaz-ataka.hatenablog.com/feed', shelf: 'far', weight: 1.6 }),
-  defineFeed({ label: '遅いインターネット', url: 'https://slowinternet.jp/feed/', shelf: 'far' }),
   defineFeed({ label: '落合陽一', url: 'https://note.com/ochyai/rss', shelf: 'far', maxItemsInAggregate: 3 }),
   defineFeed({ label: 'SYNODOS', url: 'https://synodos.jp/feed/', shelf: 'far', maxItemsInAggregate: 3 }),
   defineFeed({ label: '考える人', url: 'https://kangaeruhito.jp/feed', shelf: 'far', maxItemsInAggregate: 3 }),
@@ -136,7 +129,6 @@ export const FEED_INFO_LIST: FeedInfo[] = [
     shelf: 'far',
     maxItemsInAggregate: 3,
   }),
-  defineFeed({ label: '東京銭湯', url: 'https://www.1010.or.jp/feed/', shelf: 'far', maxItemsInAggregate: 2 }),
   defineFeed({
     label: 'Quanta Magazine',
     url: 'https://www.quantamagazine.org/feed/',
