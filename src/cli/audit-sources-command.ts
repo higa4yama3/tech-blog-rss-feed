@@ -25,7 +25,7 @@ const BLOG_FEEDS_PATH = path.join(dirName, '../site/blog-feeds/blog-feeds.json')
   const blogFeedByLabel = new Map(blogFeeds.map((blogFeed) => [blogFeed.label, blogFeed]));
   const now = Date.now();
 
-  const rows = FEED_INFO_LIST.filter((feedInfo) => feedInfo.tier !== 'hotentry').map((feedInfo) => {
+  const rows = FEED_INFO_LIST.map((feedInfo) => {
     const blogFeed = blogFeedByLabel.get(feedInfo.label);
     const dates = (blogFeed?.items ?? []).map((item) => new Date(item.isoDate).getTime()).filter(Number.isFinite);
     const latest = dates.length > 0 ? Math.max(...dates) : undefined;
@@ -45,7 +45,7 @@ const BLOG_FEEDS_PATH = path.join(dirName, '../site/blog-feeds/blog-feeds.json')
     .filter((row) => row.itemsLastWeek > FLOOD_ITEMS_PER_WEEK && row.feedInfo.maxItemsInAggregate === undefined)
     .sort((a, b) => b.itemsLastWeek - a.itemsLastWeek);
 
-  console.log(`ソース ${rows.length}件（はてな人気エントリーを除く）`);
+  console.log(`ソース ${rows.length}件`);
 
   console.log(`\n取得失敗 ${failed.length}件: URL 変更・移転・RSS 廃止を確認する`);
   for (const row of failed) {

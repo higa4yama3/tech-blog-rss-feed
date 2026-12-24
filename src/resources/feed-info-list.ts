@@ -1,205 +1,149 @@
-import type { ContentFormat, FeedTier } from './feed-tier';
-import type { TopicId } from './interest-profile';
+import type { ShelfId } from './interest-profile';
 
 type ValidUrl = `${'http' | 'https'}://${string}.${string}`;
 
 export interface FeedInfo {
   label: string;
   url: ValidUrl;
-  tier: FeedTier;
-  tags?: string[];
+  /** 置く棚。拍（鮮度の半減期）と取り込み期間が棚で決まる */
+  shelf: ShelfId;
+  /** ソースの重み。既定は 1。必ず読みたいソースだけ上げる */
+  weight: number;
   /** 集約時の件数上限。新しい順ではなくスコア順で残す */
   maxItemsInAggregate?: number;
-  contentFormat?: ContentFormat;
-  /** ソース全体の既定トピック。記事ごとのキーワード判定に足される */
-  topics?: TopicId[];
 }
 
-type FeedInput = {
-  label: string;
-  url: ValidUrl;
-  tier?: FeedTier;
-  tags?: string[];
-  maxItemsInAggregate?: number;
-  contentFormat?: ContentFormat;
-  topics?: TopicId[];
-};
+type FeedInput = Omit<FeedInfo, 'weight'> & { weight?: number };
 
-const defineFeed = ({
-  label,
-  url,
-  tier = 'core',
-  tags,
-  maxItemsInAggregate,
-  contentFormat,
-  topics,
-}: FeedInput): FeedInfo => ({
-  label,
-  url,
-  tier,
-  tags,
-  maxItemsInAggregate,
-  contentFormat,
-  topics,
-});
+const defineFeed = ({ weight = 1, ...rest }: FeedInput): FeedInfo => ({ ...rest, weight });
 
 /**
- * フィード情報一覧。アルファベット順
+ * フィード情報一覧。棚ごとに並べる
  * ラベルが被るとバリデーションエラーになるので別のラベルを設定してください
  */
 // prettier-ignore
 export const FEED_INFO_LIST: FeedInfo[] = [
-  defineFeed({ label: 'ABEJA', url: 'https://tech-blog.abeja.asia/feed' }),
-  defineFeed({ label: 'AI Shift', url: 'https://zenn.dev/p/aishift/feed' }),
-  defineFeed({ label: 'BASE', url: 'https://devblog.thebase.in/feed' }),
-  defineFeed({ label: 'CAMPFIRE', url: 'https://note.com/campfire_dev/rss' }),
-  defineFeed({ label: 'CyberAgent', url: 'https://developers.cyberagent.co.jp/blog/feed/' }),
-  defineFeed({ label: 'DeNA', url: 'https://engineering.dena.com/blog/index.xml' }),
-  defineFeed({ label: 'DMM', url: 'https://developersblog.dmm.com/feed' }),
-  defineFeed({ label: 'freee', url: 'https://developers.freee.co.jp/feed' }),
-  defineFeed({ label: 'Findy', url: 'https://tech.findy.co.jp/feed' }),
-  defineFeed({ label: 'g-gen', url: 'https://blog.g-gen.co.jp/feed' }),
+  // セキュリティ: 注意喚起（一次情報）と、手口を分析する書き手
+  defineFeed({ label: 'JPCERT/CC', url: 'https://www.jpcert.or.jp/rss/jpcert.rdf', shelf: 'security' }),
+  defineFeed({ label: 'JPCERT/CC Eyes', url: 'https://blogs.jpcert.or.jp/ja/atom.xml', shelf: 'security' }),
   defineFeed({
-    label: 'GIGAZINE',
-    url: 'https://gigazine.net/news/rss_2.0/',
-    tier: 'media',
-    maxItemsInAggregate: 3,
+    label: 'IPA 重要なセキュリティ情報',
+    url: 'https://www.ipa.go.jp/security/alert-rss.rdf',
+    shelf: 'security',
   }),
-  defineFeed({ label: 'Google', url: 'https://developers-jp.googleblog.com/atom.xml' }),
-  defineFeed({ label: 'Happy Elements', url: 'https://zenn.dev/p/happy_elements/feed', tier: 'optional' }),
-  defineFeed({ label: 'Hacker News', url: 'https://hnrss.org/frontpage', tier: 'signal', tags: ['news'] }),
-  defineFeed({ label: 'IIJ', url: 'https://eng-blog.iij.ad.jp/feed' }),
+  defineFeed({ label: 'piyolog', url: 'https://piyolog.hatenadiary.jp/feed', shelf: 'security' }),
+  defineFeed({ label: 'GMO Flatt Security', url: 'https://blog.flatt.tech/feed', shelf: 'security' }),
+  defineFeed({ label: '徳丸浩の日記', url: 'https://blog.tokumaru.org/feeds/posts/default', shelf: 'security' }),
+  defineFeed({ label: 'Krebs on Security', url: 'https://krebsonsecurity.com/feed/', shelf: 'security' }),
+  defineFeed({ label: 'Schneier on Security', url: 'https://www.schneier.com/feed/atom/', shelf: 'security' }),
   defineFeed({
-    label: 'iDID',
-    url: 'https://idid.team/feed/',
-    tier: 'curated',
-    tags: ['design', 'curated'],
-    topics: ['frontend'],
+    label: 'Google Project Zero',
+    url: 'https://googleprojectzero.blogspot.com/feeds/posts/default',
+    shelf: 'security',
   }),
   defineFeed({
-    label: 'ITmedia NEWS',
-    url: 'https://rss.itmedia.co.jp/rss/2.0/news_bursts.xml',
-    tier: 'signal',
-    tags: ['news'],
-    maxItemsInAggregate: 8,
+    label: 'Google Security Blog',
+    url: 'https://security.googleblog.com/feeds/posts/default',
+    shelf: 'security',
   }),
-  defineFeed({ label: 'LINEヤフー', url: 'https://techblog.lycorp.co.jp/ja/feed/index.xml' }),
-  defineFeed({ label: 'LayerX', url: 'https://tech.layerx.co.jp/feed' }),
-  defineFeed({ label: 'Mackerel', url: 'https://mackerel.io/ja/blog/feed' }),
-  defineFeed({ label: 'NTT ドコモ', url: 'https://nttdocomo-developers.jp/feed' }),
-  defineFeed({ label: 'NTTコミュニケーションズ', url: 'https://engineers.ntt.com/feed' }),
-  defineFeed({ label: 'Qiita', url: 'https://zine.qiita.com/feed/', tier: 'media', maxItemsInAggregate: 5 }),
-  defineFeed({ label: 'Sansan', url: 'https://buildersbox.corp-sansan.com/feed' }),
-  defineFeed({ label: 'SEGA', url: 'https://techblog.sega.jp/feed' }),
-  defineFeed({ label: 'SmartHR', url: 'https://tech.smarthr.jp/feed' }),
-  defineFeed({ label: 'Speee', url: 'https://tech.speee.jp/feed' }),
-  defineFeed({ label: 'TechRacho', url: 'https://techracho.bpsinc.jp/feed' }),
-  defineFeed({ label: 'Ubie', url: 'https://zenn.dev/p/ubie_dev/feed', tier: 'optional' }),
-  defineFeed({ label: 'ZOZO', url: 'https://techblog.zozo.com/feed' }),
+  defineFeed({ label: 'PortSwigger Research', url: 'https://portswigger.net/research/rss', shelf: 'security' }),
+  defineFeed({ label: 'Trail of Bits', url: 'https://blog.trailofbits.com/feed/', shelf: 'security' }),
   defineFeed({
-    label: 'Anthropic News',
-    url: 'https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_news.xml',
-    tier: 'research',
-    tags: ['ai', 'research'],
-    contentFormat: 'longread',
-    topics: ['ai'],
+    label: 'Simon Willison (security)',
+    url: 'https://simonwillison.net/tags/security.atom',
+    shelf: 'security',
+  }),
+
+  // 論文・研究: arXiv をそのまま取ると1日数百本になるので、人か反応で絞られた経路だけ入れる
+  defineFeed({
+    label: 'arXiv (HN 100pt+)',
+    url: 'https://hnrss.org/newest?q=arxiv.org&points=100',
+    shelf: 'papers',
+    maxItemsInAggregate: 5,
   }),
   defineFeed({
     label: 'Anthropic Research',
     url: 'https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_research.xml',
-    tier: 'research',
-    tags: ['ai', 'research'],
-    contentFormat: 'longread',
-    topics: ['ai'],
+    shelf: 'papers',
   }),
+  defineFeed({ label: 'joisino', url: 'https://joisino.hatenablog.com/feed', shelf: 'papers' }),
+  // importai.substack.com は GitHub Actions から 403 になるので、同じ号が載る著者のサイトから取る
+  defineFeed({ label: 'Import AI', url: 'https://jack-clark.net/feed/', shelf: 'papers' }),
+  defineFeed({ label: "Lil'Log", url: 'https://lilianweng.github.io/index.xml', shelf: 'papers' }),
+  defineFeed({ label: 'Ahead of AI', url: 'https://magazine.sebastianraschka.com/feed', shelf: 'papers' }),
+  defineFeed({ label: 'BAIR', url: 'https://bair.berkeley.edu/blog/feed.xml', shelf: 'papers' }),
   defineFeed({
-    label: 'はてな IT人気',
-    url: 'https://b.hatena.ne.jp/hotentry/it.rss',
-    tier: 'hotentry',
-    tags: ['hatena'],
-  }),
-  defineFeed({ label: 'joisino', url: 'https://joisino.hatenablog.com/feed' }),
-  defineFeed({ label: 'note', url: 'https://engineerteam.note.jp/m/m70da42dac8cf/rss' }),
-  defineFeed({ label: 'pixiv', url: 'https://zenn.dev/p/pixiv/feed', tier: 'optional' }),
-  defineFeed({
-    label: 'PhotoshopVIP',
-    url: 'https://photoshopvip.net/feed',
-    tier: 'media',
-    maxItemsInAggregate: 3,
-    topics: ['frontend'],
-  }),
-  defineFeed({
-    label: 'Webクリエイターボックス',
-    url: 'https://www.webcreatorbox.com/feed/',
-    tier: 'media',
-    maxItemsInAggregate: 3,
-    topics: ['frontend'],
-  }),
-  defineFeed({ label: 'アカツキ', url: 'https://hackerslab.aktsk.jp/feed' }),
-  defineFeed({ label: 'カカクコム', url: 'https://kakaku-techblog.com/feed' }),
-  defineFeed({ label: 'クックパッド', url: 'https://techlife.cookpad.com/feed' }),
-  defineFeed({
-    label: 'シネマトゥデイ',
-    url: 'https://feeds.cinematoday.jp/cinematoday_update',
-    tier: 'optional',
-    // 週45件前後出るので、はてブと関心スコアの上位だけ残す
-    maxItemsInAggregate: 8,
-    topics: ['culture'],
-  }),
-  defineFeed({ label: 'コロプラ', url: 'https://blog.colopl.dev/feed' }),
-  defineFeed({
-    label: 'コリス',
-    url: 'https://coliss.com/feed',
-    tier: 'media',
-    maxItemsInAggregate: 3,
-    topics: ['frontend'],
-  }),
-  defineFeed({ label: 'さくら', url: 'https://knowledge.sakura.ad.jp/feed/' }),
-  defineFeed({ label: 'ドワンゴ', url: 'https://dwango.github.io/index.xml' }),
-  defineFeed({
-    label: 'ナゾロジー',
-    url: 'https://nazology.kusuguru.co.jp/feed/',
-    tier: 'media',
-    maxItemsInAggregate: 3,
-    topics: ['science'],
-  }),
-  defineFeed({ label: 'フューチャー', url: 'https://future-architect.github.io/atom.xml' }),
-  defineFeed({ label: '富士通研究所', url: 'https://blog.fltech.dev/feed' }),
-  defineFeed({ label: '松尾研究所', url: 'https://zenn.dev/p/mkj/feed', tier: 'optional' }),
-  defineFeed({ label: '松田軽太のブロぐる', url: 'https://www.matudakta.com/feed' }),
-  defineFeed({
-    label: '楽天コマース',
-    url: 'https://commerce-engineer.rakuten.careers/feed/category/%E3%83%86%E3%83%83%E3%82%AF',
-  }),
-  defineFeed({
-    label: '窓の杜',
-    url: 'https://forest.watch.impress.co.jp/data/rss/1.0/wf/feed.rdf',
-    tier: 'media',
+    label: 'Google Research',
+    url: 'https://research.google/blog/rss/',
+    shelf: 'papers',
     maxItemsInAggregate: 5,
   }),
   defineFeed({
-    label: '日経ビジネス',
-    url: 'https://business.nikkei.com/rss/sns/nb.rdf',
-    tier: 'media',
+    label: 'Google DeepMind',
+    url: 'https://deepmind.google/blog/rss.xml',
+    shelf: 'papers',
     maxItemsInAggregate: 5,
-    topics: ['business'],
   }),
-  defineFeed({ label: '日本仮想化技術', url: 'https://tech.virtualtech.jp/feed' }),
-  defineFeed({ label: 'ミツカリ', url: 'https://tech-blog.mitsucari.com/feed' }),
-  defineFeed({ label: 'メドピア', url: 'https://tech.medpeer.co.jp/feed' }),
-  defineFeed({ label: 'トレタ', url: 'https://tech.toreta.in/feed' }),
-  defineFeed({ label: '弁護士ドットコム', url: 'https://creators.bengo4.com/feed' }),
-  defineFeed({ label: 'ユニファ', url: 'https://tech.unifa-e.com/feed' }),
-  defineFeed({ label: 'ラクス', url: 'https://tech-blog.rakus.co.jp/feed' }),
-  defineFeed({ label: 'エムスリー', url: 'https://www.m3tech.blog/feed' }),
-  defineFeed({ label: 'はてな', url: 'https://developer.hatenastaff.com/feed' }),
   defineFeed({
-    label: '安宅和人（はてなブログ）',
-    url: 'https://kaz-ataka.hatenablog.com/feed',
-    tier: 'essential',
-    tags: ['essay'],
-    contentFormat: 'longread',
+    label: 'Alignment Forum',
+    url: 'https://www.alignmentforum.org/feed.xml',
+    shelf: 'papers',
+    maxItemsInAggregate: 5,
   }),
-];
 
-export const FEED_INFO_BY_LABEL = new Map(FEED_INFO_LIST.map((feedInfo) => [feedInfo.label, feedInfo]));
+  // 行政・政策: 発表より、意見募集・報告書・検討会の資料を拾いたい
+  defineFeed({
+    label: 'デジタル庁',
+    url: 'https://www.digital.go.jp/rss/news.xml',
+    shelf: 'policy',
+    weight: 1.3,
+    maxItemsInAggregate: 15,
+  }),
+  defineFeed({ label: 'デジタル庁 note', url: 'https://digital-gov.note.jp/rss', shelf: 'policy', weight: 1.3 }),
+  defineFeed({ label: '総務省', url: 'https://www.soumu.go.jp/news.rdf', shelf: 'policy', maxItemsInAggregate: 5 }),
+  defineFeed({
+    label: 'e-Gov 意見募集',
+    url: 'https://public-comment.e-gov.go.jp/rss/pcm_list.xml',
+    shelf: 'policy',
+    maxItemsInAggregate: 5,
+  }),
+  defineFeed({
+    label: 'RIETI',
+    url: 'https://www.rieti.go.jp/jp/rss/index.rdf',
+    shelf: 'policy',
+    maxItemsInAggregate: 5,
+  }),
+  defineFeed({ label: 'NISTEP', url: 'https://www.nistep.go.jp/feed', shelf: 'policy' }),
+  defineFeed({ label: 'GDS (UK)', url: 'https://gds.blog.gov.uk/feed/', shelf: 'policy' }),
+
+  // 遠い分野: 技術から離れた長文。反応の数では選ばない
+  defineFeed({ label: '安宅和人', url: 'https://kaz-ataka.hatenablog.com/feed', shelf: 'far', weight: 1.6 }),
+  defineFeed({ label: '落合陽一', url: 'https://note.com/ochyai/rss', shelf: 'far', maxItemsInAggregate: 3 }),
+  defineFeed({ label: '考える人', url: 'https://kangaeruhito.jp/feed', shelf: 'far', maxItemsInAggregate: 3 }),
+  defineFeed({ label: 'academist Journal', url: 'https://academist-cf.com/journal/?feed=rss2', shelf: 'far' }),
+  defineFeed({
+    label: 'デイリーポータルZ',
+    url: 'https://dailyportalz.jp/feed/headline',
+    shelf: 'far',
+    maxItemsInAggregate: 3,
+  }),
+  defineFeed({ label: '東京銭湯', url: 'https://www.1010.or.jp/feed/', shelf: 'far', maxItemsInAggregate: 2 }),
+  defineFeed({
+    label: 'Quanta Magazine',
+    url: 'https://www.quantamagazine.org/feed/',
+    shelf: 'far',
+    maxItemsInAggregate: 5,
+  }),
+  defineFeed({ label: 'Aeon', url: 'https://aeon.co/feed.rss', shelf: 'far', maxItemsInAggregate: 5 }),
+  defineFeed({ label: 'Nautilus', url: 'https://nautil.us/feed/', shelf: 'far', maxItemsInAggregate: 3 }),
+  defineFeed({
+    label: 'The Marginalian',
+    url: 'https://www.themarginalian.org/feed/',
+    shelf: 'far',
+    maxItemsInAggregate: 3,
+  }),
+  defineFeed({ label: 'Public Domain Review', url: 'https://publicdomainreview.org/rss.xml', shelf: 'far' }),
+  defineFeed({ label: 'Low-tech Magazine', url: 'https://solar.lowtechmagazine.com/posts/index.xml', shelf: 'far' }),
+  defineFeed({ label: 'Construction Physics', url: 'https://www.construction-physics.com/feed', shelf: 'far' }),
+  defineFeed({ label: 'Works in Progress', url: 'https://www.worksinprogress.news/feed', shelf: 'far' }),
+];

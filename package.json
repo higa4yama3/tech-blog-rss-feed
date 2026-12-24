@@ -1,6 +1,6 @@
 {
   "name": "tech-blog-rss-feed",
-  "description": "企業のテックブログの更新をまとめたRSSフィードを配信",
+  "description": "セキュリティ・論文・行政・遠い分野を、拍の違う4つの棚で読むRSSフィードを配信",
   "version": "1.0.0",
   "main": "",
   "scripts": {

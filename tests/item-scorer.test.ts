@@ -1,10 +1,10 @@
 import dayjs from 'dayjs';
 import { describe, expect, it } from 'vitest';
 import type { EnrichedFeedItem } from '../src/feed/enriched-feed-item';
-import { classifyTopics, formatPickReason, scoreItem } from '../src/feed/item-scorer';
-import { FRESHNESS_HALF_LIFE_HOURS } from '../src/resources/interest-profile';
+import { formatPickReason, scoreItem } from '../src/feed/item-scorer';
+import { SHELF_BY_ID } from '../src/resources/interest-profile';
 
-const now = dayjs('2026-10-02T12:00:00Z');
+const now = dayjs('2026-12-24T12:00:00Z');
 
 const createItem = (overrides: Partial<EnrichedFeedItem> = {}): EnrichedFeedItem => ({
   title: '記事',
@@ -13,119 +13,118 @@ const createItem = (overrides: Partial<EnrichedFeedItem> = {}): EnrichedFeedItem
   blogTitle: 'Example Blog',
   blogLink: 'https://example.com/',
   categories: [],
-  sourceTier: 'core',
+  shelf: 'security',
   sourceLabel: 'Example',
-  sourceTags: [],
-  sourceTopics: [],
-  contentFormat: 'default',
+  sourceWeight: 1,
   ...overrides,
 });
 
-describe('classifyTopics', () => {
-  it('タイトルのキーワードでトピックを決める', () => {
-    expect(classifyTopics(createItem({ title: 'Kubernetesの「境界」と「粒度」を引き直す' }))).toEqual(['engineering']);
-    expect(classifyTopics(createItem({ title: '生成AIでレビューを自動化する' }))).toEqual(['ai']);
+describe('scoreItem', () => {
+  it('手口の分析は、同条件の素の記事より上', () => {
+    const plain = scoreItem(createItem({ title: '注意喚起' }), { now });
+    const analysis = scoreItem(createItem({ title: '不正アクセスによる情報流出についてまとめてみた' }), { now });
+    expect(analysis.score).toBeGreaterThan(plain.score);
+    expect(analysis.signals).toEqual(['手口の分析']);
+  });
+
+  it('事件を扱う記事を減点しない', () => {
+    const incident = scoreItem(createItem({ title: '不正アクセスで顧客情報が漏えい' }), { now });
+    expect(incident.penalties).toEqual([]);
+  });
+
+  it('棚を限った手がかりは、ほかの棚では効かない', () => {
+    const title = '利用実態の調査';
+    expect(scoreItem(createItem({ shelf: 'security', title }), { now }).signals).toEqual(['手口の分析']);
+    expect(scoreItem(createItem({ shelf: 'far', title }), { now }).signals).toEqual([]);
+  });
+
+  it('古くならない遠い分野では「作ってみた」を加点しない', () => {
+    const title = 'パイの実キーマカレーなどを作ってみた';
+    expect(scoreItem(createItem({ shelf: 'far', title }), { now }).signals).toEqual([]);
+    expect(scoreItem(createItem({ shelf: 'papers', title }), { now }).signals).toEqual(['作って確かめた']);
+  });
+
+  it('省庁の「開催しました」は政策の棚では減点せず、ほかの棚では減点する', () => {
+    const title = 'データ戦略ワーキンググループ（第3回）を開催しました';
+    const policy = scoreItem(createItem({ shelf: 'policy', title }), { now });
+    expect(policy.penalties).toEqual([]);
+    expect(policy.signals).toEqual(['検討の過程', 'デジタル・産業政策']);
+
+    const papers = scoreItem(createItem({ shelf: 'papers', title }), { now });
+    expect(papers.penalties).toEqual(['イベント告知・参加記']);
+  });
+
+  it('人事や定例の更新は減点され、理由が penalties に残る', () => {
+    expect(scoreItem(createItem({ shelf: 'policy', title: '人事異動（12月24日付）' }), { now }).penalties).toEqual([
+      '人事・式典・調達',
+    ]);
+    expect(
+      scoreItem(createItem({ shelf: 'security', title: 'Weekly Report 2026-12-23号' }), { now }).penalties,
+    ).toEqual(['定例の更新']);
+    expect(
+      scoreItem(createItem({ shelf: 'papers', title: 'Our new model is now available in 40 countries' }), { now })
+        .penalties,
+    ).toEqual(['製品発表']);
   });
 
   it('略語が英単語の一部に当たらない', () => {
-    expect(classifyTopics(createItem({ title: 'Rails の email 送信を見直す' }))).not.toContain('ai');
-    expect(classifyTopics(createItem({ title: 'Linux カーネルの話' }))).not.toContain('frontend');
+    const result = scoreItem(createItem({ shelf: 'security', title: 'Rails の email 送信を見直す' }), { now });
+    expect(result.signals).not.toContain('AI の攻撃面');
   });
 
-  it('一般ニュースの言い回しを技術トピックと取り違えない', () => {
-    expect(classifyTopics(createItem({ title: '「Androidのマイナンバーカード」提供へ　物理カードなしでも' }))).toEqual(
-      [],
+  it('ソースの重みを掛ける', () => {
+    const base = scoreItem(createItem({ sourceWeight: 1 }), { now });
+    const weighted = scoreItem(createItem({ sourceWeight: 1.6 }), { now });
+    expect(weighted.score).toBeCloseTo(base.score * 1.6, 3);
+  });
+
+  it('棚の半減期でスコアが半分になる', () => {
+    for (const shelf of ['security', 'papers', 'policy'] as const) {
+      const halfLifeHours = SHELF_BY_ID.get(shelf)?.halfLifeHours ?? 0;
+      const fresh = scoreItem(createItem({ shelf }), { now });
+      const old = scoreItem(createItem({ shelf, isoDate: now.subtract(halfLifeHours, 'hour').toISOString() }), { now });
+      expect(old.score).toBeCloseTo(fresh.score / 2, 2);
+    }
+  });
+
+  it('同じ2日前でも、セキュリティは沈み、論文はほぼ沈まない', () => {
+    const isoDate = now.subtract(2, 'day').toISOString();
+    const security = scoreItem(createItem({ shelf: 'security', isoDate }), { now });
+    const papers = scoreItem(createItem({ shelf: 'papers', isoDate }), { now });
+    expect(security.score).toBeLessThan(0.1);
+    expect(papers.score).toBeGreaterThan(0.9);
+  });
+
+  it('遠い分野は古くならない', () => {
+    const fresh = scoreItem(createItem({ shelf: 'far' }), { now });
+    const old = scoreItem(createItem({ shelf: 'far', isoDate: now.subtract(29, 'day').toISOString() }), { now });
+    expect(old.score).toBe(fresh.score);
+  });
+
+  it('半減期を渡すと棚の半減期より優先する', () => {
+    const item = createItem({ shelf: 'papers', isoDate: now.subtract(24, 'hour').toISOString() });
+    expect(scoreItem(item, { now, halfLifeHours: 24 }).score).toBeCloseTo(0.5, 2);
+  });
+
+  it('加点は上限で頭打ち', () => {
+    const result = scoreItem(
+      createItem({
+        shelf: 'policy',
+        title: 'AI事業者ガイドライン（案）の意見募集。実証の調査結果と検討会の議事録を公開',
+      }),
+      { now },
     );
-    expect(classifyTopics(createItem({ title: '最新の車21台をテストした結果' }))).not.toContain('org');
-  });
-
-  it('ソースの既定トピックを足し、その場合は本文を見ない', () => {
-    const item = createItem({
-      title: 'トム・クルーズ来日',
-      sourceTopics: ['culture'],
-      contentSnippet: 'Kubernetes の設計について',
-    });
-    expect(classifyTopics(item)).toEqual(['culture']);
-  });
-
-  it('ニュース系はタイトルだけで判定する', () => {
-    const item = createItem({ sourceTier: 'signal', title: '自動運転バスを運行', contentSnippet: 'Kubernetes の設計' });
-    expect(classifyTopics(item)).toEqual([]);
-  });
-
-  it('タイトルで決まらないときは本文の冒頭を見る', () => {
-    expect(classifyTopics(createItem({ title: '今週やったこと', contentSnippet: 'LLM の評価基盤を作った' }))).toEqual([
-      'ai',
-    ]);
+    expect(result.signals.length).toBeGreaterThanOrEqual(4);
+    expect(result.score).toBe(4);
   });
 });
 
-describe('scoreItem', () => {
-  it('作った・数字のある記事は、同条件の素の記事より上', () => {
-    const plain = scoreItem(createItem({ title: '社内ツールについて' }), new Map(), { now });
-    const exciting = scoreItem(createItem({ title: '12GB VRAMで125Bモデルを動かすツールを作った' }), new Map(), {
-      now,
-    });
-    expect(exciting.score).toBeGreaterThan(plain.score);
-    expect(exciting.signals).toEqual(expect.arrayContaining(['作ってみた', '数字のインパクト']));
+describe('formatPickReason', () => {
+  it('加点の根拠を3つまで並べる', () => {
+    expect(formatPickReason({ score: 1, signals: ['a', 'b', 'c', 'd'], penalties: [] })).toBe('a · b · c');
   });
 
-  it('参加記・採用・事件は減点され、理由が penalties に残る', () => {
-    const report = scoreItem(createItem({ title: 'iOSDC Japan 2026参加レポート' }), new Map(), { now });
-    const plain = scoreItem(createItem({ title: 'iOSDC Japan 2026' }), new Map(), { now });
-    expect(report.score).toBeLessThan(plain.score);
-    expect(report.penalties).toEqual(['イベント告知・参加記']);
-
-    const incident = scoreItem(createItem({ title: '不正アクセスで顧客情報流出か' }), new Map(), { now });
-    expect(incident.penalties).toContain('事件・事故');
-  });
-
-  it('技術が主題のインターンレポートは採用扱いしない', () => {
-    const result = scoreItem(
-      createItem({ title: 'Kafkaアラートの初動調査を支援するAI Alert Watcherの開発（インターンレポート）' }),
-      new Map(),
-      { now },
-    );
-    expect(result.penalties).toEqual([]);
-  });
-
-  it('はてブ数は効くが、数百件でも作った系の加点を桁違いに上回らない', () => {
-    const popular = createItem({ title: 'ニュース' });
-    const popularScore = scoreItem(popular, new Map([[popular.link, 300]]), { now });
-    const built = scoreItem(createItem({ title: '自作キーボードを作った。描画が10倍速くなった' }), new Map(), { now });
-    expect(popularScore.signals).toEqual(['はてブ300']);
-    expect(popularScore.score / built.score).toBeLessThan(2);
-  });
-
-  it('半減期でスコアが半分になる', () => {
-    const fresh = scoreItem(createItem({ isoDate: now.toISOString() }), new Map(), { now });
-    const old = scoreItem(
-      createItem({ isoDate: now.subtract(FRESHNESS_HALF_LIFE_HOURS, 'hour').toISOString() }),
-      new Map(),
-      { now },
-    );
-    expect(old.score).toBeCloseTo(fresh.score / 2, 2);
-  });
-
-  it('カルチャーは同条件の技術記事より下', () => {
-    const tech = scoreItem(createItem({ title: 'AIの話' }), new Map(), { now });
-    const culture = scoreItem(createItem({ title: '映画の話' }), new Map(), { now });
-    expect(culture.score).toBeLessThan(tech.score);
-  });
-
-  it('HN のポイントを理由に出す', () => {
-    const result = scoreItem(
-      createItem({ sourceTier: 'signal', title: 'Show HN: a tiny database', hnPoints: 183 }),
-      new Map(),
-      {
-        now,
-      },
-    );
-    expect(formatPickReason(result)).toBe('HN 183pt · 作ってみた');
-  });
-
-  it('加点がないときはトピック名を理由に使う', () => {
-    const result = scoreItem(createItem({ title: 'Terraform の運用' }), new Map(), { now });
-    expect(formatPickReason(result)).toBe('設計・SRE・基盤');
+  it('加点がなければ空', () => {
+    expect(formatPickReason({ score: 1, signals: [], penalties: [] })).toBe('');
   });
 });

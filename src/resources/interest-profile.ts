@@ -1,21 +1,25 @@
-import type { FeedTier } from './feed-tier';
-
 /**
  * 関心プロファイル。「何を読みたい記事とみなすか」の定義
  *
- * 並べ替えの軸は「読んで高揚する記事か」（作った・動かした・速くなった・発見した）。
- * トピックは並べ替えではなく棚（ナビゲーション）に使い、重みは沈めたいものだけ下げる。
+ * 棚（shelf）は記事の拍で分ける。注意喚起は数時間、論文は数週間、政策は数か月で古くなるので、
+ * 鮮度の半減期を棚ごとに持つ。棚はソースで決まり、記事ごとのキーワード判定はしない。
+ * 並べ替えに、はてブ・HN の反応は使わない。皆が読んだ記事を上げると、反応の付かない論文や行政文書が沈む。
  * 数値はすべて仮置き。出力を見て違和感があればここを直す
  */
 
-export type TopicId = 'ai' | 'engineering' | 'frontend' | 'org' | 'security' | 'science' | 'business' | 'culture';
+export type ShelfId = 'security' | 'papers' | 'policy' | 'far';
 
-export interface TopicDefinition {
-  id: TopicId;
+export interface ShelfDefinition {
+  id: ShelfId;
   label: string;
-  /** スコアに掛ける倍率。複数トピックに当たった場合は最大値を使う */
-  weight: number;
-  keywords: RegExp;
+  /** 棚の説明。トップと棚ページに出す */
+  note: string;
+  /** 棚の中での鮮度の半減期（時間）。Infinity は古くならない */
+  halfLifeHours: number;
+  /** ソースから取り込む期間（時間） */
+  aggregateHours: number;
+  /** 今日の一本の候補にする期間（時間）。この間に新着がなければ、その日の枠は空ける */
+  pickWindowHours: number;
 }
 
 export interface SignalPattern {
@@ -23,164 +27,200 @@ export interface SignalPattern {
   pattern: RegExp;
   /** 加点はプラス、減点はマイナス */
   points: number;
+  /** 効かせる棚。省くと全棚 */
+  shelves?: ShelfId[];
 }
 
+const HOURS_PER_DAY = 24;
+
 // 表示順も兼ねる
-export const TOPICS: TopicDefinition[] = [
-  {
-    id: 'ai',
-    label: 'AI・LLM',
-    weight: 1,
-    keywords:
-      /\bAI\b|\bLLMs?\b|生成AI|機械学習|深層学習|ディープラーニング|ニューラル|エージェント|\b[Aa]gents?\b|\bRAG\b|\bMCP\b|プロンプト|\b[Pp]rompt|Claude|Anthropic|\bGPT|OpenAI|Gemini|Copilot|Codex|[Ee]mbedding|ファインチューニング|Fine-?tun|fine-?tun|推論|[Tt]ransformer|拡散モデル|\bVLM|音声認識|画像生成|PLaMo|Llama|Qwen|DeepSeek/,
-  },
-  {
-    id: 'engineering',
-    label: '設計・SRE・基盤',
-    weight: 1,
-    keywords:
-      /設計|アーキテクチャ|[Aa]rchitecture|Kubernetes|\bk8s\b|\bGKE\b|\bEKS\b|\bAWS\b|\bGCP\b|Google Cloud|Azure|Terraform|\bSRE\b|オブザーバビリティ|[Oo]bservability|監視|アラート|障害|インシデント|パフォーマンス|高速化|性能|データベース|[Dd]atabase|Postgre|MySQL|SQLite|Redis|BigQuery|Snowflake|データ基盤|マイクロサービス|モノリス|リアーキテクチャ|リプレイス|(システム|基盤|DB|データベース|クラウド|インフラ|サーバー?)(の|を|へ)?移行|移行(プロジェクト|戦略)|マイグレーション|インフラ|ネットワーク|Linux|コンテナ|Docker|CI\/CD|GitHub Actions|\bRust\b|Go言語|Golang|コンパイラ|[Cc]ompiler|[Kk]ernel|分散/,
-  },
-  {
-    id: 'frontend',
-    label: 'フロントエンド・デザイン',
-    weight: 1,
-    keywords:
-      /\bCSS|\bHTML|JavaScript|TypeScript|\bReact\b|Next\.js|\bVue\b|Svelte|フロントエンド|[Ff]rontend|\bUI\b|\bUX\b|デザイン|[Dd]esign|Figma|アクセシビリティ|\ba11y\b|アニメーション|フォント|ブラウザ|Web\s?API|\bSwift\b|Kotlin|Flutter|Jetpack Compose|SwiftUI/,
-  },
-  {
-    id: 'org',
-    label: '組織・マネジメント・QA',
-    weight: 1,
-    keywords:
-      /マネジメント|マネージャー|\bEM\b|組織|チーム|1on1|育成|キャリア|評価制度|オンボーディング|スクラム|アジャイル|生産性|\bQA\b|品質|テスト(自動化|設計|計画|戦略|コード|駆動)|単体テスト|E2Eテスト|\bTDD\b|ドキュメント|意思決定|リーダーシップ/,
-  },
+export const SHELVES: ShelfDefinition[] = [
   {
     id: 'security',
     label: 'セキュリティ',
-    weight: 1,
-    keywords:
-      /セキュリティ|[Ss]ecurity|脆弱性|[Vv]ulnerab|\bCVE-|不正アクセス|情報流出|漏洩|漏えい|攻撃|マルウェア|ランサム|フィッシング|認証|認可|OAuth|ゼロトラスト|サプライチェーン/,
+    note: '注意喚起と手口の分析。半日で古くなる',
+    halfLifeHours: 12,
+    aggregateHours: 7 * HOURS_PER_DAY,
+    pickWindowHours: 36,
   },
   {
-    id: 'science',
-    label: 'サイエンス',
-    weight: 1,
-    keywords: /研究|論文|arXiv|発見|判明|宇宙|物理学|量子|生物|脳|細胞|化石|恐竜|天文|数学|[Pp]hysics|[Qq]uantum/,
+    id: 'papers',
+    label: '論文・研究',
+    note: '新しい論文と、研究者による解説。2週間は読める',
+    halfLifeHours: 14 * HOURS_PER_DAY,
+    aggregateHours: 30 * HOURS_PER_DAY,
+    pickWindowHours: 72,
   },
   {
-    id: 'business',
-    label: 'ビジネス・公共',
-    weight: 0.8,
-    keywords:
-      /経営|戦略|市場|決算|売上|株価|投資|スタートアップ|起業|M&A|買収|資金調達|\bIPO\b|規制|政策|行政|自治体|デジタル庁/,
+    id: 'policy',
+    label: '行政・政策',
+    note: 'デジタル庁ほか省庁の動き、意見募集、報告書。1か月は効く',
+    halfLifeHours: 30 * HOURS_PER_DAY,
+    aggregateHours: 30 * HOURS_PER_DAY,
+    pickWindowHours: 72,
   },
   {
-    id: 'culture',
-    label: 'カルチャー',
-    weight: 0.5,
-    keywords: /映画|アニメ|漫画|マンガ|ドラマ|俳優|声優|監督|主演|劇場版|興行|シリーズ最新作|小説|音楽/,
+    id: 'far',
+    label: '遠い分野',
+    note: '科学・人文・手仕事・インフラ。古くならないものを置く',
+    halfLifeHours: Number.POSITIVE_INFINITY,
+    aggregateHours: 30 * HOURS_PER_DAY,
+    pickWindowHours: 7 * HOURS_PER_DAY,
   },
 ];
 
-export const TOPIC_BY_ID = new Map(TOPICS.map((topic) => [topic.id, topic]));
+export const SHELF_BY_ID = new Map(SHELVES.map((shelf) => [shelf.id, shelf]));
 
 /**
- * はてブ・HN の反応をどれだけ効かせるか。log2(1 + 件数) に掛ける
- * 1 だとはてブ数百件の記事がパターン加点（最大3）を常に上回り、「人気」と同じ並びになる
+ * 今日の一本を選ぶときの半減期の上限（時間）
+ * 棚の半減期のままだと、論文や政策は同じ記事が候補期間じゅう居座る
  */
-export const SOCIAL_WEIGHT = 0.6;
-
-/** どのトピックにも当たらない記事の倍率 */
-export const UNTAGGED_TOPIC_WEIGHT = 0.8;
+export const PICK_HALF_LIFE_HOURS = 24;
 
 /**
- * 読んで高揚する記事の手がかり。タイトルとカテゴリに対して判定する
- * 1記事あたりの加点は EXCITEMENT_MAX_POINTS で頭打ち
+ * 読む価値の手がかり。タイトルに対して判定する
+ * 1記事あたりの加点は SIGNAL_MAX_POINTS で頭打ち
  */
-export const EXCITEMENT_PATTERNS: SignalPattern[] = [
-  {
-    label: '作ってみた',
-    pattern: /作ってみた|作った|作りました|つくった|自作|個人開発|ハッカソン|Show HN|I built|I made|We built/,
-    points: 1.5,
-  },
-  {
-    label: '動かしてみた',
-    pattern: /試してみた|やってみた|動かしてみた|検証してみた|比べてみた|ベンチマーク|[Bb]enchmark|動かす|動かした/,
-    points: 1,
-  },
+export const SIGNAL_PATTERNS: SignalPattern[] = [
   {
     label: '仕組みを掘る',
     pattern:
-      /仕組み|内部|裏側|解剖|深掘り|徹底解説|読み解|ソースコードを読|from scratch|ゼロから|internals|under the hood|deep dive|how .+ works/i,
+      /仕組み|内部|裏側|解剖|深掘り|徹底解説|読み解|from scratch|ゼロから|internals|under the hood|deep dive|how .+ works?|anatomy of/i,
     points: 1,
   },
   {
-    label: '数字のインパクト',
-    pattern:
-      /\d+(\.\d+)?\s?(倍|[xX×](?![a-zA-Z]))|爆速|高速化|削減|半減|\b1\/\d+|\d+%(削減|改善|高速)|\d+行で|\d+(秒|分)で|\d+\s?GB|\d+B(?![a-zA-Z])/,
+    // 遠い分野には効かせない。古くならない棚なので、料理や工作の「作ってみた」が1か月上に残る
+    label: '作って確かめた',
+    pattern: /作ってみた|作った|自作|試してみた|検証してみた|I built|We built|benchmark|ベンチマーク/i,
+    points: 1,
+    shelves: ['security', 'papers'],
+  },
+  {
+    label: '問い直す',
+    pattern: /なぜ.+のか|再考|誤解|rethinking|revisit|reconsider|the case (for|against)|\bmyths?\b/i,
+    points: 1,
+  },
+
+  // セキュリティ
+  {
+    label: '悪用を確認',
+    pattern: /悪用|exploited in the wild|actively exploited|zero[- ]day|ゼロデイ|\b0-day|緊急/i,
     points: 1.5,
+    shelves: ['security'],
   },
   {
-    label: '新しく出た',
+    label: '手口の分析',
     pattern:
-      /公開しました|リリースしました|\bOSS\b|オープンソース|新機能|[Ll]aunch|Released|released|[Ii]ntroducing|[Oo]pen[- ]?[Ss]ourc/,
-    points: 1,
+      /分析|解析|調査|手口|攻撃手法|攻撃キャンペーン|まとめてみた|analysis|analyzing|dissect|reverse engineer|root cause|write-?up|post-?mortem|exploit(ing|ation)\b|bypass/i,
+    points: 1.5,
+    shelves: ['security'],
   },
   {
-    label: '発見',
-    pattern: /発見|判明|世界初|史上初|謎|[Bb]reakthrough|[Dd]iscover/,
+    label: 'AI の攻撃面',
+    pattern: /prompt injection|プロンプトインジェクション|\bLLMs?\b|\bAI\b|生成AI|\bagents?\b|エージェント/i,
     points: 1,
+    shelves: ['security'],
+  },
+
+  // 論文・研究
+  {
+    label: '総説・サーベイ',
+    pattern: /survey|サーベイ|総説|overview|a review of|tutorial|\bprimer\b/i,
+    points: 1,
+    shelves: ['papers'],
   },
   {
-    label: '設計判断・移行',
-    pattern: /設計判断|意思決定|トレードオフ|なぜ.+のか|引き直す|移行|リアーキテクチャ|リプレイス/,
-    points: 0.8,
+    label: '反証・限界',
+    pattern:
+      /再現|reproduc|replicat|\b(fail|fails|failed|failure|failures)\b|limits? of|limitations?|does(n't| not)|\bcannot\b|can't|negative results?|限界|できない|失敗/i,
+    points: 1.5,
+    shelves: ['papers'],
+  },
+  {
+    label: '中身を解釈',
+    pattern: /interpretab|mechanistic|解釈|\bcircuits?\b|why .+ works?/i,
+    points: 1,
+    shelves: ['papers'],
+  },
+
+  // 行政・政策
+  {
+    label: '意見募集',
+    pattern: /意見募集|意見公募|パブリック・?コメント|consultation|call for (evidence|input)/i,
+    points: 1.5,
+    shelves: ['policy'],
+  },
+  {
+    label: '報告書・指針',
+    pattern:
+      /報告書|とりまとめ|取りまとめ|中間整理|ガイドライン|指針|基本方針|白書|ロードマップ|white paper|guidance|\breport\b/i,
+    points: 1.5,
+    shelves: ['policy'],
+  },
+  {
+    label: '検討の過程',
+    pattern: /検討会|ワーキンググループ|\bWG\b|有識者会議|審議会|分科会|議事録|議事要旨|会議資料/,
+    points: 1,
+    shelves: ['policy'],
+  },
+  {
+    label: '実証・データ',
+    pattern: /実証|効果検証|調査結果|統計|オープンデータ|ダッシュボード|EBPM|エビデンス|evaluation|evidence/i,
+    points: 1.5,
+    shelves: ['policy'],
+  },
+  {
+    // 総務省・経産省・意見募集は件数が多いので、件数上限で残す側をこの語で決める
+    label: 'デジタル・産業政策',
+    pattern:
+      /デジタル|\bAI\b|人工知能|データ|個人情報|プライバシー|サイバー|セキュリティ|マイナンバー|クラウド|情報システム|\bDX\b|ガバメント|スタートアップ|地域|産業政策|イノベーション|\bdigital\b|\bdata\b|service design/i,
+    points: 1,
+    shelves: ['policy'],
   },
 ];
 
-export const EXCITEMENT_MAX_POINTS = 3;
+export const SIGNAL_MAX_POINTS = 3;
 
-/** 読む前から中身の予想がつく記事。告知・参加記・採用・定期配信 */
+/** 読む前から中身の予想がつく記事 */
 export const DULL_PATTERNS: SignalPattern[] = [
   {
+    // 行政の「検討会を開催しました」は資料が付くので、政策の棚では減点しない
     label: 'イベント告知・参加記',
     pattern:
-      /参加レポート|参加してきました|参加しました|参加記|参加した話|登壇しました|登壇します|登壇レポート|開催しました|開催します|開催決定|開催レポート|\d+\/\d+開催|イベントレポート|勉強会|ミートアップ|Meetup|ウェビナー|セミナー|スポンサー|協賛|ブース出展/i,
+      /参加レポート|参加してきました|参加しました|参加記|登壇しました|登壇します|開催しました|開催します|開催決定|開催レポート|イベントレポート|勉強会|ミートアップ|Meetup|ウェビナー|webinar|セミナー|スポンサー|協賛|ブース出展|speaking engagements/i,
     points: -2,
+    shelves: ['security', 'papers', 'far'],
   },
   {
-    // 「（インターンレポート）○○の開発」のように技術が主題のものは減点しない
-    label: '採用・社内行事',
+    label: '採用',
     pattern:
-      /採用(情報|活動|広報|イベント|ピッチ|担当)|エンジニア採用|募集中|求人|入社エントリ|入社しました|退職エントリ|新卒(エンジニア)?研修|研修レポート|内定者|インターンに参加|インターン(体験|参加)記|メンバー紹介|社員紹介|福利厚生|オフィス紹介/,
+      /採用(情報|イベント|試験|案内|説明会)|エンジニア採用|募集中|求人|職員の?募集|We're hiring|is hiring|join our team/i,
     points: -1.5,
   },
   {
-    // 不安で読まれる記事。セキュリティ棚には残るが今日の5本には上げない
-    label: '事件・事故',
-    pattern: /不正アクセス|情報流出|流出か|漏えい|漏洩|逮捕|詐欺|訴訟|炎上|障害で|休講/,
-    points: -2,
+    label: '定期配信・有料',
+    pattern:
+      /ポッドキャスト|Podcast|今週の|ニュースレター|アドベントカレンダー|Advent Calendar|open thread|有料記事|メンバーシップ|会員限定|subscribers? only|for paid subscribers/i,
+    points: -1.5,
   },
   {
-    label: '定期配信・お知らせ',
+    label: '定例の更新',
     pattern:
-      /お知らせ|ポッドキャスト|Podcast|週刊|月刊|今週の|Weekly|ニュースレター|アドベントカレンダー|Advent Calendar|#\d+\s*$/i,
+      /月例|定例|Patch Tuesday|Critical Patch Update|セキュリティ更新プログラム|Weekly Report|ウイークリー|Friday Squid Blogging/i,
     points: -1.5,
+    shelves: ['security'],
+  },
+  {
+    label: '製品発表',
+    pattern:
+      /\b(launch(es|ed|ing)?|now available|generally available|pricing|partnership|announc(e|es|ing)|rolling out)\b|提供開始|発売|提携/i,
+    points: -1.5,
+    shelves: ['papers'],
+  },
+  {
+    label: '人事・式典・調達',
+    pattern: /人事異動|人事発令|幹部名簿|表彰|式典|会見|挨拶|あいさつ|視察|表敬|入札|調達情報|公告|叙勲|褒章|傍聴/,
+    points: -2,
+    shelves: ['policy'],
   },
 ];
-
-/** ソースの信頼度。essential は必ず読みたい人、media は量が多く当たり外れがある */
-export const TIER_WEIGHTS: Record<FeedTier, number> = {
-  essential: 1.6,
-  core: 1,
-  research: 1.1,
-  curated: 1,
-  optional: 0.8,
-  media: 0.7,
-  signal: 0.8,
-  hotentry: 0.9,
-};
-
-/** 鮮度の半減期（時間）。今日の5本用 */
-export const FRESHNESS_HALF_LIFE_HOURS = 36;

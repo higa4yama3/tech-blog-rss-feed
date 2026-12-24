@@ -1,14 +1,13 @@
 import { URL } from 'node:url';
 import { PromisePool } from '@supercharge/promise-pool';
 import { to } from 'await-to-js';
-import dayjs from 'dayjs';
 import { create as flatCacheCreate } from 'flat-cache';
 import { default as ogs } from 'open-graph-scraper';
 import type { ImageObject, OgObject, OpenGraphScraperOptions } from 'open-graph-scraper/types/lib/types';
 import RssParser from 'rss-parser';
 import constants from '../common/constants';
 import type { FeedInfo } from '../resources/feed-info-list';
-import { type FeedTier, TIER_AGGREGATE_HOURS } from '../resources/feed-tier';
+import { SHELF_BY_ID, type ShelfId } from '../resources/interest-profile';
 import {
   exponentialBackoff,
   fetchHatenaCountMap,
@@ -34,28 +33,12 @@ export type CustomRssParserItem = RssParser.Item & {
   isoDate: string;
   blogTitle: string;
   blogLink: string;
-  hatenaBookmarkCountFromRss?: number;
-  hnPoints?: number;
-  hnComments?: number;
 };
 export type CustomRssParserFeed = RssParser.Output<CustomRssParserItem> & {
   link: string;
   title: string;
   sourceLabel: string;
-  sourceTier: FeedTier;
-};
-
-/**
- * hnrss の description に入っている Points と Comments を取り出す
- * <comments> 要素はコメントページの URL なので数値には使えない
- */
-export const parseHnStats = (content: string): { hnPoints?: number; hnComments?: number } => {
-  const points = content.match(/Points:\s*(\d+)/);
-  const comments = content.match(/# Comments:\s*(\d+)/);
-  return {
-    hnPoints: points ? Number.parseInt(points[1], 10) : undefined,
-    hnComments: comments ? Number.parseInt(comments[1], 10) : undefined,
-  };
+  shelf: ShelfId;
 };
 
 export interface ClawlFeedsResult {
@@ -89,43 +72,31 @@ export class FeedCrawler {
     const feeds = await this.fetchFeedsAsync(feedInfoList, feedFetchConcurrency);
     const aggregatedItems = this.aggregateFeeds(feeds, feedInfoList);
 
-    // はてブ数をスコアに使うので、件数上限より先に取る
-    const [errorFetchHatenaCount, hatenaCountMap] = await to(
-      this.fetchHatenaCountMap(aggregatedItems.filter((item) => item.sourceTier !== 'hotentry')),
-    );
-    if (errorFetchHatenaCount) {
-      throw new Error('はてなブックマーク数の取得に失敗しました', { cause: errorFetchHatenaCount });
-    }
-
     const maxItemsBySource = new Map<string, number>();
     for (const feedInfo of feedInfoList) {
       if (feedInfo.maxItemsInAggregate !== undefined) {
         maxItemsBySource.set(feedInfo.label, feedInfo.maxItemsInAggregate);
       }
     }
-    const allFeedItems = capItemsPerSourceByScore(aggregatedItems, hatenaCountMap, maxItemsBySource);
+    const allFeedItems = capItemsPerSourceByScore(aggregatedItems, maxItemsBySource);
 
-    // はてな人気エントリーはサイトに出す閾値を超えたものだけ OG を取る
-    const ogTargetItems = allFeedItems.filter(
-      (item) =>
-        item.sourceTier !== 'hotentry' || (item.hatenaBookmarkCountFromRss ?? 0) >= constants.hatenaItMinBookmarkCount,
-    );
-
+    // はてブ数は並べ替えに使わず、カードに出すだけ。件数上限で残った記事の分だけ取る
     const [errorFetchFeedData, results] = await to(
       Promise.all([
-        this.fetchFeedItemOgObjectMap(ogTargetItems, feedOgFetchConcurrency),
+        this.fetchFeedItemOgObjectMap(allFeedItems, feedOgFetchConcurrency),
         this.fetchFeedBlogOgObjectMap(feeds, feedOgFetchConcurrency),
+        this.fetchHatenaCountMap(allFeedItems),
       ]),
     );
     if (errorFetchFeedData) {
-      throw new Error('フィード関連データの取得に失敗しました');
+      throw new Error('フィード関連データの取得に失敗しました', { cause: errorFetchFeedData });
     }
 
     return {
       feeds: feeds,
       feedItems: allFeedItems,
       feedItemOgObjectMap: results[0],
-      feedItemHatenaCountMap: hatenaCountMap,
+      feedItemHatenaCountMap: results[2],
       feedBlogOgObjectMap: results[1],
     };
   }
@@ -179,8 +150,7 @@ export class FeedCrawler {
               feedCache.save();
             }
 
-            const parsed = (await this.rssParser.parseString(feedData)) as CustomRssParserFeed;
-            return { parsed, rawXml: feedData };
+            return (await this.rssParser.parseString(feedData)) as CustomRssParserFeed;
           }),
         );
         if (error) {
@@ -194,7 +164,7 @@ export class FeedCrawler {
           return;
         }
 
-        const postProcessedFeed = FeedCrawler.postProcessFeed(feedInfo, feed.parsed, feed.rawXml);
+        const postProcessedFeed = FeedCrawler.postProcessFeed(feedInfo, feed);
 
         // フィードのリンクの重複チェック。すでにあったらスキップ
         if (feedLinkSet.has(postProcessedFeed.link)) {
@@ -249,52 +219,17 @@ export class FeedCrawler {
   /**
    * 取得したフィードの調整
    */
-  private static postProcessFeed(feedInfo: FeedInfo, feed: CustomRssParserFeed, rawXml?: string): CustomRssParserFeed {
+  private static postProcessFeed(feedInfo: FeedInfo, feed: CustomRssParserFeed): CustomRssParserFeed {
     const customFeed = feed as CustomRssParserFeed;
     customFeed.sourceLabel = feedInfo.label;
-    customFeed.sourceTier = feedInfo.tier;
-
-    if (feedInfo.tier === 'hotentry' && rawXml) {
-      FeedCrawler.applyHatenaBookmarkCounts(customFeed, rawXml);
-    }
-
-    if (feedInfo.url.includes('hnrss.org')) {
-      for (const feedItem of customFeed.items) {
-        Object.assign(feedItem, parseHnStats(feedItem.content ?? ''));
-      }
-    }
+    customFeed.shelf = feedInfo.shelf;
 
     // ブログごとの調整
     switch (feedInfo.label) {
-      case 'メルカリ':
-        // 9時間ずれているので調整
-        FeedCrawler.subtractFeedItemsDateHour(customFeed, 9);
-        customFeed.link = 'https://engineering.mercari.com/blog/';
-        break;
-      case 'KAIZEN PLATFORM':
-        // 9時間ずれているので調整
-        FeedCrawler.subtractFeedItemsDateHour(customFeed, 9);
-        break;
-      case 'Tokyo Otaku Mode':
-        customFeed.link = 'https://blog.otakumode.com/';
-        break;
-      case 'フューチャー':
-        customFeed.link = 'https://future-architect.github.io/';
-        break;
-      case 'さくら':
-        customFeed.link = 'https://knowledge.sakura.ad.jp/';
-        break;
-      case 'YOJO Technologies':
-        customFeed.title = 'YOJO Technologies Blog';
-        break;
-      case 'POL':
-        customFeed.title = 'POL テックノート';
-        break;
-      case 'mofmof':
-        customFeed.link = 'https://tech.mof-mof.co.jp';
-        break;
-      case 'CADDi':
-        customFeed.link = 'https://caddi.tech/';
+      case 'arXiv (HN 100pt+)':
+        // hnrss は検索条件ごとに同じ題とリンクを返すので、何の一覧かわかる名前にする
+        customFeed.title = 'arXiv（Hacker News で100pt以上）';
+        customFeed.link = 'https://arxiv.org/';
         break;
     }
 
@@ -341,9 +276,8 @@ export class FeedCrawler {
         continue;
       }
 
-      const aggregateStartAt = new Date(
-        Date.now() - TIER_AGGREGATE_HOURS[feedInfo.tier] * 60 * 60 * 1000,
-      ).toISOString();
+      const aggregateHours = SHELF_BY_ID.get(feedInfo.shelf)?.aggregateHours ?? 0;
+      const aggregateStartAt = new Date(Date.now() - aggregateHours * 60 * 60 * 1000).toISOString();
 
       let items = feed.items.filter((feedItem) => feedItem.isoDate && feedItem.isoDate >= aggregateStartAt);
 
@@ -361,43 +295,13 @@ export class FeedCrawler {
       items.sort((a, b) => b.isoDate.localeCompare(a.isoDate));
 
       for (const feedItem of items) {
-        enrichedItems.push(
-          enrichFeedItem(
-            feedItem,
-            feedInfo.tier,
-            feedInfo.label,
-            feedInfo.tags ?? [],
-            feedInfo.contentFormat ?? 'default',
-            feedInfo.topics ?? [],
-          ),
-        );
+        enrichedItems.push(enrichFeedItem(feedItem, feedInfo.shelf, feedInfo.label, feedInfo.weight));
       }
     }
 
     enrichedItems.sort((a, b) => b.isoDate.localeCompare(a.isoDate));
 
     return enrichedItems;
-  }
-
-  private static applyHatenaBookmarkCounts(feed: CustomRssParserFeed, rawXml: string) {
-    for (const feedItem of feed.items) {
-      const link = feedItem.link;
-      if (!link) {
-        continue;
-      }
-      const escapedLink = link.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
-      const aboutPattern = new RegExp(`rdf:about="${escapedLink}"[\\s\\S]*?bookmarkcount>(\\d+)<`, 'i');
-      const aboutMatch = rawXml.match(aboutPattern);
-      if (aboutMatch) {
-        feedItem.hatenaBookmarkCountFromRss = Number.parseInt(aboutMatch[1], 10);
-        continue;
-      }
-      const linkPattern = new RegExp(`<link>${escapedLink}</link>[\\s\\S]*?bookmarkcount>(\\d+)<`, 'i');
-      const linkMatch = rawXml.match(linkPattern);
-      if (linkMatch) {
-        feedItem.hatenaBookmarkCountFromRss = Number.parseInt(linkMatch[1], 10);
-      }
-    }
   }
 
   private async fetchFeedItemOgObjectMap(feedItems: EnrichedFeedItem[], concurrency: number): Promise<OgObjectMap> {
@@ -581,12 +485,5 @@ export class FeedCrawler {
     logger.info('[fetch-feed-item-hatena-count] fetched', feedItemHatenaCountMap);
 
     return feedItemHatenaCountMap;
-  }
-
-  private static subtractFeedItemsDateHour(feed: CustomRssParserFeed, subHours: number) {
-    for (const feedItem of feed.items) {
-      feedItem.isoDate = dayjs(feedItem.isoDate).subtract(subHours, 'h').toISOString();
-      feedItem.pubDate = dayjs(feedItem.pubDate).subtract(subHours, 'h').toISOString();
-    }
   }
 }

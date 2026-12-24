@@ -1,12 +1,13 @@
 import { describe, expect, it } from 'vitest';
+import type { EnrichedFeedItem } from '../../src/feed/enriched-feed-item';
 import { FeedCrawler } from '../../src/feed/feed-crawler';
 import { FeedGenerator } from '../../src/feed/feed-generator';
+import { selectPicks, selectShelfItems } from '../../src/feed/feed-item-processor';
 import { FEED_INFO_LIST } from '../../src/resources/feed-info-list';
+import { SHELVES, type ShelfId } from '../../src/resources/interest-profile';
 
 const FEED_FETCH_CONCURRENCY = 50;
 const FEED_OG_FETCH_CONCURRENCY = 20;
-const MAX_FEED_DESCRIPTION_LENGTH = 200;
-const MAX_FEED_CONTENT_LENGTH = 500;
 
 const feedCrawler = new FeedCrawler();
 const feedGenerator = new FeedGenerator();
@@ -26,12 +27,16 @@ describe('フィード生成', async () => {
 
     // まとめフィード作成
     const ogObjectMap = new Map([...crawlFeedsResult.feedItemOgObjectMap, ...crawlFeedsResult.feedBlogOgObjectMap]);
-    const generateFeedsResult = feedGenerator.generateFeeds(
+    const shelfItems = {} as Record<ShelfId, EnrichedFeedItem[]>;
+    for (const shelf of SHELVES) {
+      shelfItems[shelf.id] = selectShelfItems(crawlFeedsResult.feedItems, shelf.id);
+    }
+    const generateFeedsResult = feedGenerator.generateFeedBundle(
       crawlFeedsResult.feedItems,
       ogObjectMap,
       crawlFeedsResult.feedItemHatenaCountMap,
-      MAX_FEED_DESCRIPTION_LENGTH,
-      MAX_FEED_CONTENT_LENGTH,
+      selectPicks(crawlFeedsResult.feedItems),
+      shelfItems,
     );
 
     // 一つでもimageがあればok
