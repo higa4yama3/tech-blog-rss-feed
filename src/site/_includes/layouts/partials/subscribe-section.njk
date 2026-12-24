@@ -1,0 +1,61 @@
+{# 購読の案内と、このサイトの素性。読みに来た人の邪魔をしないよう、記事の下に置く #}
+<section class="ui-section-content ui-about-section">
+    <div class="ui-layout-container">
+        <h2 class='ui-typography-heading'>RSSで読む<small>気になる棚だけでも</small></h2>
+        <div class="bento-grid bento-grid--about">
+            <div class="bento-card bento-card--rss bento-card--rss-list">
+                {% set feedUrlRows = [{ label: '今日', desc: '毎日、棚ごとに1本ずつ', url: constants.feedUrls.picks, id: 'feed-url-picks' }] %}
+                {% for shelf in shelves %}
+                    {% set feedUrlRows = (feedUrlRows.push({ label: shelf.label, desc: shelf.pace, url: shelf.feedUrl, id: 'feed-url-shelf-' ~ shelf.id }), feedUrlRows) %}
+                {% endfor %}
+                {% set feedUrlRows = (feedUrlRows.push({ label: 'ぜんぶ', desc: '新しい順に、すべて', url: constants.feedUrls.atom, id: 'feed-url-all' }), feedUrlRows) %}
+                {% for row in feedUrlRows %}
+                <div class="bento-card__url-row">
+                    <div class="bento-card__url-text">
+                        <span class="bento-card__url-label">{{ row.label }}</span>
+                        <a class="bento-card__url-desc" href="{{ row.url }}">{{ row.desc }}</a>
+                    </div>
+                    <input type="hidden" value="{{ row.url }}" id="{{ row.id }}" />
+                    <button class="bento-copy-btn" type="button" onclick="copyToClipboard('{{ row.id }}', this)" title="{{ row.url }}" aria-label="{{ row.label }}のフィードのURLをコピー">コピー</button>
+                </div>
+                {% endfor %}
+                <p class="bento-card__hint">フィードのURLをコピーします。お使いのRSSリーダーに登録してください。</p>
+            </div>
+
+            <div class="bento-card bento-card--stats">
+                <div class="bento-stat">
+                    <span class="bento-stat__value">{{ blogFeeds | length }}</span>
+                    <span class="bento-stat__label">読んでいるソース</span>
+                </div>
+                <div class="bento-stat">
+                    <span class="bento-stat__value">{% set totalItems = 0 %}{% for dateString, feedItems in feedItemsChunks %}{% set totalItems = totalItems + feedItems.length %}{% endfor %}{{ totalItems }}</span>
+                    <span class="bento-stat__label">この1週間の記事</span>
+                </div>
+            </div>
+
+            <a class="bento-card bento-card--link bento-card--github" href="{{ constants.gitHubRepositoryUrl }}" target="_blank" rel="noopener">
+                <img src="{{ page.url | relativeUrl }}images/icon-github.png" alt="" loading="lazy" width="40" height="40" class="bento-link__icon" />
+                <div class="bento-link__text">
+                    <span class="bento-link__name">選び方は GitHub に</span>
+                    <span class="bento-link__handle">@{{ constants.author }}</span>
+                </div>
+            </a>
+        </div>
+    </div>
+</section>
+
+<script>
+function copyToClipboard(inputId, btn) {
+    const input = document.getElementById(inputId);
+    if (!input) return;
+    navigator.clipboard.writeText(input.value).then(() => {
+        const orig = btn.textContent;
+        btn.textContent = 'OK';
+        btn.classList.add('copied');
+        setTimeout(() => {
+            btn.textContent = orig;
+            btn.classList.remove('copied');
+        }, 1500);
+    });
+}
+</script>

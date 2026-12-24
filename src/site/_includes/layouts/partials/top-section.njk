@@ -1,89 +1,32 @@
+{# トップの一番上。名乗りと行き先だけ。購読の案内は記事の下（subscribe-section.njk）に置く #}
 <section class="ui-section-content ui-top-section">
     <div class="ui-layout-container">
         <div class="bento-grid">
-            {# Hero Card #}
             <div class="bento-card bento-card--hero">
                 <div class="bento-hero__inner">
                     <div class="bento-hero__icon">
-                        <img src="{{ page.url | relativeUrl }}images/icon512-transparent.png" alt="サイトアイコン" loading="eager" width="88" height="88" />
+                        <img src="{{ page.url | relativeUrl }}images/icon512-transparent.png" alt="" loading="eager" width="64" height="64" />
                     </div>
                     <h1 class="bento-hero__title">{{ constants.siteTitle }}</h1>
-                    <p class="bento-hero__desc">
-                        セキュリティ・論文・行政・遠い分野。<br>拍の違う4つの棚
-                    </p>
+                    <p class="bento-hero__desc">{% for phrase in constants.siteTagline %}<span>{{ phrase }}</span>{% endfor %}</p>
+                    <p class="bento-hero__lead">{% for phrase in constants.siteLead %}<span>{{ phrase }}</span>{% endfor %}</p>
                 </div>
             </div>
 
-            {# RSS Feed Card #}
-            <div class="bento-card bento-card--rss bento-card--rss-list">
-                <div class="bento-card__label">{% include 'layouts/partials/icon-rss.njk' %} RSS Feeds</div>
-                <p class="bento-card__hint">まずは「今日」。棚は古くなる速さが違うので、別々に購読できます。</p>
-                {% set feedUrlRows = [{ label: '今日', url: constants.feedUrls.picks, id: 'feed-url-picks' }] %}
-                {% for shelf in shelves %}
-                    {% set feedUrlRows = (feedUrlRows.push({ label: shelf.label, url: shelf.feedUrl, id: 'feed-url-shelf-' ~ shelf.id }), feedUrlRows) %}
-                {% endfor %}
-                {% set feedUrlRows = (feedUrlRows.push({ label: '全件', url: constants.feedUrls.atom, id: 'feed-url-all' }), feedUrlRows) %}
-                {% for row in feedUrlRows %}
-                <div class="bento-card__url-row">
-                    <span class="bento-card__url-label">{{ row.label }}</span>
-                    <input type="text" readonly value="{{ row.url }}" class="bento-card__url-input" id="{{ row.id }}" />
-                    <button class="bento-copy-btn" type="button" onclick="copyToClipboard('{{ row.id }}', this)" aria-label="{{ row.label }}のURLをコピー">コピー</button>
-                </div>
-                {% endfor %}
-            </div>
-
-            {# Stats Card #}
-            <div class="bento-card bento-card--stats">
-                <div class="bento-stat">
-                    <span class="bento-stat__value">{{ blogFeeds | length }}</span>
-                    <span class="bento-stat__label">ソース数</span>
-                </div>
-                <div class="bento-stat">
-                    <span class="bento-stat__value">{% set totalItems = 0 %}{% for dateString, feedItems in feedItemsChunks %}{% set totalItems = totalItems + feedItems.length %}{% endfor %}{{ totalItems }}</span>
-                    <span class="bento-stat__label">今週の記事</span>
-                </div>
-            </div>
-
-            {# GitHub Link Card #}
-            <a class="bento-card bento-card--link bento-card--github" href="{{ constants.gitHubRepositoryUrl }}" target="_blank" rel="noopener">
-                <img src="{{ page.url | relativeUrl }}images/icon-github.png" alt="GitHub" loading="eager" width="48" height="48" class="bento-link__icon" />
-                <div class="bento-link__text">
-                    <span class="bento-link__name">GitHub</span>
-                    <span class="bento-link__handle">@{{ constants.author }}</span>
-                </div>
-            </a>
-
-            {# Navigation Card #}
             <div class="bento-card bento-card--nav">
-                <a class="bento-nav__item {% if ['/'].includes(page.url) %}bento-nav__item--active{% endif %}" href="{{ page.url | relativeUrl }}" aria-label="今日">
+                <a class="bento-nav__item {% if ['/'].includes(page.url) %}bento-nav__item--active{% endif %}" href="{{ page.url | relativeUrl }}">
                     <span class="bento-nav__icon">{% include 'layouts/partials/icon-newspaper.njk' %}</span>
                     <span class="bento-nav__label">今日</span>
                 </a>
-                <a class="bento-nav__item" href="{{ page.url | relativeUrl }}latest/" aria-label="新着">
+                <a class="bento-nav__item" href="{{ page.url | relativeUrl }}latest/">
                     <span class="bento-nav__icon">{% include 'layouts/partials/icon-rss.njk' %}</span>
                     <span class="bento-nav__label">新着</span>
                 </a>
-                <a class="bento-nav__item {% if ['/blogs/'].includes(page.url) %}bento-nav__item--active{% endif %}" href="{{ page.url | relativeUrl }}blogs/" aria-label="ソース一覧">
+                <a class="bento-nav__item {% if ['/blogs/'].includes(page.url) %}bento-nav__item--active{% endif %}" href="{{ page.url | relativeUrl }}blogs/">
                     <span class="bento-nav__icon">{% include 'layouts/partials/icon-book-stack.njk' %}</span>
-                    <span class="bento-nav__label">ソース一覧</span>
+                    <span class="bento-nav__label">ソース</span>
                 </a>
             </div>
         </div>
     </div>
 </section>
-
-<script>
-function copyToClipboard(inputId, btn) {
-    const input = document.getElementById(inputId);
-    if (!input) return;
-    navigator.clipboard.writeText(input.value).then(() => {
-        const orig = btn.textContent;
-        btn.textContent = 'OK';
-        btn.classList.add('copied');
-        setTimeout(() => {
-            btn.textContent = orig;
-            btn.classList.remove('copied');
-        }, 1500);
-    });
-}
-</script>

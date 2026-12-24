@@ -136,6 +136,15 @@ describe('formatPickReason', () => {
     expect(formatPickReason({ score: 1, signals: ['a', 'b', 'c', 'd'], penalties: [] })).toBe('a · b · c');
   });
 
+  it('点数にだけ使う手がかりは、選んだ理由に出さない', () => {
+    const result = scoreItem(
+      createItem({ shelf: 'policy', title: 'デジタル庁情報システム調達改革検討会の資料を掲載しました' }),
+      { now },
+    );
+    expect(result.signals).toEqual(['検討の過程', 'デジタル・産業政策']);
+    expect(formatPickReason(result)).toBe('検討の過程');
+  });
+
   it('加点がなければ空', () => {
     expect(formatPickReason({ score: 1, signals: [], penalties: [] })).toBe('');
   });

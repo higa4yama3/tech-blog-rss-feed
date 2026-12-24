@@ -84,6 +84,13 @@ body {
   padding: 20px 24px 0;
 }
 
+/* 狭い画面では外側の余白を削り、カードに幅を回す */
+@media screen and (max-width: 40rem) {
+  .site-wrapper {
+    padding: 12px 8px 0;
+  }
+}
+
 .ui-text-note {
   color: var(--color-text-muted);
 }
@@ -182,7 +189,7 @@ img {
   backdrop-filter: blur(16px) saturate(1.6);
   -webkit-backdrop-filter: blur(16px) saturate(1.6);
   border-radius: var(--radius-lg);
-  padding: 28px;
+  padding: clamp(18px, 5vw, 28px);
   box-shadow: var(--shadow-sm);
   transition: transform var(--transition-smooth), box-shadow var(--transition-smooth), border-color
     var(--transition-fast);
@@ -204,7 +211,7 @@ img {
 
 .bento-card--hero {
   grid-column: 1 / -1;
-  padding: 40px 32px;
+  padding: 28px 24px 26px;
   text-align: center;
   align-items: center;
   background: linear-gradient(135deg, rgba(255, 255, 255, 0.9) 0%, rgba(240, 247, 243, 0.85) 100%);
@@ -239,19 +246,19 @@ img {
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 14px;
+  gap: 6px;
   position: relative;
   z-index: 1;
 }
 
 .bento-hero__icon {
-  width: 88px;
-  height: 88px;
+  width: 64px;
+  height: 64px;
   border-radius: 50%;
   overflow: hidden;
   background: linear-gradient(135deg, var(--color-accent) 0%, var(--color-accent-light) 100%);
   box-shadow: 0 4px 20px rgba(45, 138, 94, 0.2), 0 0 0 4px rgba(45, 138, 94, 0.08);
-  margin-bottom: 4px;
+  margin-bottom: 8px;
 }
 
 .bento-hero__icon img {
@@ -261,19 +268,34 @@ img {
 }
 
 .bento-hero__title {
-  font-size: 1.6em;
+  font-size: 0.82em;
   font-weight: 800;
-  color: var(--color-text);
-  letter-spacing: 0.01em;
+  color: var(--color-accent);
+  letter-spacing: 0.18em;
   line-height: 1.2;
   margin: 0;
 }
 
+/* ひとこと目。サイト名より大きく読ませる */
 .bento-hero__desc {
-  font-size: 0.92em;
-  color: var(--color-text-secondary);
-  line-height: 1.7;
+  font-size: 1.12em;
+  font-weight: 700;
+  color: var(--color-text);
+  line-height: 1.6;
+  margin: 2px 0 0;
+}
+
+.bento-hero__lead {
+  font-size: 0.82em;
+  color: var(--color-text-muted);
+  line-height: 1.8;
   margin: 0;
+}
+
+/* 文節のかたまり。狭い画面でも語の途中で折り返さない */
+.bento-hero__desc span,
+.bento-hero__lead span {
+  display: inline-block;
 }
 
 /* -- RSS / Slack Card -- */
@@ -311,16 +333,41 @@ img {
   border-color: transparent;
 }
 
-.bento-card__url-input {
+/* 名前と、何が届くか。狭い画面では2行に積む */
+.bento-card__url-text {
   flex: 1;
-  border: none;
-  background: transparent;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 1px;
+  padding: 3px 0;
+}
+
+@media screen and (min-width: 40rem) {
+  .bento-card__url-text {
+    flex-direction: row;
+    align-items: center;
+    gap: 8px;
+    padding: 0;
+  }
+}
+
+.bento-card__url-desc {
+  min-width: 0;
+  max-width: 100%;
+  text-align: left;
   font-size: 0.8em;
   color: var(--color-text-secondary);
-  padding: 6px 0;
-  min-width: 0;
-  outline: none;
-  font-family: var(--font-mono);
+  text-decoration: none;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.bento-card__url-desc:hover {
+  color: var(--color-accent);
+  text-decoration: underline;
 }
 
 .bento-copy-btn {
@@ -357,7 +404,8 @@ img {
 .bento-card__hint {
   font-size: 0.72em;
   color: var(--color-text-muted);
-  margin: -4px 0 0;
+  line-height: 1.7;
+  margin: 6px 4px 0;
 }
 
 .bento-card--rss-list {
@@ -366,10 +414,43 @@ img {
 
 .bento-card__url-label {
   flex-shrink: 0;
-  font-size: 0.72em;
+  font-size: 0.78em;
   font-weight: 700;
-  color: var(--color-text-secondary);
+  color: var(--color-text);
   min-width: 6.5em;
+  text-align: left;
+}
+
+/* -- 記事の下に置く、購読と素性の欄 -- */
+
+.ui-about-section {
+  padding-top: 8px;
+}
+
+.ui-about-section .ui-typography-heading {
+  margin-bottom: 16px;
+}
+
+@media screen and (min-width: 48rem) {
+  .bento-grid--about {
+    grid-template-columns: 3fr 2fr;
+    grid-template-areas:
+      "rss stats"
+      "rss github";
+  }
+
+  .bento-grid--about .bento-card--rss {
+    grid-area: rss;
+  }
+
+  .bento-grid--about .bento-card--stats {
+    grid-area: stats;
+    align-items: center;
+  }
+
+  .bento-grid--about .bento-card--github {
+    grid-area: github;
+  }
 }
 
 /* -- Link Cards (GitHub, X) -- */
@@ -377,7 +458,8 @@ img {
 a.bento-card--link {
   flex-direction: row;
   align-items: center;
-  gap: 18px;
+  justify-content: flex-start;
+  gap: 16px;
   text-decoration: none;
   cursor: pointer;
 }
@@ -388,25 +470,23 @@ a.bento-card--link:focus-visible {
 }
 
 .bento-link__icon {
-  width: 48px;
-  height: 48px;
-  border-radius: var(--radius-sm);
-  padding: 11px;
+  width: 36px;
+  height: 36px;
+  /* リセットの margin: auto が残りの幅を食い、文字と離れてしまう */
+  margin: 0;
   flex-shrink: 0;
   object-fit: contain;
-  background: var(--color-text);
-  filter: brightness(0) invert(1);
-}
-
-.bento-card--github .bento-link__icon,
-.bento-card--x .bento-link__icon {
-  background: #1a1a1a;
+  /* 画像の色を捨てて、文字と同じ濃さの単色にする */
+  filter: brightness(0);
+  opacity: 0.78;
 }
 
 .bento-link__text {
   display: flex;
   flex-direction: column;
+  align-items: flex-start;
   gap: 3px;
+  text-align: left;
 }
 
 .bento-link__name {
@@ -469,8 +549,8 @@ a.bento-card--link:focus-visible {
   flex-direction: row;
   justify-content: center;
   align-items: center;
-  gap: 8px;
-  padding: 14px 24px;
+  gap: 4px 8px;
+  padding: 12px 12px;
   flex-wrap: wrap;
 }
 
@@ -478,7 +558,7 @@ a.bento-card--link:focus-visible {
   display: flex;
   align-items: center;
   gap: 7px;
-  padding: 10px 24px;
+  padding: 10px clamp(12px, 4vw, 24px);
   border-radius: var(--radius-pill);
   font-weight: 700;
   font-size: 0.88em;
@@ -508,6 +588,13 @@ a.bento-card--link:focus-visible {
 .bento-nav__item--active:hover {
   background: var(--color-accent-hover);
   color: #fff;
+}
+
+@media screen and (max-width: 30rem) {
+  .bento-nav__item {
+    gap: 5px;
+    padding: 9px 12px;
+  }
 }
 
 .bento-nav__icon {
@@ -644,7 +731,18 @@ a.bento-card--link:focus-visible {
 
 .ui-section-feed .ui-text-note {
   text-align: left;
-  font-size: 0.88em;
+  font-size: 0.86em;
+  line-height: 1.8;
+  margin: 0;
+}
+
+.ui-section-picks {
+  padding-top: 28px;
+  padding-bottom: 24px;
+}
+
+.ui-section-shelves__more {
+  margin-top: 40px !important;
 }
 
 .ui-container-feed {
@@ -744,28 +842,116 @@ a.bento-card--link:focus-visible {
   color: var(--color-accent);
 }
 
-.ui-feed-item .ui-feed-item__pick-reason {
-  font-size: 0.78em;
-  font-weight: 600;
-  color: var(--color-accent);
-  line-height: 1.4;
-  margin: 0 0 4px;
+/* 今日の枠。棚の4枚を1列に並べ、「もう1本」は下に横長で添える */
+.ui-today-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
+  align-items: stretch;
+  text-align: left;
+  margin-top: 16px;
 }
 
-.ui-feed-item .ui-feed-item__topics {
-  font-size: 0.7em;
-  color: var(--color-text-muted);
+.ui-today-grid > .ui-feed-item {
+  min-width: 0;
+}
+
+@media screen and (min-width: 40rem) {
+  .ui-today-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media screen and (min-width: 64rem) {
+  .ui-today-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+.ui-today-extra {
+  text-align: left;
+  margin-top: 16px;
+}
+
+.ui-today-extra .ui-feed-item {
+  height: auto;
+}
+
+@media screen and (min-width: 48rem) {
+  .ui-feed-item.ui-feed-item--wide .ui-feed-item__content {
+    flex-direction: row;
+    align-items: center;
+    gap: 16px;
+    padding: 16px 22px;
+  }
+
+  .ui-feed-item.ui-feed-item--wide .ui-feed-item__shelf {
+    flex-shrink: 0;
+    margin-bottom: 0;
+  }
+
+  .ui-feed-item.ui-feed-item--wide .ui-feed-item__title {
+    flex: 1;
+    min-width: 0;
+    margin-bottom: 0;
+    -webkit-line-clamp: 2;
+    line-clamp: 2;
+  }
+
+  .ui-feed-item.ui-feed-item--wide .ui-feed-item__pick-reason {
+    display: none;
+  }
+
+  .ui-feed-item.ui-feed-item--wide .ui-feed-item__meta {
+    flex-shrink: 0;
+    margin-top: 0;
+    padding-top: 0;
+  }
+}
+
+/* 棚の名前。今日の枠と新着で、どの棚の記事かを示す */
+.ui-feed-item .ui-feed-item__shelf {
+  align-self: flex-start;
+  font-size: 0.68em;
+  font-weight: 700;
+  color: var(--color-accent);
+  background: var(--color-accent-subtle);
+  border-radius: var(--radius-pill);
+  padding: 3px 11px;
+  margin-bottom: 10px;
+  letter-spacing: 0.03em;
+}
+
+/* 選んだ理由 */
+.ui-feed-item .ui-feed-item__pick-reason {
+  font-size: 0.74em;
+  font-weight: 600;
+  color: var(--color-accent);
+  line-height: 1.5;
   margin: 0 0 6px;
 }
 
-/* 今日の枠で、新着のなかった棚 */
+/* 絵のないカード。本文の冒頭で中身を伝える */
+.ui-feed-item.ui-feed-item--text .ui-feed-item__content {
+  padding-top: 22px;
+}
+
+/* 絵がないぶん、題を少し大きくしてカードの重心にする */
+.ui-feed-item.ui-feed-item--text .ui-feed-item__title {
+  font-size: 0.98em;
+  -webkit-line-clamp: 4;
+  line-clamp: 4;
+}
+
+/* 今日の枠で、新しい記事のなかった棚 */
 .ui-feed-item.ui-feed-item--empty {
   background: transparent;
   border: 1px dashed var(--color-border-hover);
   box-shadow: none;
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
   cursor: default;
-  justify-content: center;
-  min-height: 160px;
+  min-height: 150px;
 }
 
 .ui-feed-item.ui-feed-item--empty:hover {
@@ -774,9 +960,14 @@ a.bento-card--link:focus-visible {
   border-color: var(--color-border-hover);
 }
 
+.ui-feed-item.ui-feed-item--empty .ui-feed-item__content {
+  justify-content: center;
+}
+
 .ui-feed-item .ui-feed-item__empty-note {
   font-size: 0.85em;
   color: var(--color-text-muted);
+  line-height: 1.8;
   margin: 0 0 8px;
 }
 
@@ -785,96 +976,130 @@ a.bento-card--link:focus-visible {
   font-weight: 600;
 }
 
-.ui-shelf-heading a {
+/* 棚の見出し。名前、ひとこと、記事の順に読ませる */
+.ui-shelf {
+  margin-top: 44px;
+}
+
+.ui-shelf:first-of-type {
+  margin-top: 20px;
+}
+
+.ui-shelf .ui-shelf__heading {
+  text-align: left;
+  font-size: 1.02em;
+  font-weight: 800;
+  margin: 0 0 2px;
+}
+
+.ui-shelf .ui-shelf__heading a {
   display: flex;
   align-items: baseline;
   justify-content: space-between;
   gap: 1em;
-  color: inherit;
+  color: var(--color-text);
   text-decoration: none;
 }
 
-.ui-shelf-heading small {
+.ui-shelf .ui-shelf__heading small {
+  font-size: 0.78em;
   font-weight: 600;
   color: var(--color-accent);
+  white-space: nowrap;
+}
+
+.ui-shelf .ui-shelf__heading a:hover small {
+  text-decoration: underline;
+}
+
+.ui-shelf .ui-container-feed {
+  margin-top: 14px;
+  margin-bottom: 0;
 }
 
 .ui-feed-item .ui-feed-item__title:visited {
   color: var(--color-text-muted);
 }
 
-.ui-feed-item .ui-feed-item__hatena-count {
-  margin: 2px 0 6px;
-  font-size: 0.7em;
-  display: flex;
-  align-items: center;
-  gap: 4px;
-}
-
-.ui-feed-item .ui-feed-item__hatena-count img {
-  display: inline;
-  width: 1.25em;
-  height: 1.25em;
-  vertical-align: middle;
-}
-
-.ui-feed-item .ui-feed-item__hatena-count span {
-  color: var(--color-hatena);
-  font-weight: bold;
-  vertical-align: middle;
-}
-
-.ui-feed-item .ui-feed-item__blog-title {
-  margin-top: auto;
-  padding-top: 12px;
-  font-size: 0.75em;
-  border-top: 1px solid var(--color-border);
-  display: flex;
-  align-items: center;
-  flex-wrap: wrap;
-  gap: 4px 8px;
-}
-
-.ui-feed-item .ui-feed-item__blog-title--link {
-  display: flex;
-  align-items: center;
+.ui-feed-item .ui-feed-item__summary {
+  font-size: 0.8em;
   color: var(--color-text-secondary);
-  text-decoration: none;
-  transition: color var(--transition-fast);
-  flex: 1;
+  line-height: 1.8;
+  margin: 2px 0 12px;
+  -webkit-line-clamp: 3;
+  line-clamp: 3;
+  -webkit-box-orient: vertical;
+  display: -webkit-box;
+  overflow: hidden;
+  overflow-wrap: anywhere;
+}
+
+/* 誰が、いつ。左から順に読める1行にまとめる */
+.ui-feed-item .ui-feed-item__meta {
+  margin-top: auto;
+  padding-top: 10px;
+  display: flex;
+  align-items: center;
+  gap: 4px 8px;
+  font-size: 0.74em;
+  color: var(--color-text-muted);
   min-width: 0;
 }
 
-.ui-feed-item .ui-feed-item__blog-title--link:hover {
-  text-decoration: underline;
-  color: var(--color-accent);
+.ui-feed-item .ui-feed-item__source {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-width: 0;
+  color: var(--color-text-secondary);
+  font-weight: 600;
+  text-decoration: none;
+  transition: color var(--transition-fast);
 }
 
-.ui-feed-item .ui-feed-item__blog-title--link span {
-  vertical-align: middle;
+.ui-feed-item .ui-feed-item__source:hover {
+  color: var(--color-accent);
+  text-decoration: underline;
+}
+
+.ui-feed-item .ui-feed-item__source img {
+  width: 16px;
+  height: 16px;
+  border-radius: 4px;
+  flex-shrink: 0;
+}
+
+.ui-feed-item .ui-feed-item__source span {
   overflow: hidden;
   text-overflow: ellipsis;
   white-space: nowrap;
 }
 
-.ui-feed-item .ui-feed-item__blog-title--link img {
-  display: inline-block;
-  width: 16px;
-  height: 16px;
-  vertical-align: middle;
-  margin-right: 6px;
-  border-radius: 4px;
-  opacity: 1;
-}
-
-.ui-feed-item .ui-feed-item__summary {
-  display: none;
-}
-
 .ui-feed-item .ui-feed-item__date {
-  color: var(--color-text-muted);
-  font-size: 0.7em;
+  flex-shrink: 0;
+  white-space: nowrap;
+}
+
+.ui-feed-item .ui-feed-item__source + .ui-feed-item__date::before {
+  content: "・";
+  margin-right: 4px;
+  opacity: 0.6;
+}
+
+/* はてブ数は選ぶ基準ではないので、端に小さく添える */
+.ui-feed-item .ui-feed-item__hatena {
   margin-left: auto;
+  flex-shrink: 0;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  color: var(--color-hatena);
+  font-weight: 700;
+}
+
+.ui-feed-item .ui-feed-item__hatena img {
+  width: 14px;
+  height: 14px;
 }
 
 /* ===== Blog List ===== */
@@ -886,6 +1111,8 @@ a.bento-card--link:focus-visible {
 .ui-container-blog {
   text-align: left;
   margin-top: 24px;
+  /* center だと、説明文のないソースのカードだけ幅が縮む */
+  justify-items: stretch;
 }
 
 .ui-blog {
@@ -950,6 +1177,17 @@ a.bento-card--link:focus-visible {
 .ui-blog .ui-blog__title:hover {
   color: var(--color-accent);
   text-decoration: none;
+}
+
+.ui-blog .ui-blog__shelf {
+  display: inline-block;
+  font-size: 0.68em;
+  font-weight: 700;
+  color: var(--color-accent);
+  background: var(--color-accent-subtle);
+  border-radius: var(--radius-pill);
+  padding: 2px 10px;
+  margin: 2px 0 4px;
 }
 
 .ui-blog .ui-blog__link {

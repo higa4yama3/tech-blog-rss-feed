@@ -4,9 +4,7 @@ import { SHELVES } from '../../resources/interest-profile.js';
 const formatWindow = (hours) => (hours % 24 === 0 ? `${hours / 24}日` : `${hours}時間`);
 
 /**
- * 今日の枠。棚の順に並べ、新着のなかった棚は isEmptySlot の印を付けて残す
- * 自由枠は棚ではないので、空なら出さない
- *
+ * 今日の枠のうち、棚ごとの4つ。棚の順に並べ、新しい記事のなかった棚は isEmptySlot の印を付けて残す
  * 要素はそのままカードの feedItem として使う。空き枠かどうかの分岐は feed-item.njk の中にある
  */
 export default async () => {
@@ -25,16 +23,8 @@ export default async () => {
       isEmptySlot: true,
       slotId: shelf.id,
       slotLabel: shelf.label,
-      emptyNote: `直近${formatWindow(shelf.pickWindowHours)}に新着なし`,
+      emptyNote: `この${formatWindow(shelf.pickWindowHours)}、新しい記事はありませんでした`,
       shelfCount: shelfModule.default.items.length,
-    });
-  }
-
-  const freePick = pickBySlot.get('free');
-  if (freePick) {
-    slots.push({
-      ...toSiteFeedItem(freePick),
-      slotLabel: `${freePick._custom.slotLabel} · ${freePick._custom.shelfLabel}`,
     });
   }
 
