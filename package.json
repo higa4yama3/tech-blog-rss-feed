@@ -1,6 +1,6 @@
 {
   "name": "tech-blog-rss-feed",
-  "description": "セキュリティ・論文・行政・遠い分野を、拍の違う4つの棚で読むRSSフィードを配信",
+  "description": "An RSS feed for the things I would not otherwise read: security, papers, public policy, and fields far from tech",
   "version": "1.0.0",
   "main": "",
   "scripts": {
@@ -24,10 +24,11 @@
   },
   "repository": {
     "type": "git",
-    "url": "git://github.com/yamadashy/tech-blog--rss-feed.git"
+    "url": "git+https://github.com/higa4yama3/tech-blog-rss-feed.git"
   },
+  "homepage": "https://higa4yama3.github.io/tech-blog-rss-feed/",
   "bugs": {
-    "url": "https://github.com/yamadashy/tech-blog-rss-feed/issues"
+    "url": "https://github.com/higa4yama3/tech-blog-rss-feed/issues"
   },
   "type": "module",
   "author": "yamadashy",

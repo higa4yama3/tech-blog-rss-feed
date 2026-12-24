@@ -1,45 +1,123 @@
-##### RSS (Customized)
+# tech-blog-rss-feed
 
-セキュリティ・論文・行政・遠い分野を、古くなる速さの違う4つの棚で読むRSSフィード。
-このリポジトリは [yamadashy/tech-blog-rss-feed](https://github.com/yamadashy/tech-blog-rss-feed) をフォークし、**デザインBento風** に変更させていただいたものです。
+An RSS feed for the things I would not otherwise read: security, research papers, public policy, and fields far from tech. One article per shelf, every day.
 
-##### 並べ方
-はてブや Hacker News の反応は並べ替えに使いません。皆が読んだ記事を上げると、反応の付かない論文や行政文書が沈むためです。
+**Site:** https://higa4yama3.github.io/tech-blog-rss-feed/
 
-- 棚: 記事の拍で分ける。鮮度の半減期はセキュリティ12時間、論文・研究14日、行政・政策30日、遠い分野は古くならない
-- 今日（`feeds/picks.atom.xml`）: 点数の上位5本ではなく、棚ごとに1本ずつと、棚を問わない「もう1本」。候補期間に新着のない棚は空ける
-- 棚別フィード: `feeds/shelf-<id>.atom.xml`（`security` / `papers` / `policy` / `far`）
-- 全件: `feeds/atom.xml`（時系列）
+![The top page: four picks, one per shelf, and one extra](docs/screenshot.jpg)
 
-##### サイトのカスタマイズ方法
-##### 1. フィードの追加・削除
-`src/resources/feed-info-list.ts` を編集します。ソースは必ずどれか1つの棚に置きます。
+## Why
+
+Most aggregators rank by popularity, so an article nobody has bookmarked yet (a new paper, a ministry report) never reaches the top. This feed does not use social signals for ranking at all. Hatena Bookmark counts are shown on the cards, but they do not move anything.
+
+Instead, sources are grouped into four shelves by how fast their articles go stale, and each shelf gives one article a day.
+
+## Shelves
+
+| Shelf | What is on it | Half-life |
+|---|---|---|
+| Security (`security`) | Advisories and write-ups that trace how an attack worked | 12 hours |
+| Papers (`papers`) | New papers, and explainers written by researchers | 14 days |
+| Policy (`policy`) | Reports, public comments and committee materials from Japan's Digital Agency and other ministries | 30 days |
+| Far afield (`far`) | Science, humanities, craft, infrastructure | never decays |
+
+## Feeds
+
+All paths are relative to `https://higa4yama3.github.io/tech-blog-rss-feed/`.
+
+| Feed | Path | Contents |
+|---|---|---|
+| Today | `feeds/picks.atom.xml` | One article per shelf, plus one extra from any shelf. A shelf with nothing new stays empty. |
+| One shelf | `feeds/shelf-<id>.atom.xml` | Up to 30 articles from that shelf, best first, at most 5 per source |
+| Everything | `feeds/atom.xml` | Every article, newest first |
+
+Today and the shelf feeds also come as `.rss.xml` and `.json`. Everything also comes as `feeds/rss.xml` and `feeds/feed.json`.
+
+## How articles are ranked
+
+```
+score = source weight × (1 + signals − penalties) × freshness
+```
+
+- **Signals and penalties** are regular expressions matched against the title. Most apply to one shelf only: "analysis of an attack" on Security, "negative result" on Papers, "public comment" on Policy. Penalties catch articles whose content is predictable from the title, such as monthly patch notes, product launches and personnel notices.
+- **Freshness** halves once per half-life of the shelf.
+- **Today** takes the best article published within each shelf's pick window (36 hours, 3 days, 3 days, 7 days). The half-life is capped at 24 hours for this, so the same paper does not stay on top for days.
+
+Every item in the JSON feeds carries `_custom.score`, `_custom.signals` and `_custom.penalties`, so an odd ranking can be traced back to its cause.
+
+## Customizing
+
+### Sources
+
+Edit [`src/resources/feed-info-list.ts`](src/resources/feed-info-list.ts). Every source belongs to exactly one shelf.
 
 ```typescript
 defineFeed({ label: 'piyolog', url: 'https://piyolog.hatenadiary.jp/feed', shelf: 'security' }),
-// 件数の多いソースはスコア順で上限まで残す。必ず読みたいソースは weight を上げる
 defineFeed({ label: '総務省', url: 'https://www.soumu.go.jp/news.rdf', shelf: 'policy', maxItemsInAggregate: 5 }),
 ```
 
-##### 2. 記事の選び方を変える
-基準は `src/resources/interest-profile.ts` にまとめています。
+| Option | Meaning |
+|---|---|
+| `shelf` | Which shelf the source sits on |
+| `weight` | Multiplier for the score. Default `1` |
+| `maxItemsInAggregate` | Cap for busy sources. The best-scored articles are kept, not the newest |
+| `cacheHours` | How long a fetched feed is reused. Default 1 hour. Raise it for rate-limited sources |
 
-- 棚（`SHELVES`）: 半減期 `halfLifeHours`、取り込む期間 `aggregateHours`、今日の一本の候補期間 `pickWindowHours`
-- 加点（`SIGNAL_PATTERNS`）: 手口の分析、反証・限界、意見募集、報告書・指針など。`shelves` で効かせる棚を限る
-- 減点（`DULL_PATTERNS`）: 定例の更新、製品発表、人事・式典・調達など、読む前から中身の予想がつく記事
-- `PICK_HALF_LIFE_HOURS`: 今日の一本を選ぶときの半減期の上限。論文や政策の記事が何日も居座らないようにする
+### Selection
 
-各記事の点数と根拠は JSON フィードの `_custom.score` / `signals` / `penalties` に出るので、違和感のある並びはそこから原因を辿れます。
+Edit [`src/resources/interest-profile.ts`](src/resources/interest-profile.ts).
 
-##### 3. ソースの健康診断
-`npm run feed-generate` の後に `npm run audit-sources` を実行すると、取得失敗・半年以上更新のないソース・件数上限なしで週20件を超えるソースを一覧します。
+| Name | Meaning |
+|---|---|
+| `SHELVES` | Label, description, half-life, aggregation window and pick window of each shelf |
+| `SIGNAL_PATTERNS` | Title patterns that add points |
+| `DULL_PATTERNS` | Title patterns that subtract points |
+| `PICK_HALF_LIFE_HOURS` | Upper limit of the half-life used when choosing today's articles |
 
-##### 初回セットアップ
+### Source health
 
-1. **リポジトリをフォーク**
+```bash
+npm run feed-generate
+```
 
-2. **GitHub Pages有効化**
-   - Settings → Pages → Source: `gh-pages` ブランチ
+```bash
+npm run audit-sources
+```
 
-##### ライセンス
-MIT
+The second command lists sources that failed to fetch, sources with no update in six months, and uncapped sources with more than 20 articles a week. The crawler also logs a warning for any source that was fetched but had no article inside its shelf's window.
+
+## Development
+
+Requires Node.js 24 (see `.tool-versions`).
+
+```bash
+npm ci
+```
+
+| Command | What it does |
+|---|---|
+| `npm run feed-generate` | Crawls the sources and writes the feeds to `src/site/feeds` |
+| `npm run site-build` | Builds the site into `public/` |
+| `npm run site-serve` | Builds and serves the site locally |
+| `npm run lint` | Biome, TypeScript and secretlint |
+| `npm test` | All tests, including the ones that reach the network |
+| `npm run test-internal` | Unit tests only |
+| `npm run test-external` | Fetches every source and checks that it returns articles |
+
+## Deployment
+
+[`generate-feed.yml`](.github/workflows/generate-feed.yml) crawls, builds and publishes to the `gh-pages` branch every 3 hours on weekdays, every 4 hours on weekends, and on every push to `main`. Setting `SITE_OFFLINE` to `'true'` in that workflow stops the crawl and publishes a placeholder page.
+
+To run your own copy:
+
+1. Fork this repository.
+2. Change the URLs and names in [`src/common/constants.ts`](src/common/constants.ts).
+3. In **Settings → Pages**, choose the `gh-pages` branch as the source.
+
+## Credits
+
+Forked from [yamadashy/tech-blog-rss-feed](https://github.com/yamadashy/tech-blog-rss-feed), which aggregates Japanese company tech blogs. The crawler and the site generator come from there. The shelves, the ranking and the Bento-style design were changed here.
+
+## License
+
+[MIT](LICENSE.txt)
