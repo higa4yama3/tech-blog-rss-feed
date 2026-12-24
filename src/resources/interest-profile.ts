@@ -89,9 +89,11 @@ export const SIGNAL_PATTERNS: SignalPattern[] = [
     points: 1,
   },
   {
+    // 遠い分野には効かせない。古くならない棚なので、料理や工作の「作ってみた」が1か月上に残る
     label: '作って確かめた',
     pattern: /作ってみた|作った|自作|試してみた|検証してみた|I built|We built|benchmark|ベンチマーク/i,
     points: 1,
+    shelves: ['security', 'papers'],
   },
   {
     label: '問い直す',

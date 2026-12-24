@@ -71,7 +71,6 @@ export const FEED_INFO_LIST: FeedInfo[] = [
   defineFeed({ label: 'Import AI', url: 'https://jack-clark.net/feed/', shelf: 'papers' }),
   defineFeed({ label: "Lil'Log", url: 'https://lilianweng.github.io/index.xml', shelf: 'papers' }),
   defineFeed({ label: 'Ahead of AI', url: 'https://magazine.sebastianraschka.com/feed', shelf: 'papers' }),
-  defineFeed({ label: 'The Gradient', url: 'https://thegradient.pub/rss/', shelf: 'papers' }),
   defineFeed({ label: 'BAIR', url: 'https://bair.berkeley.edu/blog/feed.xml', shelf: 'papers' }),
   defineFeed({
     label: 'Google Research',
@@ -120,7 +119,6 @@ export const FEED_INFO_LIST: FeedInfo[] = [
   // 遠い分野: 技術から離れた長文。反応の数では選ばない
   defineFeed({ label: '安宅和人', url: 'https://kaz-ataka.hatenablog.com/feed', shelf: 'far', weight: 1.6 }),
   defineFeed({ label: '落合陽一', url: 'https://note.com/ochyai/rss', shelf: 'far', maxItemsInAggregate: 3 }),
-  defineFeed({ label: 'SYNODOS', url: 'https://synodos.jp/feed/', shelf: 'far', maxItemsInAggregate: 3 }),
   defineFeed({ label: '考える人', url: 'https://kangaeruhito.jp/feed', shelf: 'far', maxItemsInAggregate: 3 }),
   defineFeed({ label: 'academist Journal', url: 'https://academist-cf.com/journal/?feed=rss2', shelf: 'far' }),
   defineFeed({
@@ -129,6 +127,7 @@ export const FEED_INFO_LIST: FeedInfo[] = [
     shelf: 'far',
     maxItemsInAggregate: 3,
   }),
+  defineFeed({ label: '東京銭湯', url: 'https://www.1010.or.jp/feed/', shelf: 'far', maxItemsInAggregate: 2 }),
   defineFeed({
     label: 'Quanta Magazine',
     url: 'https://www.quantamagazine.org/feed/',

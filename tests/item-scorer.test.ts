@@ -38,6 +38,12 @@ describe('scoreItem', () => {
     expect(scoreItem(createItem({ shelf: 'far', title }), { now }).signals).toEqual([]);
   });
 
+  it('古くならない遠い分野では「作ってみた」を加点しない', () => {
+    const title = 'パイの実キーマカレーなどを作ってみた';
+    expect(scoreItem(createItem({ shelf: 'far', title }), { now }).signals).toEqual([]);
+    expect(scoreItem(createItem({ shelf: 'papers', title }), { now }).signals).toEqual(['作って確かめた']);
+  });
+
   it('省庁の「開催しました」は政策の棚では減点せず、ほかの棚では減点する', () => {
     const title = 'データ戦略ワーキンググループ（第3回）を開催しました';
     const policy = scoreItem(createItem({ shelf: 'policy', title }), { now });
