@@ -110,8 +110,12 @@ const hasDistinctSummary = (body: string, title: string, boilerplate?: Boilerpla
   if (body.length < MIN_SUMMARY_LENGTH || boilerplate?.descriptions.has(body)) {
     return false;
   }
-  const titleHead = normalizeText(title).slice(0, 20);
-  return titleHead.length === 0 || !body.includes(titleHead);
+  // 説明が題で始まる場合と、題の途中（「Weekly Report: 」の後ろなど）をなぞっている場合の両方を見る
+  const normalizedTitle = normalizeText(title);
+  const titleHead = normalizedTitle.slice(0, 20);
+  const echoesTitleHead = titleHead.length > 0 && body.includes(titleHead);
+  const echoedInTitle = normalizedTitle.includes(body.slice(0, 20));
+  return !echoesTitleHead && !echoedInTitle;
 };
 
 const withReason = (body: string, maxLength: number, reason?: string): string =>
