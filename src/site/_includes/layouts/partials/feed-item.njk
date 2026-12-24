@@ -1,3 +1,15 @@
+{% if feedItem.isEmptySlot %}
+{# 今日の枠で、新着のなかった棚。分岐をここに置く理由は index.njk のコメント #}
+<div class='ui-feed-item ui-feed-item--empty'>
+    <div class='ui-feed-item__content'>
+        <div class='ui-feed-item__pick-reason'>{{ feedItem.slotLabel }}</div>
+        <p class='ui-feed-item__empty-note'>{{ feedItem.emptyNote }}</p>
+        {% if feedItem.shelfCount > 0 %}
+            <a class='ui-feed-item__empty-link' href='{{ page.url | relativeUrl }}shelves/{{ feedItem.slotId }}/'>棚の{{ feedItem.shelfCount }}件を見る →</a>
+        {% endif %}
+    </div>
+</div>
+{% else %}
 <div class='ui-feed-item'>
     <a class='ui-feed-item__og-image' href='{{ feedItem.url }}'>
         {% if feedItem.image %}
@@ -34,3 +46,4 @@
         <div class='ui-feed-item__date' title='{{ feedItem.pubDateForHuman }}'>{{ feedItem.diffDateForHuman }}</div>
     </div>
 </div>
+{% endif %}

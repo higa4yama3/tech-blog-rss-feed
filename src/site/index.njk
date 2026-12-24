@@ -12,22 +12,10 @@ eleventyComputed:
         <h2 class='ui-typography-heading'>今日<small>棚ごとに1本</small></h2>
         <p class='ui-text-note'>点数の上位を並べるのではなく、棚ごとに1本ずつ取っています。新着のない棚は空けたままにします（<a href="{{ constants.feedUrls.picks }}">RSS</a>）</p>
         <div class="ui-section-content--feature ui-layout-grid ui-layout-grid-3 ui-container-feed">
-            {% asyncEach slot in todaySlots %}
-                {% if slot.item %}
-                    {% set feedItem = slot.item %}
-                    {% set imageLoading = 'eager' %}
-                    {% include 'layouts/partials/feed-item.njk' %}
-                {% else %}
-                    <div class='ui-feed-item ui-feed-item--empty'>
-                        <div class='ui-feed-item__content'>
-                            <div class='ui-feed-item__pick-reason'>{{ slot.label }}</div>
-                            <p class='ui-feed-item__empty-note'>{{ slot.emptyNote }}</p>
-                            {% if slot.shelfCount > 0 %}
-                                <a class='ui-feed-item__empty-link' href='{{ page.url | relativeUrl }}shelves/{{ slot.id }}/'>棚の{{ slot.shelfCount }}件を見る →</a>
-                            {% endif %}
-                        </div>
-                    </div>
-                {% endif %}
+            {# include を if で包まない。Nunjucks は if の中の include を非同期と見なさず、画像の読み込みを待たずに次の要素へ進む #}
+            {% asyncEach feedItem in todaySlots %}
+                {% set imageLoading = 'eager' %}
+                {% include 'layouts/partials/feed-item.njk' %}
             {% endeach %}
         </div>
     </div>
