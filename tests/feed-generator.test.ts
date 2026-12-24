@@ -72,9 +72,15 @@ describe('FeedGenerator', () => {
       contentSnippet:
         '検討会（第4回）の開催情報と資料を掲載しました。詳しくは以下のページをご覧ください。関連する資料も掲載しています。',
     });
+    // 題の頭に接頭辞が付き、説明がその後ろをなぞる形
+    const prefixed = createItem({
+      title: 'Weekly Report: JPCERT/CCが「AIエージェントを用いた .NET Frameworkの脆弱性の悪用事例」を公開',
+      contentSnippet: 'JPCERT/CCが「AIエージェントを用いた .NET Frameworkの脆弱性の悪用事例」を公開',
+    });
     const short = createItem({ contentSnippet: 'General Science' });
-    const result = generate([echo, short], new Map());
+    const result = generate([echo, prefixed, short], new Map());
     expect(result.get(echo.link)?._custom.distinctSummary).toBe(false);
+    expect(result.get(prefixed.link)?._custom.distinctSummary).toBe(false);
     expect(result.get(short.link)?._custom.distinctSummary).toBe(false);
   });
 });
