@@ -204,9 +204,9 @@ export const DULL_PATTERNS: SignalPattern[] = [
     points: -1.5,
   },
   {
+    // JPCERT/CC の「Weekly Report: 個別の話題」は1件ずつ中身が違うので、ここでは減点しない
     label: '定例の更新',
-    pattern:
-      /月例|定例|Patch Tuesday|Critical Patch Update|セキュリティ更新プログラム|Weekly Report|ウイークリー|Friday Squid Blogging/i,
+    pattern: /月例|定例|Patch Tuesday|Critical Patch Update|セキュリティ更新プログラム|Friday Squid Blogging/i,
     points: -1.5,
     shelves: ['security'],
   },

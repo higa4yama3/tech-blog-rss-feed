@@ -226,9 +226,9 @@ export class FeedCrawler {
 
     // ブログごとの調整
     switch (feedInfo.label) {
-      case 'arXiv (HN 100pt+)':
+      case 'arXiv (HN)':
         // hnrss は検索条件ごとに同じ題とリンクを返すので、何の一覧かわかる名前にする
-        customFeed.title = 'arXiv（Hacker News で100pt以上）';
+        customFeed.title = 'arXiv（Hacker News で話題）';
         customFeed.link = 'https://arxiv.org/';
         break;
     }
@@ -293,6 +293,21 @@ export class FeedCrawler {
       });
 
       items.sort((a, b) => b.isoDate.localeCompare(a.isoDate));
+
+      // 取得はできても棚に1件も出ないソースを、ログで見つけられるようにする
+      if (items.length === 0 && feed.items.length > 0) {
+        const newestIsoDate =
+          feed.items
+            .map((feedItem) => feedItem.isoDate ?? '')
+            .sort()
+            .at(-1) || '日付なし';
+        logger.warn(
+          '[aggregate-feed] 取り込み期間内の記事がありません',
+          feedInfo.label,
+          `${feed.items.length}件中0件`,
+          `最新: ${newestIsoDate}`,
+        );
+      }
 
       for (const feedItem of items) {
         enrichedItems.push(enrichFeedItem(feedItem, feedInfo.shelf, feedInfo.label, feedInfo.weight));

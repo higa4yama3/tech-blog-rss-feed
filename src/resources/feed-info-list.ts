@@ -24,7 +24,13 @@ const defineFeed = ({ weight = 1, ...rest }: FeedInput): FeedInfo => ({ ...rest,
 // prettier-ignore
 export const FEED_INFO_LIST: FeedInfo[] = [
   // セキュリティ: 注意喚起（一次情報）と、手口を分析する書き手
-  defineFeed({ label: 'JPCERT/CC', url: 'https://www.jpcert.or.jp/rss/jpcert.rdf', shelf: 'security' }),
+  // 注意喚起のほかに「Weekly Report: 個別の話題」が週20件前後流れるので、スコア順で絞る
+  defineFeed({
+    label: 'JPCERT/CC',
+    url: 'https://www.jpcert.or.jp/rss/jpcert.rdf',
+    shelf: 'security',
+    maxItemsInAggregate: 8,
+  }),
   defineFeed({ label: 'JPCERT/CC Eyes', url: 'https://blogs.jpcert.or.jp/ja/atom.xml', shelf: 'security' }),
   defineFeed({
     label: 'IPA 重要なセキュリティ情報',
@@ -55,9 +61,34 @@ export const FEED_INFO_LIST: FeedInfo[] = [
   }),
 
   // 論文・研究: arXiv をそのまま取ると1日数百本になるので、人か反応で絞られた経路だけ入れる
+  // 題への加点がほとんど当たらない棚なので、並びはソースの重みで決まる。
+  // 論文そのものと個人の解説を上げ（1.3 / 1.2）、製品の話が混ざる研究所のブログを下げる（0.8）
   defineFeed({
-    label: 'arXiv (HN 100pt+)',
-    url: 'https://hnrss.org/newest?q=arxiv.org&points=100',
+    label: 'arXiv (HN)',
+    url: 'https://hnrss.org/newest?q=arxiv.org&points=30',
+    shelf: 'papers',
+    weight: 1.3,
+    maxItemsInAggregate: 5,
+  }),
+  defineFeed({ label: 'joisino', url: 'https://joisino.hatenablog.com/feed', shelf: 'papers', weight: 1.3 }),
+  defineFeed({ label: "Lil'Log", url: 'https://lilianweng.github.io/index.xml', shelf: 'papers', weight: 1.3 }),
+  // importai.substack.com は GitHub Actions から 403 になるので、同じ号が載る著者のサイトから取る
+  defineFeed({ label: 'Import AI', url: 'https://jack-clark.net/feed/', shelf: 'papers', weight: 1.2 }),
+  defineFeed({
+    label: 'Ahead of AI',
+    url: 'https://magazine.sebastianraschka.com/feed',
+    shelf: 'papers',
+    weight: 1.2,
+  }),
+  defineFeed({
+    label: 'Alignment Forum',
+    url: 'https://www.alignmentforum.org/feed.xml',
+    shelf: 'papers',
+    maxItemsInAggregate: 5,
+  }),
+  defineFeed({
+    label: 'BAIR',
+    url: 'https://bair.berkeley.edu/blog/feed.xml',
     shelf: 'papers',
     maxItemsInAggregate: 5,
   }),
@@ -65,29 +96,21 @@ export const FEED_INFO_LIST: FeedInfo[] = [
     label: 'Anthropic Research',
     url: 'https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_research.xml',
     shelf: 'papers',
+    weight: 0.8,
+    maxItemsInAggregate: 5,
   }),
-  defineFeed({ label: 'joisino', url: 'https://joisino.hatenablog.com/feed', shelf: 'papers' }),
-  // importai.substack.com は GitHub Actions から 403 になるので、同じ号が載る著者のサイトから取る
-  defineFeed({ label: 'Import AI', url: 'https://jack-clark.net/feed/', shelf: 'papers' }),
-  defineFeed({ label: "Lil'Log", url: 'https://lilianweng.github.io/index.xml', shelf: 'papers' }),
-  defineFeed({ label: 'Ahead of AI', url: 'https://magazine.sebastianraschka.com/feed', shelf: 'papers' }),
-  defineFeed({ label: 'BAIR', url: 'https://bair.berkeley.edu/blog/feed.xml', shelf: 'papers' }),
   defineFeed({
     label: 'Google Research',
     url: 'https://research.google/blog/rss/',
     shelf: 'papers',
+    weight: 0.8,
     maxItemsInAggregate: 5,
   }),
   defineFeed({
     label: 'Google DeepMind',
     url: 'https://deepmind.google/blog/rss.xml',
     shelf: 'papers',
-    maxItemsInAggregate: 5,
-  }),
-  defineFeed({
-    label: 'Alignment Forum',
-    url: 'https://www.alignmentforum.org/feed.xml',
-    shelf: 'papers',
+    weight: 0.8,
     maxItemsInAggregate: 5,
   }),
 
