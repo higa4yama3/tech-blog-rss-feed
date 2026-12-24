@@ -226,10 +226,14 @@ export class FeedCrawler {
 
     // ブログごとの調整
     switch (feedInfo.label) {
-      case 'arXiv (HN)':
-        // hnrss は検索条件ごとに同じ題とリンクを返すので、何の一覧かわかる名前にする
-        customFeed.title = 'arXiv（Hacker News で話題）';
-        customFeed.link = 'https://arxiv.org/';
+      // arXiv の検索 API は題が検索式そのもの、リンクが API の URL になるので、読める名前と一覧ページに替える
+      case 'arXiv: AI の攻撃面':
+        customFeed.title = 'arXiv（セキュリティ × LLM・エージェント）';
+        customFeed.link = 'https://arxiv.org/list/cs.CR/recent';
+        break;
+      case 'arXiv: 行政とデータ':
+        customFeed.title = 'arXiv（社会と計算機 × 行政）';
+        customFeed.link = 'https://arxiv.org/list/cs.CY/recent';
         break;
     }
 
