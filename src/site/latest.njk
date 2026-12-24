@@ -1,0 +1,34 @@
+---
+layout: layouts/main.njk
+eleventyComputed:
+    pageTitle: "新着｜{{ constants.siteTitle }}"
+    lastUpdated: "{{ lastModifiedBlogsDate }}"
+---
+
+{% include 'layouts/partials/nav.njk' %}
+
+{% set showShelf = true %}
+
+<section class="ui-section-content ui-section-feed">
+    <div class="ui-layout-container">
+        <h2 class='ui-typography-heading'>この1週間の新着<small>新しい順</small></h2>
+
+        {% asyncEach dateString, feedItems in feedItemsChunks %}
+            <h3 class='ui-section-content__feed-date-heading'>{{ dateString }}</h3>
+            <div class="ui-section-content--feature ui-layout-grid ui-layout-grid-3 ui-container-feed">
+                {% asyncEach feedItem in feedItems %}
+                    {% if loop.index <= 4 %}
+                        {% set imageLoading = 'eager' %}
+                    {% else %}
+                        {% set imageLoading = 'lazy' %}
+                    {% endif %}
+                    {% include 'layouts/partials/feed-item.njk' %}
+                {% endeach %}
+            </div>
+        {% endeach %}
+    </div>
+</section>
+
+<script>
+    {% include "scripts/index.ts" %}
+</script>

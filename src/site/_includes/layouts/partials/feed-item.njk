@@ -1,0 +1,53 @@
+{# 分岐をこの部品の中に置く理由は index.njk のコメント #}
+{% if feedItem.isEmptySlot %}
+{# 今日の枠で、新しい記事のなかった棚 #}
+<div class='ui-feed-item ui-feed-item--empty'>
+    <div class='ui-feed-item__content'>
+        <div class='ui-feed-item__shelf'>{{ feedItem.slotLabel }}</div>
+        <p class='ui-feed-item__empty-note'>{{ feedItem.emptyNote }}</p>
+        {% if feedItem.shelfCount > 0 %}
+            <a class='ui-feed-item__empty-link' href='{{ page.url | relativeUrl }}shelves/{{ feedItem.slotId }}/'>棚にある{{ feedItem.shelfCount }}本を見る →</a>
+        {% endif %}
+    </div>
+</div>
+{% else %}
+{% set pickReason = feedItem.pickReason or feedItem._custom.pickReason %}
+{# 棚の名前は、文脈でわからない場所（今日の枠、新着）だけに出す #}
+{% set shelfTag = feedItem.slotLabel or (feedItem._custom.shelfLabel if showShelf) %}
+{# サイトのロゴしか付いていない記事は、棚に並ぶと同じ絵の壁になるので、絵を出さない。
+   今日の枠は棚ごとに1本でロゴが並ばないので、そのまま出す #}
+{% set isTextCard = (not feedItem.image) or (feedItem._custom.genericImage and not feedItem.slotLabel) or feedItem.isExtra %}
+<div class='ui-feed-item{% if isTextCard %} ui-feed-item--text{% endif %}{% if feedItem.isExtra %} ui-feed-item--wide{% endif %}'>
+    {% if not isTextCard %}
+    <a class='ui-feed-item__og-image' href='{{ feedItem.url }}' tabindex='-1' aria-hidden='true'>
+        {% imageThumbnail feedItem.image.url, '', page.url | relativeUrl, imageLoading %}
+    </a>
+    {% endif %}
+    <div class='ui-feed-item__content'>
+        {% if shelfTag %}
+            <div class='ui-feed-item__shelf'>{{ shelfTag }}</div>
+        {% endif %}
+        <a class='ui-feed-item__title' href='{{ feedItem.url }}'>{{ feedItem._custom.originalTitle }}</a>
+        {% if pickReason %}
+            <div class='ui-feed-item__pick-reason'>{{ pickReason }}</div>
+        {% endif %}
+        {% if isTextCard and not feedItem.isExtra and feedItem._custom.distinctSummary and feedItem.content_html %}
+            <p class='ui-feed-item__summary'>{{ feedItem.content_html | truncate(160, true, "…") }}</p>
+        {% endif %}
+        <div class='ui-feed-item__meta'>
+            <a class='ui-feed-item__source' href='{{ page.url | relativeUrl }}blogs/{{ feedItem._custom.blogLinkMd5Hash }}'>
+              {% if feedItem._custom.favicon %}
+                {% imageIcon feedItem._custom.favicon, '', page.url | relativeUrl, imageLoading %}
+              {% endif %}
+              <span>{{ feedItem._custom.sourceLabel or feedItem._custom.blogTitle }}</span>
+            </a>
+            <span class='ui-feed-item__date' title='{{ feedItem.pubDateForHuman }}'>{{ feedItem.diffDateForHuman }}</span>
+            {% if feedItem._custom.hatenaCount > 0 %}
+                <span class='ui-feed-item__hatena' title='はてなブックマーク {{ feedItem._custom.hatenaCount }}件'>
+                    <img src='{{ page.url | relativeUrl }}images/hatenabookmark-icon.png' alt='はてなブックマーク' loading='lazy' width='14' height='14'>{{ feedItem._custom.hatenaCount }}
+                </span>
+            {% endif %}
+        </div>
+    </div>
+</div>
+{% endif %}

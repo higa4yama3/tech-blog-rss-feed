@@ -1,0 +1,32 @@
+{# トップの一番上。名乗りと行き先だけ。購読の案内は記事の下（subscribe-section.njk）に置く #}
+<section class="ui-section-content ui-top-section">
+    <div class="ui-layout-container">
+        <div class="bento-grid">
+            <div class="bento-card bento-card--hero">
+                <div class="bento-hero__inner">
+                    <div class="bento-hero__icon">
+                        <img src="{{ page.url | relativeUrl }}images/icon512-transparent.png" alt="" loading="eager" width="64" height="64" />
+                    </div>
+                    <h1 class="bento-hero__title">{{ constants.siteTitle }}</h1>
+                    <p class="bento-hero__desc">{% for phrase in constants.siteTagline %}<span>{{ phrase }}</span>{% endfor %}</p>
+                    <p class="bento-hero__lead">{% for phrase in constants.siteLead %}<span>{{ phrase }}</span>{% endfor %}</p>
+                </div>
+            </div>
+
+            <div class="bento-card bento-card--nav">
+                <a class="bento-nav__item {% if ['/'].includes(page.url) %}bento-nav__item--active{% endif %}" href="{{ page.url | relativeUrl }}">
+                    <span class="bento-nav__icon">{% include 'layouts/partials/icon-newspaper.njk' %}</span>
+                    <span class="bento-nav__label">今日</span>
+                </a>
+                <a class="bento-nav__item" href="{{ page.url | relativeUrl }}latest/">
+                    <span class="bento-nav__icon">{% include 'layouts/partials/icon-rss.njk' %}</span>
+                    <span class="bento-nav__label">新着</span>
+                </a>
+                <a class="bento-nav__item {% if ['/blogs/'].includes(page.url) %}bento-nav__item--active{% endif %}" href="{{ page.url | relativeUrl }}blogs/">
+                    <span class="bento-nav__icon">{% include 'layouts/partials/icon-book-stack.njk' %}</span>
+                    <span class="bento-nav__label">ソース</span>
+                </a>
+            </div>
+        </div>
+    </div>
+</section>

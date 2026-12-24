@@ -1,0 +1,48 @@
+---
+layout: layouts/main.njk
+eleventyComputed:
+    pageTitle: "{{ blogFeed.label or blogFeed.title }}｜{{ constants.siteTitle }}"
+    lastUpdated: "{{ blogFeed.lastUpdatedIso }}"
+pagination:
+    data: blogFeeds
+    size: 1
+    alias: blogFeed
+    addAllPagesToCollections: true
+permalink: "blogs/{{ blogFeed.linkMd5Hash }}/"
+---
+
+{% include 'layouts/partials/nav.njk' %}
+
+<section class="ui-section-content ui-section-feed">
+    <div class="ui-layout-container">
+        <h2 class='ui-typography-heading'>{{ blogFeed.label or blogFeed.title }}{% if blogFeed.shelfLabel %}<small>{{ blogFeed.shelfLabel }}の棚</small>{% endif %}</h2>
+        <div class='ui-container-blog-summary'>
+            <div class='ui-blog-summary'>
+                <a class='ui-blog-summary__link' href='{{ blogFeed.link }}'>{{ blogFeed.link }}</a>
+                <p class='ui-blog-summary__description'>{{ blogFeed.ogDescription }}</p>
+            </div>
+        </div>
+
+        <h3 class='ui-typography-heading'>最近の記事</h3>
+        <div class="ui-section-content--feature ui-layout-grid ui-layout-grid-3 ui-container-feed">
+            {% asyncEach feedItem in blogFeed.items %}
+                <div class='ui-feed-item ui-feed-item--text'>
+                    <div class='ui-feed-item__content'>
+                        <a class='ui-feed-item__title' href='{{ feedItem.link }}'>{{ feedItem.title }}</a>
+                        {% if feedItem.content_html %}
+                            <p class='ui-feed-item__summary'>{{ feedItem.content_html | truncate(160, true, "…") }}</p>
+                        {% endif %}
+                        <div class='ui-feed-item__meta'>
+                            <span class='ui-feed-item__date' title='{{ feedItem.pubDateForHuman }}'>{{ feedItem.diffDateForHuman }}</span>
+                            {% if feedItem.hatenaCount > 0 %}
+                                <span class='ui-feed-item__hatena' title='はてなブックマーク {{ feedItem.hatenaCount }}件'>
+                                    <img src='{{ page.url | relativeUrl }}images/hatenabookmark-icon.png' alt='はてなブックマーク' loading='lazy' width='14' height='14'>{{ feedItem.hatenaCount }}
+                                </span>
+                            {% endif %}
+                        </div>
+                    </div>
+                </div>
+            {% endeach %}
+        </div>
+    </div>
+</section>
