@@ -18,6 +18,7 @@ import {
   urlRemoveQueryParams,
 } from './common-util';
 import { type EnrichedFeedItem, enrichFeedItem } from './enriched-feed-item';
+import { fetchFeedXmlWithCache } from './feed-fetcher';
 import { capItemsPerSourceByScore } from './feed-item-processor';
 import { FeedValidator } from './feed-validator';
 import { logger } from './logger';
@@ -117,41 +118,13 @@ export class FeedCrawler {
       .withConcurrency(concurrency)
       .process(async (feedInfo) => {
         const [error, feed] = await to(
-          exponentialBackoff(async (attemptCount: number) => {
-            if (attemptCount > 0) {
-              logger.warn(`[fetch-feed] retry ${feedInfo.url}`);
+          (async () => {
+            const fetched = await fetchFeedXmlWithCache(feedInfo.url, feedInfo.cacheHours);
+            if (fetched.source === 'last-good') {
+              logger.warn('[fetch-feed] 取得に失敗したので、前回取れた内容を使います', feedInfo.label, feedInfo.url);
             }
-
-            const feedCacheKey = `feed-${textToMd5Hash(feedInfo.url)}`;
-            const feedCache = flatCacheCreate({
-              cacheId: feedCacheKey,
-              ttl: constants.fetchedFeedCacheDurationInHours * 60 * 60 * 1000,
-            });
-            const cachedData = feedCache.get<string>(feedCacheKey);
-            let feedData: string;
-
-            if (cachedData) {
-              logger.trace('[fetch-feed] cache hit', feedInfo.label, feedInfo.url);
-              feedData = cachedData;
-            } else {
-              const controller = new AbortController();
-              const timeoutId = setTimeout(() => controller.abort(), 30 * 1000);
-              const response = await fetch(feedInfo.url, { signal: controller.signal });
-              clearTimeout(timeoutId);
-              if (!response.ok) {
-                throw new Error(`HTTP Error: ${response.status}`);
-              }
-              feedData = await response.text();
-
-              // バリデーション
-              await this.feedValidator.assertXmlFeed('fetched-feed', feedData);
-
-              feedCache.set(feedCacheKey, feedData);
-              feedCache.save();
-            }
-
-            return (await this.rssParser.parseString(feedData)) as CustomRssParserFeed;
-          }),
+            return (await this.rssParser.parseString(fetched.feedData)) as CustomRssParserFeed;
+          })(),
         );
         if (error) {
           logger.error(

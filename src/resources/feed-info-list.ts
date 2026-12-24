@@ -11,6 +11,8 @@ export interface FeedInfo {
   weight: number;
   /** 集約時の件数上限。新しい順ではなくスコア順で残す */
   maxItemsInAggregate?: number;
+  /** 取得結果を使い回す時間。既定は1時間。更新が1日1回で、取得回数に制限のあるソースは長くする */
+  cacheHours?: number;
 }
 
 type FeedInput = Omit<FeedInfo, 'weight'> & { weight?: number };
@@ -61,6 +63,8 @@ export const FEED_INFO_LIST: FeedInfo[] = [
   defineFeed({
     label: 'arXiv: AI の攻撃面',
     url: 'https://export.arxiv.org/api/query?search_query=cat:cs.CR+AND+%28all:LLM+OR+all:agent%29&sortBy=submittedDate&sortOrder=descending&max_results=20',
+    // arXiv の API は取得の間隔に制限があり、更新も1日1回なので、半日は取り直さない
+    cacheHours: 12,
     shelf: 'papers',
     weight: 1.3,
     maxItemsInAggregate: 5,
@@ -68,6 +72,8 @@ export const FEED_INFO_LIST: FeedInfo[] = [
   defineFeed({
     label: 'arXiv: 行政とデータ',
     url: 'https://export.arxiv.org/api/query?search_query=cat:cs.CY+AND+%28all:government+OR+all:%22public+sector%22%29&sortBy=submittedDate&sortOrder=descending&max_results=20',
+    // arXiv の API は取得の間隔に制限があり、更新も1日1回なので、半日は取り直さない
+    cacheHours: 12,
     shelf: 'papers',
     weight: 1.3,
     maxItemsInAggregate: 5,
