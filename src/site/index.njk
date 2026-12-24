@@ -9,50 +9,48 @@ eleventyComputed:
 
 <section class="ui-section-content ui-section-feed ui-section-picks">
     <div class="ui-layout-container">
-        <h2 class='ui-typography-heading'>今日<small>棚ごとに1本</small></h2>
-        <p class='ui-text-note'>点数の上位を並べるのではなく、棚ごとに1本ずつ取っています。新着のない棚は空けたままにします（<a href="{{ constants.feedUrls.picks }}">RSS</a>）</p>
-        <div class="ui-section-content--feature ui-layout-grid ui-layout-grid-3 ui-container-feed">
-            {% asyncEach slot in todaySlots %}
-                {% if slot.item %}
-                    {% set feedItem = slot.item %}
-                    {% set imageLoading = 'eager' %}
-                    {% include 'layouts/partials/feed-item.njk' %}
-                {% else %}
-                    <div class='ui-feed-item ui-feed-item--empty'>
-                        <div class='ui-feed-item__content'>
-                            <div class='ui-feed-item__pick-reason'>{{ slot.label }}</div>
-                            <p class='ui-feed-item__empty-note'>{{ slot.emptyNote }}</p>
-                            {% if slot.shelfCount > 0 %}
-                                <a class='ui-feed-item__empty-link' href='{{ page.url | relativeUrl }}shelves/{{ slot.id }}/'>棚の{{ slot.shelfCount }}件を見る →</a>
-                            {% endif %}
-                        </div>
-                    </div>
-                {% endif %}
+        <h2 class='ui-typography-heading'>今日<small>{{ todayLabel }}</small></h2>
+        <p class='ui-text-note'>棚ごとに1本ずつ選んでいます。新しい記事のなかった棚は、空けたままにしています。</p>
+        {# include を if で包まない。Nunjucks は if の中の include を非同期と見なさず、画像の読み込みを待たずに次の要素へ進む #}
+        <div class="ui-today-grid">
+            {% asyncEach feedItem in todaySlots %}
+                {% set imageLoading = 'eager' %}
+                {% include 'layouts/partials/feed-item.njk' %}
+            {% endeach %}
+        </div>
+        <div class="ui-today-extra">
+            {% asyncEach feedItem in todayExtra %}
+                {% set imageLoading = 'eager' %}
+                {% include 'layouts/partials/feed-item.njk' %}
             {% endeach %}
         </div>
     </div>
 </section>
 
-<section class="ui-section-content ui-section-feed">
+<section class="ui-section-content ui-section-feed ui-section-shelves">
     <div class="ui-layout-container">
-        <h2 class='ui-typography-heading'>棚<small>拍の違う4つ</small></h2>
+        <h2 class='ui-typography-heading'>棚<small>古くなる速さで分けています</small></h2>
 
         {% asyncEach shelf in shelves %}
-            <h3 class='ui-section-content__feed-date-heading ui-shelf-heading'>
-                <a href='{{ page.url | relativeUrl }}shelves/{{ shelf.id }}/'>{{ shelf.label }}<small>{{ shelf.items.length }}件をすべて見る →</small></a>
-            </h3>
-            <p class='ui-text-note'>{{ shelf.note }}</p>
-            <div class="ui-section-content--feature ui-layout-grid ui-layout-grid-3 ui-container-feed">
-                {% asyncEach feedItem in shelf.previewItems %}
-                    {% set imageLoading = 'lazy' %}
-                    {% include 'layouts/partials/feed-item.njk' %}
-                {% endeach %}
+            <div class='ui-shelf'>
+                <h3 class='ui-shelf__heading'>
+                    <a href='{{ page.url | relativeUrl }}shelves/{{ shelf.id }}/'>{{ shelf.label }}<small>{{ shelf.items.length }}本すべて見る →</small></a>
+                </h3>
+                <p class='ui-text-note ui-shelf__note'>{{ shelf.note }}。</p>
+                <div class="ui-section-content--feature ui-layout-grid ui-layout-grid-3 ui-container-feed">
+                    {% asyncEach feedItem in shelf.previewItems %}
+                        {% set imageLoading = 'lazy' %}
+                        {% include 'layouts/partials/feed-item.njk' %}
+                    {% endeach %}
+                </div>
             </div>
         {% endeach %}
 
-        <p class='ui-text-note'><a href='{{ page.url | relativeUrl }}latest/'>棚に入らなかった記事も含めて、新着を時系列で見る →</a></p>
+        <p class='ui-text-note ui-section-shelves__more'><a href='{{ page.url | relativeUrl }}latest/'>棚に並ばなかった記事も、新しい順で見る →</a></p>
     </div>
 </section>
+
+{% include 'layouts/partials/subscribe-section.njk' %}
 
 <script>
     {% include "scripts/index.ts" %}

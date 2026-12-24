@@ -15,11 +15,11 @@ permalink: "shelves/{{ shelf.id }}/"
 
 <section class="ui-section-content ui-section-feed">
     <div class="ui-layout-container">
-        <h2 class='ui-typography-heading'>{{ shelf.label }}<small>スコア順</small></h2>
-        <p class='ui-text-note'>{{ shelf.note }}。この棚だけを購読する: <a href="{{ shelf.feedUrl }}">RSS</a></p>
+        <h2 class='ui-typography-heading'>{{ shelf.label }}<small>おすすめ順</small></h2>
+        <p class='ui-text-note'>{{ shelf.note }}。<a href="{{ shelf.feedUrl }}">この棚だけRSSで読む</a></p>
 
         {% if shelf.items.length == 0 %}
-            <p class='ui-text-note'>いまは記事がありません。</p>
+            <p class='ui-text-note'>いまは並べる記事がありません。</p>
         {% endif %}
         <div class="ui-section-content--feature ui-layout-grid ui-layout-grid-3 ui-container-feed ui-container-feed--hot">
             {% asyncEach feedItem in shelf.items %}

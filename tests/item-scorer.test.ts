@@ -59,12 +59,24 @@ describe('scoreItem', () => {
       '人事・式典・調達',
     ]);
     expect(
-      scoreItem(createItem({ shelf: 'security', title: 'Weekly Report 2026-12-23号' }), { now }).penalties,
+      scoreItem(createItem({ shelf: 'security', title: 'Patch Tuesday, December 2026 Edition' }), { now }).penalties,
     ).toEqual(['定例の更新']);
     expect(
       scoreItem(createItem({ shelf: 'papers', title: 'Our new model is now available in 40 countries' }), { now })
         .penalties,
     ).toEqual(['製品発表']);
+  });
+
+  it('JPCERT/CC の Weekly Report は話題ごとの記事なので減点しない', () => {
+    const result = scoreItem(
+      createItem({
+        shelf: 'security',
+        title: 'Weekly Report: JPCERT/CCが「AIエージェントを用いた脆弱性の悪用事例」を公開',
+      }),
+      { now },
+    );
+    expect(result.penalties).toEqual([]);
+    expect(result.signals).toEqual(['悪用を確認', 'AI の攻撃面']);
   });
 
   it('略語が英単語の一部に当たらない', () => {
@@ -122,6 +134,15 @@ describe('scoreItem', () => {
 describe('formatPickReason', () => {
   it('加点の根拠を3つまで並べる', () => {
     expect(formatPickReason({ score: 1, signals: ['a', 'b', 'c', 'd'], penalties: [] })).toBe('a · b · c');
+  });
+
+  it('点数にだけ使う手がかりは、選んだ理由に出さない', () => {
+    const result = scoreItem(
+      createItem({ shelf: 'policy', title: 'デジタル庁情報システム調達改革検討会の資料を掲載しました' }),
+      { now },
+    );
+    expect(result.signals).toEqual(['検討の過程', 'デジタル・産業政策']);
+    expect(formatPickReason(result)).toBe('検討の過程');
   });
 
   it('加点がなければ空', () => {

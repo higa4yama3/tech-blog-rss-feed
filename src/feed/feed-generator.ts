@@ -9,7 +9,12 @@ import type { PickSlot, PickSlotId } from './feed-item-processor';
 import { type ItemScore, formatPickReason, scoreItem } from './item-scorer';
 import { logger } from './logger';
 
-const FREE_SLOT_LABEL = '自由枠';
+// 棚を問わない枠の呼び名
+const FREE_SLOT_LABEL = 'もう1本';
+// 同じ画像・同じ説明文がこの数以上の記事に付いていたら、記事のものではなくサイトの定型とみなす
+const BOILERPLATE_MIN_USES = 3;
+// カードに出す本文の冒頭として短すぎる長さ
+const MIN_SUMMARY_LENGTH = 40;
 
 export interface FeedDistributionSet {
   atom: string;
@@ -33,6 +38,8 @@ export interface GenerateFeedOptions {
   prependReason?: boolean;
   /** 今日の枠。記事の URL から引く */
   slotByLink?: Map<string, PickSlotId>;
+  /** 3記事以上に使い回されている画像の URL と OG の説明文。サイトの定型 */
+  boilerplate?: Boilerplate;
   scoreBySourceAndLink?: Map<string, ItemScore>;
 }
 
@@ -61,20 +68,54 @@ const formatItemTitle = (feedItem: EnrichedFeedItem, prefixShelf: boolean): stri
   return `${prefix}${feedItem.title ?? ''} | ${feedItem.blogTitle}`;
 };
 
-const getItemDescription = (
+interface Boilerplate {
+  imageUrls: Set<string>;
+  descriptions: Set<string>;
+}
+
+const normalizeText = (text: string) => text.replace(/(\n|\t+|\s+)/g, ' ').trim();
+
+const getOgDescription = (feedItem: EnrichedFeedItem, feedItemOgObjectMap: OgObjectMap): string =>
+  normalizeText(feedItemOgObjectMap.get(feedItem.link)?.ogDescription ?? '');
+
+/** 2回以上出てきた値のうち、定型とみなす回数に届いたもの */
+const collectRepeated = (values: string[]): Set<string> => {
+  const counts = new Map<string, number>();
+  for (const value of values) {
+    if (value) {
+      counts.set(value, (counts.get(value) ?? 0) + 1);
+    }
+  }
+  return new Set([...counts].filter(([, count]) => count >= BOILERPLATE_MIN_USES).map(([value]) => value));
+};
+
+/**
+ * 記事の説明文。OG の説明がサイト共通の定型文（省庁のサイトなど）なら、フィードの本文を使う
+ */
+const getItemBody = (
   feedItem: EnrichedFeedItem,
   feedItemOgObjectMap: OgObjectMap,
-  maxLength: number,
-  reason?: string,
+  boilerplate?: Boilerplate,
 ): string => {
-  const snippet = (feedItem.summary || feedItem.contentSnippet || '').replace(/(\n|\t+|\s+)/g, ' ');
-  const ogDescription = feedItemOgObjectMap.get(feedItem.link)?.ogDescription?.replace(/(\n|\t+|\s+)/g, ' ') ?? '';
-  const body = ogDescription || snippet;
-  if (reason) {
-    return textTruncate(`${reason}\n${body}`, maxLength);
+  const snippet = normalizeText(feedItem.summary || feedItem.contentSnippet || '');
+  const ogDescription = getOgDescription(feedItem, feedItemOgObjectMap);
+  if (ogDescription && !boilerplate?.descriptions.has(ogDescription)) {
+    return ogDescription;
   }
-  return textTruncate(body, maxLength);
+  return snippet || ogDescription;
 };
+
+/** 題をなぞっただけでなく、記事ごとに違う中身が書かれているか。カードに本文の冒頭を出すかの判断に使う */
+const hasDistinctSummary = (body: string, title: string, boilerplate?: Boilerplate): boolean => {
+  if (body.length < MIN_SUMMARY_LENGTH || boilerplate?.descriptions.has(body)) {
+    return false;
+  }
+  const titleHead = normalizeText(title).slice(0, 20);
+  return titleHead.length === 0 || !body.includes(titleHead);
+};
+
+const withReason = (body: string, maxLength: number, reason?: string): string =>
+  textTruncate(reason ? `${reason}\n${body}` : body, maxLength);
 
 // 同じ URL が複数のソースに載ることがあり、ソースで棚と重みが変わるので組で引く
 const scoreKey = (feedItem: EnrichedFeedItem) => `${feedItem.sourceLabel}\n${feedItem.link}`;
@@ -100,6 +141,11 @@ export class FeedGenerator {
       scoreBySourceAndLink.set(scoreKey(item), scoreItem(item, { now }));
     }
 
+    const boilerplate: Boilerplate = {
+      imageUrls: collectRepeated(feedItems.map((item) => feedItemOgObjectMap.get(item.link)?.customOgImage?.url ?? '')),
+      descriptions: collectRepeated(feedItems.map((item) => getOgDescription(item, feedItemOgObjectMap))),
+    };
+
     const build = (items: EnrichedFeedItem[], basename: string, options: Partial<GenerateFeedOptions>) =>
       this.buildDistribution(items, feedItemOgObjectMap, hatenaCountMap, {
         id: `${constants.siteUrlStem}/feeds/${basename}`,
@@ -108,6 +154,7 @@ export class FeedGenerator {
         description: constants.feedDescription,
         feedLinks: distributionFeedLinks(basename),
         scoreBySourceAndLink,
+        boilerplate,
         ...options,
       });
 
@@ -119,6 +166,7 @@ export class FeedGenerator {
       feedLinks: constants.feedUrls,
       prefixShelf: true,
       scoreBySourceAndLink,
+      boilerplate,
     });
 
     const shelves = {} as Record<ShelfId, FeedDistributionSet>;
@@ -137,7 +185,7 @@ export class FeedGenerator {
         'picks',
         {
           title: `${constants.feedTitle} (今日)`,
-          description: '棚ごとに1本ずつ。新着のない棚は空ける',
+          description: '毎日、棚ごとに1本ずつ。新しい記事のなかった棚は空けています',
           prefixShelf: true,
           prependReason: true,
           slotByLink: new Map(picks.map(({ slot, item }) => [item.link, slot])),
@@ -189,6 +237,7 @@ export class FeedGenerator {
       }
 
       const itemScore = getItemScore(feedItem);
+      const body = getItemBody(feedItem, feedItemOgObjectMap, options.boilerplate);
       const pickReason = formatPickReason(itemScore);
       const descriptionReason = options.prependReason ? pickReason : undefined;
       const shelfLabel = SHELF_BY_ID.get(feedItem.shelf)?.label ?? feedItem.shelf;
@@ -201,10 +250,8 @@ export class FeedGenerator {
         id: feedItemId,
         guid: feedItemId,
         title: escapeTextForXml(formatItemTitle(feedItem, options.prefixShelf ?? false)),
-        description: escapeTextForXml(
-          getItemDescription(feedItem, feedItemOgObjectMap, descriptionLength, descriptionReason),
-        ),
-        content: escapeTextForXml(getItemDescription(feedItem, feedItemOgObjectMap, contentLength, descriptionReason)),
+        description: escapeTextForXml(withReason(body, descriptionLength, descriptionReason)),
+        content: escapeTextForXml(withReason(body, contentLength, descriptionReason)),
         link: feedItem.link,
         category: categories,
         author:
@@ -224,6 +271,9 @@ export class FeedGenerator {
               blogLink: feedItem.blogLink,
               blogLinkMd5Hash: textToMd5Hash(feedItem.blogLink),
               favicon: ogObject?.favicon,
+              // 省庁や arXiv は全記事が同じロゴなので、棚では絵を出さず本文の冒頭を見せる
+              genericImage: !ogImage?.url || (options.boilerplate?.imageUrls.has(ogImage.url) ?? false),
+              distinctSummary: hasDistinctSummary(body, feedItem.title ?? '', options.boilerplate),
               pickReason: escapeTextForXml(pickReason),
               shelf: feedItem.shelf,
               shelfLabel,

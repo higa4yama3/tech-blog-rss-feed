@@ -4,6 +4,7 @@ import {
   SHELF_BY_ID,
   SIGNAL_MAX_POINTS,
   SIGNAL_PATTERNS,
+  SILENT_SIGNAL_LABELS,
   type SignalPattern,
 } from '../resources/interest-profile';
 import type { EnrichedFeedItem } from './enriched-feed-item';
@@ -55,5 +56,9 @@ export const scoreItem = (item: EnrichedFeedItem, options: ScoreOptions = {}): I
   };
 };
 
-/** 選んだ理由の短い文字列。加点がなければ空 */
-export const formatPickReason = (itemScore: ItemScore): string => itemScore.signals.slice(0, 3).join(' · ');
+/** 選んだ理由の短い文字列。読む人に意味のある手がかりだけを並べる。なければ空 */
+export const formatPickReason = (itemScore: ItemScore): string =>
+  itemScore.signals
+    .filter((label) => !SILENT_SIGNAL_LABELS.has(label))
+    .slice(0, 3)
+    .join(' · ');

@@ -7,11 +7,16 @@ export default {
   siteUrl: `${siteUrl}`,
   siteUrlStem: siteUrlStem,
   siteTitle: 'RSS',
-  siteDescription: 'セキュリティ・論文・行政・遠い分野を、拍の違う4つの棚で読むRSSフィード',
+  // ひとこと目。トップの一番上と、検索結果・SNS の説明に出る
+  // 文節で区切って持つ。狭い画面では、この切れ目でだけ折り返す
+  siteTagline: ['あっ、ふだん読まないものを', '読むためのRSSフィード'],
+  siteLead: ['セキュリティ、論文、行政、遠い分野。', '毎日、棚ごとに1本ずつ。'],
+  siteDescription:
+    'あっ、ふだん読まないものを読むためのRSSフィード。セキュリティ、論文、行政、遠い分野を、毎日、棚ごとに1本ずつ。',
 
   // フィード設定（atom/rss/json は全件を時系列で並べたもの）
   feedTitle: 'RSS',
-  feedDescription: 'セキュリティ・論文・行政・遠い分野を、拍の違う4つの棚で読むRSSフィード',
+  feedDescription: 'ふだん読まないものを読むためのRSSフィード。セキュリティ、論文、行政、遠い分野',
   feedLanguage: 'ja',
   feedCopyright: 'higa4yama3/tech-blog-rss-feed',
   feedGenerator: 'higa4yama3/tech-blog-rss-feed',

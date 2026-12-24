@@ -24,7 +24,13 @@ const defineFeed = ({ weight = 1, ...rest }: FeedInput): FeedInfo => ({ ...rest,
 // prettier-ignore
 export const FEED_INFO_LIST: FeedInfo[] = [
   // セキュリティ: 注意喚起（一次情報）と、手口を分析する書き手
-  defineFeed({ label: 'JPCERT/CC', url: 'https://www.jpcert.or.jp/rss/jpcert.rdf', shelf: 'security' }),
+  // 注意喚起のほかに「Weekly Report: 個別の話題」が週20件前後流れるので、スコア順で絞る
+  defineFeed({
+    label: 'JPCERT/CC',
+    url: 'https://www.jpcert.or.jp/rss/jpcert.rdf',
+    shelf: 'security',
+    maxItemsInAggregate: 8,
+  }),
   defineFeed({ label: 'JPCERT/CC Eyes', url: 'https://blogs.jpcert.or.jp/ja/atom.xml', shelf: 'security' }),
   defineFeed({
     label: 'IPA 重要なセキュリティ情報',
@@ -33,17 +39,11 @@ export const FEED_INFO_LIST: FeedInfo[] = [
   }),
   defineFeed({ label: 'piyolog', url: 'https://piyolog.hatenadiary.jp/feed', shelf: 'security' }),
   defineFeed({ label: 'GMO Flatt Security', url: 'https://blog.flatt.tech/feed', shelf: 'security' }),
-  defineFeed({ label: '徳丸浩の日記', url: 'https://blog.tokumaru.org/feeds/posts/default', shelf: 'security' }),
   defineFeed({ label: 'Krebs on Security', url: 'https://krebsonsecurity.com/feed/', shelf: 'security' }),
   defineFeed({ label: 'Schneier on Security', url: 'https://www.schneier.com/feed/atom/', shelf: 'security' }),
   defineFeed({
     label: 'Google Project Zero',
     url: 'https://googleprojectzero.blogspot.com/feeds/posts/default',
-    shelf: 'security',
-  }),
-  defineFeed({
-    label: 'Google Security Blog',
-    url: 'https://security.googleblog.com/feeds/posts/default',
     shelf: 'security',
   }),
   defineFeed({ label: 'PortSwigger Research', url: 'https://portswigger.net/research/rss', shelf: 'security' }),
@@ -54,10 +54,43 @@ export const FEED_INFO_LIST: FeedInfo[] = [
     shelf: 'security',
   }),
 
-  // 論文・研究: arXiv をそのまま取ると1日数百本になるので、人か反応で絞られた経路だけ入れる
+  // 論文・研究: 人が選んだ経路（個人の解説、研究所のブログ）と、検索式で絞った arXiv
+  // 題への加点がほとんど当たらない棚なので、並びはソースの重みで決まる。
+  // 論文そのものと個人の解説を上げ（1.3 / 1.2）、製品の話が混ざる研究所のブログを下げる（0.8）
+  // arXiv は検索 API を使い、関心のある切り口だけを新しい順に取る。分野ごとのフィードは1日の本数が多すぎる
   defineFeed({
-    label: 'arXiv (HN 100pt+)',
-    url: 'https://hnrss.org/newest?q=arxiv.org&points=100',
+    label: 'arXiv: AI の攻撃面',
+    url: 'https://export.arxiv.org/api/query?search_query=cat:cs.CR+AND+%28all:LLM+OR+all:agent%29&sortBy=submittedDate&sortOrder=descending&max_results=20',
+    shelf: 'papers',
+    weight: 1.3,
+    maxItemsInAggregate: 5,
+  }),
+  defineFeed({
+    label: 'arXiv: 行政とデータ',
+    url: 'https://export.arxiv.org/api/query?search_query=cat:cs.CY+AND+%28all:government+OR+all:%22public+sector%22%29&sortBy=submittedDate&sortOrder=descending&max_results=20',
+    shelf: 'papers',
+    weight: 1.3,
+    maxItemsInAggregate: 5,
+  }),
+  defineFeed({ label: 'joisino', url: 'https://joisino.hatenablog.com/feed', shelf: 'papers', weight: 1.3 }),
+  defineFeed({ label: "Lil'Log", url: 'https://lilianweng.github.io/index.xml', shelf: 'papers', weight: 1.3 }),
+  // importai.substack.com は GitHub Actions から 403 になるので、同じ号が載る著者のサイトから取る
+  defineFeed({ label: 'Import AI', url: 'https://jack-clark.net/feed/', shelf: 'papers', weight: 1.2 }),
+  defineFeed({
+    label: 'Ahead of AI',
+    url: 'https://magazine.sebastianraschka.com/feed',
+    shelf: 'papers',
+    weight: 1.2,
+  }),
+  defineFeed({
+    label: 'Alignment Forum',
+    url: 'https://www.alignmentforum.org/feed.xml',
+    shelf: 'papers',
+    maxItemsInAggregate: 5,
+  }),
+  defineFeed({
+    label: 'BAIR',
+    url: 'https://bair.berkeley.edu/blog/feed.xml',
     shelf: 'papers',
     maxItemsInAggregate: 5,
   }),
@@ -65,29 +98,21 @@ export const FEED_INFO_LIST: FeedInfo[] = [
     label: 'Anthropic Research',
     url: 'https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_research.xml',
     shelf: 'papers',
+    weight: 0.8,
+    maxItemsInAggregate: 5,
   }),
-  defineFeed({ label: 'joisino', url: 'https://joisino.hatenablog.com/feed', shelf: 'papers' }),
-  // importai.substack.com は GitHub Actions から 403 になるので、同じ号が載る著者のサイトから取る
-  defineFeed({ label: 'Import AI', url: 'https://jack-clark.net/feed/', shelf: 'papers' }),
-  defineFeed({ label: "Lil'Log", url: 'https://lilianweng.github.io/index.xml', shelf: 'papers' }),
-  defineFeed({ label: 'Ahead of AI', url: 'https://magazine.sebastianraschka.com/feed', shelf: 'papers' }),
-  defineFeed({ label: 'BAIR', url: 'https://bair.berkeley.edu/blog/feed.xml', shelf: 'papers' }),
   defineFeed({
     label: 'Google Research',
     url: 'https://research.google/blog/rss/',
     shelf: 'papers',
+    weight: 0.8,
     maxItemsInAggregate: 5,
   }),
   defineFeed({
     label: 'Google DeepMind',
     url: 'https://deepmind.google/blog/rss.xml',
     shelf: 'papers',
-    maxItemsInAggregate: 5,
-  }),
-  defineFeed({
-    label: 'Alignment Forum',
-    url: 'https://www.alignmentforum.org/feed.xml',
-    shelf: 'papers',
+    weight: 0.8,
     maxItemsInAggregate: 5,
   }),
 
@@ -102,12 +127,6 @@ export const FEED_INFO_LIST: FeedInfo[] = [
   defineFeed({ label: 'デジタル庁 note', url: 'https://digital-gov.note.jp/rss', shelf: 'policy', weight: 1.3 }),
   defineFeed({ label: '総務省', url: 'https://www.soumu.go.jp/news.rdf', shelf: 'policy', maxItemsInAggregate: 5 }),
   defineFeed({
-    label: 'e-Gov 意見募集',
-    url: 'https://public-comment.e-gov.go.jp/rss/pcm_list.xml',
-    shelf: 'policy',
-    maxItemsInAggregate: 5,
-  }),
-  defineFeed({
     label: 'RIETI',
     url: 'https://www.rieti.go.jp/jp/rss/index.rdf',
     shelf: 'policy',
@@ -120,14 +139,12 @@ export const FEED_INFO_LIST: FeedInfo[] = [
   defineFeed({ label: '安宅和人', url: 'https://kaz-ataka.hatenablog.com/feed', shelf: 'far', weight: 1.6 }),
   defineFeed({ label: '落合陽一', url: 'https://note.com/ochyai/rss', shelf: 'far', maxItemsInAggregate: 3 }),
   defineFeed({ label: '考える人', url: 'https://kangaeruhito.jp/feed', shelf: 'far', maxItemsInAggregate: 3 }),
-  defineFeed({ label: 'academist Journal', url: 'https://academist-cf.com/journal/?feed=rss2', shelf: 'far' }),
   defineFeed({
     label: 'デイリーポータルZ',
     url: 'https://dailyportalz.jp/feed/headline',
     shelf: 'far',
     maxItemsInAggregate: 3,
   }),
-  defineFeed({ label: '東京銭湯', url: 'https://www.1010.or.jp/feed/', shelf: 'far', maxItemsInAggregate: 2 }),
   defineFeed({
     label: 'Quanta Magazine',
     url: 'https://www.quantamagazine.org/feed/',

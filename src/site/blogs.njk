@@ -1,7 +1,7 @@
 ---
 layout: layouts/main.njk
 eleventyComputed:
-    pageTitle: "ソース一覧｜{{ constants.siteTitle }}"
+    pageTitle: "読んでいるソース｜{{ constants.siteTitle }}"
     lastUpdated: "{{ lastModifiedBlogsDate }}"
 ---
 
@@ -9,7 +9,7 @@ eleventyComputed:
 
 <section class="ui-section-content ui-section-blog">
     <div class="ui-layout-container">
-        <h2 class='ui-typography-heading'>ソース一覧<small>（更新順）</small></h2>
+        <h2 class='ui-typography-heading'>読んでいるソース<small>更新の新しい順</small></h2>
         <div class="ui-section-content--feature ui-layout-grid ui-layout-grid-3 ui-container-blog">
             {% asyncEach blogFeed in blogFeeds %}
                 <div class='ui-blog'>
@@ -21,7 +21,8 @@ eleventyComputed:
                         {% endif %}
                     </a>
                     <div class='ui-blog__content'>
-                        <a class='ui-blog__title' href='./{{ blogFeed.linkMd5Hash }}/'>{{ blogFeed.title }}</a>
+                        <a class='ui-blog__title' href='./{{ blogFeed.linkMd5Hash }}/'>{{ blogFeed.label or blogFeed.title }}</a>
+                        {% if blogFeed.shelfLabel %}<div class='ui-blog__shelf'>{{ blogFeed.shelfLabel }}</div>{% endif %}
                         <a class='ui-blog__link' href='{{ blogFeed.link }}'>{{ blogFeed.link }}</a>
                         {% if blogFeed.ogDescription %}
                             <div class='ui-blog__description'>{{ blogFeed.ogDescription | truncate(200, true, "...") }}</div>

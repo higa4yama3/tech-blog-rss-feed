@@ -18,6 +18,7 @@ export default async () => {
       id: shelf.id,
       label: shelf.label,
       note: shelf.note,
+      pace: shelf.pace,
       items,
       previewItems: items.filter((item) => !pickedUrls.has(item.url)).slice(0, constants.shelfPreviewItems),
       feedUrl: `${constants.feedsBaseUrl}shelf-${shelf.id}.atom.xml`,

@@ -12,8 +12,10 @@ export type ShelfId = 'security' | 'papers' | 'policy' | 'far';
 export interface ShelfDefinition {
   id: ShelfId;
   label: string;
-  /** 棚の説明。トップと棚ページに出す */
+  /** 棚の説明。トップと棚ページ、フィードの説明に出す。読む人に向けた文で書く */
   note: string;
+  /** 古くなる速さをひとことで。購読欄に出す */
+  pace: string;
   /** 棚の中での鮮度の半減期（時間）。Infinity は古くならない */
   halfLifeHours: number;
   /** ソースから取り込む期間（時間） */
@@ -29,6 +31,8 @@ export interface SignalPattern {
   points: number;
   /** 効かせる棚。省くと全棚 */
   shelves?: ShelfId[];
+  /** 点数には入れるが、カードの「選んだ理由」には出さない */
+  silent?: boolean;
 }
 
 const HOURS_PER_DAY = 24;
@@ -38,7 +42,8 @@ export const SHELVES: ShelfDefinition[] = [
   {
     id: 'security',
     label: 'セキュリティ',
-    note: '注意喚起と手口の分析。半日で古くなる',
+    note: '注意喚起と、手口を追った記事。半日もすれば古くなるので、今日のうちに',
+    pace: '半日で入れ替わる',
     halfLifeHours: 12,
     aggregateHours: 7 * HOURS_PER_DAY,
     pickWindowHours: 36,
@@ -46,7 +51,8 @@ export const SHELVES: ShelfDefinition[] = [
   {
     id: 'papers',
     label: '論文・研究',
-    note: '新しい論文と、研究者による解説。2週間は読める',
+    note: '新しい論文と、研究者が自分の言葉で書いた解説。2週間は並べておきます',
+    pace: '2週間は並べておく',
     halfLifeHours: 14 * HOURS_PER_DAY,
     aggregateHours: 30 * HOURS_PER_DAY,
     pickWindowHours: 72,
@@ -54,7 +60,8 @@ export const SHELVES: ShelfDefinition[] = [
   {
     id: 'policy',
     label: '行政・政策',
-    note: 'デジタル庁ほか省庁の動き、意見募集、報告書。1か月は効く',
+    note: 'デジタル庁をはじめ、省庁の報告書や意見募集、検討会の資料。1か月は効きます',
+    pace: '1か月は効く',
     halfLifeHours: 30 * HOURS_PER_DAY,
     aggregateHours: 30 * HOURS_PER_DAY,
     pickWindowHours: 72,
@@ -62,7 +69,8 @@ export const SHELVES: ShelfDefinition[] = [
   {
     id: 'far',
     label: '遠い分野',
-    note: '科学・人文・手仕事・インフラ。古くならないものを置く',
+    note: '科学、人文、手仕事、インフラ。技術から離れた読みもの。古くならないので、急がずに',
+    pace: '急がずに読める',
     halfLifeHours: Number.POSITIVE_INFINITY,
     aggregateHours: 30 * HOURS_PER_DAY,
     pickWindowHours: 7 * HOURS_PER_DAY,
@@ -170,8 +178,10 @@ export const SIGNAL_PATTERNS: SignalPattern[] = [
     shelves: ['policy'],
   },
   {
-    // 総務省・経産省・意見募集は件数が多いので、件数上限で残す側をこの語で決める
+    // 総務省など件数の多いソースで、件数上限で残す側をこの語で決める。
+    // デジタル庁の記事には題に「デジタル庁」があるだけで当たるので、選んだ理由としては出さない
     label: 'デジタル・産業政策',
+    silent: true,
     pattern:
       /デジタル|\bAI\b|人工知能|データ|個人情報|プライバシー|サイバー|セキュリティ|マイナンバー|クラウド|情報システム|\bDX\b|ガバメント|スタートアップ|地域|産業政策|イノベーション|\bdigital\b|\bdata\b|service design/i,
     points: 1,
@@ -180,6 +190,8 @@ export const SIGNAL_PATTERNS: SignalPattern[] = [
 ];
 
 export const SIGNAL_MAX_POINTS = 3;
+
+export const SILENT_SIGNAL_LABELS = new Set(SIGNAL_PATTERNS.filter(({ silent }) => silent).map(({ label }) => label));
 
 /** 読む前から中身の予想がつく記事 */
 export const DULL_PATTERNS: SignalPattern[] = [
@@ -204,9 +216,9 @@ export const DULL_PATTERNS: SignalPattern[] = [
     points: -1.5,
   },
   {
+    // JPCERT/CC の「Weekly Report: 個別の話題」は1件ずつ中身が違うので、ここでは減点しない
     label: '定例の更新',
-    pattern:
-      /月例|定例|Patch Tuesday|Critical Patch Update|セキュリティ更新プログラム|Weekly Report|ウイークリー|Friday Squid Blogging/i,
+    pattern: /月例|定例|Patch Tuesday|Critical Patch Update|セキュリティ更新プログラム|Friday Squid Blogging/i,
     points: -1.5,
     shelves: ['security'],
   },

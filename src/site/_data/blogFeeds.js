@@ -3,6 +3,7 @@ import relativeTime from 'dayjs/plugin/relativeTime';
 import timezone from 'dayjs/plugin/timezone';
 import utc from 'dayjs/plugin/utc';
 import 'dayjs/locale/ja';
+import { SHELF_BY_ID } from '../../resources/interest-profile.js';
 
 dayjs.extend(relativeTime);
 dayjs.extend(timezone);
@@ -16,6 +17,7 @@ export default async () => {
 
   // データ調整
   for (const blogFeed of blogFeeds) {
+    blogFeed.shelfLabel = SHELF_BY_ID.get(blogFeed.shelf)?.label ?? '';
     const lastUpdated = blogFeed.items[0]?.isoDate;
 
     if (lastUpdated) {
