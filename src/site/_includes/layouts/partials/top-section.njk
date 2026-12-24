@@ -9,7 +9,7 @@
                     </div>
                     <h1 class="bento-hero__title">{{ constants.siteTitle }}</h1>
                     <p class="bento-hero__desc">
-                        あっ、好きな記事をまとめた<br>RSSフィード
+                        セキュリティ・論文・行政・遠い分野。<br>拍の違う4つの棚
                     </p>
                 </div>
             </div>
@@ -17,14 +17,12 @@
             {# RSS Feed Card #}
             <div class="bento-card bento-card--rss bento-card--rss-list">
                 <div class="bento-card__label">{% include 'layouts/partials/icon-rss.njk' %} RSS Feeds</div>
-                <p class="bento-card__hint">まずは今日の{{ constants.picksMaxItems }}本。Core は企業ブログまとめ。トピック別は各トピックのページから。</p>
-                {% set feedUrlRows = [
-                    { label: '今日の' ~ constants.picksMaxItems ~ '本', url: constants.feedUrls.picks, id: 'feed-url-picks' },
-                    { label: 'Core', url: constants.feedUrls.core, id: 'feed-url-core' },
-                    { label: 'Discover', url: constants.feedUrls.discover, id: 'feed-url-discover' },
-                    { label: 'Headlines', url: constants.feedUrls.headlines, id: 'feed-url-headlines' },
-                    { label: 'はてなIT人気', url: constants.feedUrls.hatenaIt, id: 'feed-url-hatena-it' }
-                ] %}
+                <p class="bento-card__hint">まずは「今日」。棚は古くなる速さが違うので、別々に購読できます。</p>
+                {% set feedUrlRows = [{ label: '今日', url: constants.feedUrls.picks, id: 'feed-url-picks' }] %}
+                {% for shelf in shelves %}
+                    {% set feedUrlRows = (feedUrlRows.push({ label: shelf.label, url: shelf.feedUrl, id: 'feed-url-shelf-' ~ shelf.id }), feedUrlRows) %}
+                {% endfor %}
+                {% set feedUrlRows = (feedUrlRows.push({ label: '全件', url: constants.feedUrls.atom, id: 'feed-url-all' }), feedUrlRows) %}
                 {% for row in feedUrlRows %}
                 <div class="bento-card__url-row">
                     <span class="bento-card__url-label">{{ row.label }}</span>
@@ -38,7 +36,7 @@
             <div class="bento-card bento-card--stats">
                 <div class="bento-stat">
                     <span class="bento-stat__value">{{ blogFeeds | length }}</span>
-                    <span class="bento-stat__label">ブログ数</span>
+                    <span class="bento-stat__label">ソース数</span>
                 </div>
                 <div class="bento-stat">
                     <span class="bento-stat__value">{% set totalItems = 0 %}{% for dateString, feedItems in feedItemsChunks %}{% set totalItems = totalItems + feedItems.length %}{% endfor %}{{ totalItems }}</span>
@@ -65,13 +63,9 @@
                     <span class="bento-nav__icon">{% include 'layouts/partials/icon-rss.njk' %}</span>
                     <span class="bento-nav__label">新着</span>
                 </a>
-                <a class="bento-nav__item" href="{{ page.url | relativeUrl }}hot/" aria-label="人気">
-                    <span class="bento-nav__icon">{% include 'layouts/partials/icon-flame.njk' %}</span>
-                    <span class="bento-nav__label">人気</span>
-                </a>
-                <a class="bento-nav__item {% if ['/blogs/'].includes(page.url) %}bento-nav__item--active{% endif %}" href="{{ page.url | relativeUrl }}blogs/" aria-label="ブログ一覧">
+                <a class="bento-nav__item {% if ['/blogs/'].includes(page.url) %}bento-nav__item--active{% endif %}" href="{{ page.url | relativeUrl }}blogs/" aria-label="ソース一覧">
                     <span class="bento-nav__icon">{% include 'layouts/partials/icon-book-stack.njk' %}</span>
-                    <span class="bento-nav__label">ブログ一覧</span>
+                    <span class="bento-nav__label">ソース一覧</span>
                 </a>
             </div>
         </div>

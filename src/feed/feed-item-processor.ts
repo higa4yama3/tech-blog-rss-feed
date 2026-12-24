@@ -1,52 +1,39 @@
-import { URL } from 'node:url';
 import dayjs from 'dayjs';
 import constants from '../common/constants';
-import { CORE_OUTPUT_TIERS, type FeedTier } from '../resources/feed-tier';
-import type { TopicId } from '../resources/interest-profile';
+import { PICK_HALF_LIFE_HOURS, SHELVES, type ShelfDefinition, type ShelfId } from '../resources/interest-profile';
 import type { EnrichedFeedItem } from './enriched-feed-item';
-import type { FeedItemHatenaCountMap } from './feed-crawler';
-import { type ItemScore, formatPickReason, getHatenaCount, scoreItem } from './item-scorer';
+import { type ItemScore, scoreItem } from './item-scorer';
 
-const normalizeTitleKey = (title: string): string => title.replace(/\s+/g, '').slice(0, 30);
+/** 今日の枠。棚ごとに1つと、棚を問わない自由枠 */
+export type PickSlotId = ShelfId | 'free';
 
-const getHostname = (link: string): string => {
-  try {
-    return new URL(link).hostname.replace(/^www\./, '');
-  } catch {
-    return '';
-  }
-};
+export interface PickSlot {
+  slot: PickSlotId;
+  item: EnrichedFeedItem;
+}
 
 type ScoredItem = { item: EnrichedFeedItem; itemScore: ItemScore };
 
-// はてな人気・HN は1つのフィードに別々のサイトの記事が並ぶので、記事のドメインを出どころとみなす
-const AGGREGATOR_TIERS: FeedTier[] = ['hotentry', 'signal'];
-const getOriginKey = (item: EnrichedFeedItem): string =>
-  AGGREGATOR_TIERS.includes(item.sourceTier) ? `host:${getHostname(item.link)}` : item.sourceLabel;
+const normalizeTitleKey = (title: string): string => title.replace(/\s+/g, '').slice(0, 30);
 
-const scoreItems = (
-  items: EnrichedFeedItem[],
-  hatenaCountMap: FeedItemHatenaCountMap,
-  now: dayjs.Dayjs,
-  halfLifeHours?: number,
-): ScoredItem[] =>
-  items
-    .map((item) => ({ item, itemScore: scoreItem(item, hatenaCountMap, { now, halfLifeHours }) }))
-    .sort((a, b) => b.itemScore.score - a.itemScore.score || b.item.isoDate.localeCompare(a.item.isoDate));
+const sortByScore = (entries: ScoredItem[]): ScoredItem[] =>
+  entries.sort((a, b) => b.itemScore.score - a.itemScore.score || b.item.isoDate.localeCompare(a.item.isoDate));
+
+const scoreItems = (items: EnrichedFeedItem[], now: dayjs.Dayjs, halfLifeHours?: number): ScoredItem[] =>
+  sortByScore(items.map((item) => ({ item, itemScore: scoreItem(item, { now, halfLifeHours }) })));
 
 /**
  * 量の多いソースを、新しい順ではなくスコア順で上限まで残す
  */
 export const capItemsPerSourceByScore = (
   items: EnrichedFeedItem[],
-  hatenaCountMap: FeedItemHatenaCountMap,
   maxItemsBySource: Map<string, number>,
   now: dayjs.Dayjs = dayjs(),
 ): EnrichedFeedItem[] => {
   const countBySource = new Map<string, number>();
   const kept: EnrichedFeedItem[] = [];
 
-  for (const { item } of scoreItems(items, hatenaCountMap, now)) {
+  for (const { item } of scoreItems(items, now)) {
     const maxItems = maxItemsBySource.get(item.sourceLabel);
     const count = countBySource.get(item.sourceLabel) ?? 0;
     if (maxItems !== undefined && count >= maxItems) {
@@ -59,78 +46,31 @@ export const capItemsPerSourceByScore = (
   return kept.sort((a, b) => b.isoDate.localeCompare(a.isoDate));
 };
 
-export const filterByTiers = (items: EnrichedFeedItem[], tiers: FeedTier[]): EnrichedFeedItem[] =>
-  items.filter((item) => tiers.includes(item.sourceTier));
-
-export const filterCuratedIdidBookmarks = (items: EnrichedFeedItem[]): EnrichedFeedItem[] => {
-  const segment = constants.ididBookmarkPathSegment;
-  return items.filter(
-    (item) => item.sourceLabel === 'iDID' && (item.link.includes(`/${segment}/`) || item.link.includes(`/${segment}`)),
-  );
-};
-
-export const selectHatenaItItems = (items: EnrichedFeedItem[], now: dayjs.Dayjs = dayjs()): EnrichedFeedItem[] => {
-  const windowStart = now.subtract(constants.hatenaItWindowHours, 'hour');
-  const blocklist = new Set(constants.hatenaItDomainBlocklist);
-
-  const filtered = items
-    .filter((item) => item.sourceTier === 'hotentry')
-    .filter((item) => dayjs(item.isoDate).isAfter(windowStart))
-    .filter((item) => (item.hatenaBookmarkCountFromRss ?? 0) >= constants.hatenaItMinBookmarkCount)
-    .filter((item) => {
-      const host = getHostname(item.link);
-      return !blocklist.has(host);
-    })
-    .sort(
-      (a, b) =>
-        (b.hatenaBookmarkCountFromRss ?? 0) - (a.hatenaBookmarkCountFromRss ?? 0) || b.isoDate.localeCompare(a.isoDate),
-    );
-
-  const domainCounts = new Map<string, number>();
-  const limited: EnrichedFeedItem[] = [];
-
-  for (const item of filtered) {
-    const host = getHostname(item.link);
-    const count = domainCounts.get(host) ?? 0;
-    if (count >= constants.hatenaItMaxItemsPerDomain) {
-      continue;
-    }
-    domainCounts.set(host, count + 1);
-    limited.push(item);
-    if (limited.length >= constants.hatenaItMaxItems) {
-      break;
-    }
-  }
-
-  return limited;
-};
-
 /**
- * 今週の人気。はてブが付いた記事を、半減期を長めにしたスコアで並べる
+ * 棚の中身。棚の半減期で採点し、スコア順に並べる。1ソースあたりの件数に上限がある
  */
-export const scoreDiscoverItems = (
+export const selectShelfItems = (
   items: EnrichedFeedItem[],
-  hatenaCountMap: FeedItemHatenaCountMap,
+  shelfId: ShelfId,
   now: dayjs.Dayjs = dayjs(),
 ): EnrichedFeedItem[] => {
-  const windowStart = now.subtract(constants.discoverWindowDays, 'day');
-  const candidates = items
-    .filter((item) => CORE_OUTPUT_TIERS.includes(item.sourceTier) || item.sourceTier === 'research')
-    .filter((item) => dayjs(item.isoDate).isAfter(windowStart))
-    .filter((item) => getHatenaCount(item, hatenaCountMap) >= constants.discoverMinHatenaCount);
-
+  const usedLinks = new Set<string>();
   const countBySource = new Map<string, number>();
   const selected: EnrichedFeedItem[] = [];
 
-  for (const { item } of scoreItems(candidates, hatenaCountMap, now, constants.discoverHalfLifeHours)) {
-    const originKey = getOriginKey(item);
-    const count = countBySource.get(originKey) ?? 0;
-    if (count >= constants.discoverMaxItemsPerSource) {
+  for (const { item } of scoreItems(
+    items.filter((item) => item.shelf === shelfId),
+    now,
+  )) {
+    const sourceCount = countBySource.get(item.sourceLabel) ?? 0;
+    // 重みの高いソースや更新の多いソースだけで棚が埋まらないようにする
+    if (usedLinks.has(item.link) || sourceCount >= constants.shelfMaxItemsPerSource) {
       continue;
     }
-    countBySource.set(originKey, count + 1);
+    usedLinks.add(item.link);
+    countBySource.set(item.sourceLabel, sourceCount + 1);
     selected.push(item);
-    if (selected.length >= constants.discoverMaxItems) {
+    if (selected.length >= constants.shelfMaxItems) {
       break;
     }
   }
@@ -138,97 +78,52 @@ export const scoreDiscoverItems = (
   return selected;
 };
 
-/**
- * 今日の5本。pool には自分のソースに加え、はてな人気・HN を混ぜてよい
- * 1ソース（はてな人気・HN は1ドメイン）1本、tier ごとの枠、同じ記事の重複を除いた上でスコア順に取る
- */
-export const selectPicksItems = (
-  pool: EnrichedFeedItem[],
-  hatenaCountMap: FeedItemHatenaCountMap,
-  now: dayjs.Dayjs = dayjs(),
-): EnrichedFeedItem[] => {
-  const maxItems = constants.picksMaxItems;
-  const windowStart = now.subtract(constants.picksWindowHours, 'hour');
-  const tierLimits = constants.picksMaxItemsPerTier;
-
+/** 今日の一本の候補。棚の候補期間に出た記事を、居座らないよう短い半減期で採点する */
+const scorePickCandidates = (items: EnrichedFeedItem[], shelf: ShelfDefinition, now: dayjs.Dayjs): ScoredItem[] => {
+  const windowStart = now.subtract(shelf.pickWindowHours, 'hour');
+  const halfLifeHours = Math.min(shelf.halfLifeHours, PICK_HALF_LIFE_HOURS);
   const candidates = scoreItems(
-    pool.filter((item) => dayjs(item.isoDate).isAfter(windowStart)),
-    hatenaCountMap,
+    items.filter((item) => item.shelf === shelf.id && dayjs(item.isoDate).isAfter(windowStart)),
     now,
+    halfLifeHours,
   );
+  // 減点だけが付いた記事で枠を埋めない。空いた枠はそのまま見せる
+  return candidates.filter(({ itemScore }) => itemScore.penalties.length === 0 || itemScore.signals.length > 0);
+};
 
-  const picks: ScoredItem[] = [];
+/**
+ * 今日の枠。点数の上位5本ではなく、棚ごとに1本ずつ取る
+ * 候補期間に新着のない棚は枠を空ける。最後の自由枠は、残りの中で一番点の高い記事
+ * 1ソース1本、同じ記事の重複は除く
+ */
+export const selectPicks = (items: EnrichedFeedItem[], now: dayjs.Dayjs = dayjs()): PickSlot[] => {
+  const picks: PickSlot[] = [];
   const usedSources = new Set<string>();
   const usedLinks = new Set<string>();
   const usedTitleKeys = new Set<string>();
-  const countByTier = new Map<FeedTier, number>();
 
-  const tryAdd = (entry: ScoredItem) => {
-    const { item } = entry;
-    if (picks.length >= maxItems) {
+  const takeFirstUnused = (slot: PickSlotId, candidates: ScoredItem[]) => {
+    const entry = candidates.find(
+      ({ item }) =>
+        !usedSources.has(item.sourceLabel) &&
+        !usedLinks.has(item.link) &&
+        !usedTitleKeys.has(normalizeTitleKey(item.title ?? '')),
+    );
+    if (!entry) {
       return;
     }
-    const originKey = getOriginKey(item);
-    const titleKey = normalizeTitleKey(item.title ?? '');
-    const tierCount = countByTier.get(item.sourceTier) ?? 0;
-    const tierLimit = tierLimits[item.sourceTier];
-    if (
-      usedSources.has(originKey) ||
-      usedLinks.has(item.link) ||
-      usedTitleKeys.has(titleKey) ||
-      (tierLimit !== undefined && tierCount >= tierLimit)
-    ) {
-      return;
-    }
-    usedSources.add(originKey);
-    usedLinks.add(item.link);
-    usedTitleKeys.add(titleKey);
-    countByTier.set(item.sourceTier, tierCount + 1);
-    picks.push(entry);
+    usedSources.add(entry.item.sourceLabel);
+    usedLinks.add(entry.item.link);
+    usedTitleKeys.add(normalizeTitleKey(entry.item.title ?? ''));
+    picks.push({ slot, item: entry.item });
   };
 
-  const essentialEntries = candidates.filter(({ item }) => item.sourceTier === 'essential');
-  for (const entry of essentialEntries.slice(0, constants.picksEssentialReservedSlots)) {
-    tryAdd(entry);
-  }
+  const candidatesByShelf = SHELVES.map((shelf) => ({ shelf, candidates: scorePickCandidates(items, shelf, now) }));
 
-  for (const entry of candidates) {
-    tryAdd(entry);
+  for (const { shelf, candidates } of candidatesByShelf) {
+    takeFirstUnused(shelf.id, candidates);
   }
+  takeFirstUnused('free', sortByScore(candidatesByShelf.flatMap(({ candidates }) => candidates)));
 
-  return picks.sort((a, b) => b.itemScore.score - a.itemScore.score).map(({ item }) => item);
+  return picks;
 };
-
-/**
- * トピック棚。直近の記事をトピックで絞り、スコア順に並べる
- */
-export const selectTopicItems = (
-  pool: EnrichedFeedItem[],
-  hatenaCountMap: FeedItemHatenaCountMap,
-  topicId: TopicId,
-  now: dayjs.Dayjs = dayjs(),
-): EnrichedFeedItem[] => {
-  const windowStart = now.subtract(constants.topicWindowDays, 'day');
-  const usedLinks = new Set<string>();
-  const selected: EnrichedFeedItem[] = [];
-
-  for (const { item, itemScore } of scoreItems(
-    pool.filter((item) => dayjs(item.isoDate).isAfter(windowStart)),
-    hatenaCountMap,
-    now,
-  )) {
-    if (!itemScore.topics.includes(topicId) || usedLinks.has(item.link)) {
-      continue;
-    }
-    usedLinks.add(item.link);
-    selected.push(item);
-    if (selected.length >= constants.topicMaxItems) {
-      break;
-    }
-  }
-
-  return selected;
-};
-
-export const buildPickReason = (item: EnrichedFeedItem, hatenaCountMap: FeedItemHatenaCountMap): string =>
-  formatPickReason(scoreItem(item, hatenaCountMap));

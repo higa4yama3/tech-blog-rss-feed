@@ -733,7 +733,8 @@ a.bento-card--link:focus-visible {
   -webkit-box-orient: vertical;
   display: -webkit-box;
   overflow: hidden;
-  word-break: break-all;
+  /* 英語の題を単語の途中で折らない。切れ目のない長い文字列だけ折る */
+  overflow-wrap: anywhere;
   color: var(--color-text);
   transition: color var(--transition-fast);
 }
@@ -755,6 +756,33 @@ a.bento-card--link:focus-visible {
   font-size: 0.7em;
   color: var(--color-text-muted);
   margin: 0 0 6px;
+}
+
+/* 今日の枠で、新着のなかった棚 */
+.ui-feed-item.ui-feed-item--empty {
+  background: transparent;
+  border: 1px dashed var(--color-border-hover);
+  box-shadow: none;
+  cursor: default;
+  justify-content: center;
+  min-height: 160px;
+}
+
+.ui-feed-item.ui-feed-item--empty:hover {
+  transform: none;
+  box-shadow: none;
+  border-color: var(--color-border-hover);
+}
+
+.ui-feed-item .ui-feed-item__empty-note {
+  font-size: 0.85em;
+  color: var(--color-text-muted);
+  margin: 0 0 8px;
+}
+
+.ui-feed-item .ui-feed-item__empty-link {
+  font-size: 0.8em;
+  font-weight: 600;
 }
 
 .ui-shelf-heading a {
