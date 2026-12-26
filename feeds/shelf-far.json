@@ -1,0 +1,1130 @@
+{
+    "version": "https://jsonfeed.org/version/1",
+    "title": "RSS (遠い分野)",
+    "home_page_url": "https://higa4yama3.github.io/tech-blog-rss-feed/feeds/shelf-far.atom.xml",
+    "feed_url": "https://higa4yama3.github.io/tech-blog-rss-feed/feeds/shelf-far.json",
+    "description": "科学、人文、手仕事、インフラ。技術から離れた読みもの。古くならないので、急がずに",
+    "icon": "https://higa4yama3.github.io/tech-blog-rss-feed/images/icon.png",
+    "items": [
+        {
+            "id": "https://note.com/ochyai/n/n70a3d9d1337b",
+            "content_html": "問い直す\n落合陽一です．連載「身のまわりの計算」の第2回では，黒い猫の毛を計算した．今回は番外で，家の中よりずっと大きいものを計算する．2075年までの，日本の移動と国土である． 2026年の12月24日に，国土交通省の検討会で話をした．「新時代の幹線公共交通ネットワークのあり方に関する検討会」という長い名前の会で，新幹線や飛行機のように都市と都市を結ぶ太い足が，これから何のためにあってどんな役割を持つのかを，長い目で考え直している．僕の受け持ちは2075年までの移動と国土の話だったので，人口もAIも電気も移動も，高いほうと低いほうの二つの数で挟んで並べた． 資料の本編は32枚ある．順に並べ",
+            "url": "https://note.com/ochyai/n/n70a3d9d1337b",
+            "title": "計算で運べるものが全部運べた後に，体はなぜ動くのか．国交省で話した2075年までの移動と国土 | 落合陽一",
+            "summary": "問い直す\n落合陽一です．連載「身のまわりの計算」の第2回では，黒い猫の毛を計算した．今回は番外で，家の中よりずっと大きいものを計算する．2075年までの，日本の移動と国土である． 2026年の12月24日に，国土交通省の検討会で話をした．「新時代の幹線公共交通ネットワークのあり方に関する検討会」という長い名前の会で，新幹線や飛行機のように都市と都市を結ぶ太い足が，これから何のためにあってどんな役割",
+            "image": {
+                "url": "https://assets.st-note.com/production/uploads/images/355197978/rectangle_large_type_2_2f7fffbb089fcdcb4c12ada6e01ffe93.png?fit=bounds&quality=85&width=1280",
+                "type": "png"
+            },
+            "date_modified": "2026-12-25T11:30:30.000Z",
+            "date_published": "2026-12-25T11:30:30.000Z",
+            "tags": [
+                "遠い分野"
+            ],
+            "_custom": {
+                "hatenaCount": 0,
+                "originalTitle": "計算で運べるものが全部運べた後に，体はなぜ動くのか．国交省で話した2075年までの移動と国土",
+                "blogTitle": "落合陽一",
+                "blogLink": "https://note.com/ochyai",
+                "blogLinkMd5Hash": "2d999f933e2bc87c5281cc3adba1f418",
+                "favicon": "https://assets.st-note.com/poc-image/manual/note-common-images/production/svg/production.ico",
+                "genericImage": false,
+                "distinctSummary": true,
+                "pickReason": "問い直す",
+                "shelf": "far",
+                "shelfLabel": "遠い分野",
+                "sourceLabel": "落合陽一",
+                "score": 2,
+                "signals": [
+                    "問い直す"
+                ],
+                "penalties": []
+            }
+        },
+        {
+            "id": "https://kaz-ataka.hatenablog.com/entry/2026/12/13/154407",
+            "content_html": "Nagara River Estuary Barrage, near the mouth of the Kiso Three Rivers, Kuwana, Mie, Japan. Leica M10-P, Summilux-M 50mm f/1.4 ASPH., RAW.Physical AIでは日本に強みがあるという話をよく聞くが、本当にそう思うか、と聞かれることが増えた。日本はロボットに強い。精密機械にもセンサーにも強い。だからPhysical AIには勝ち筋があるという。そんなに単純な話なのだろうか。一方で僕は、この話には通常語られているのとは少し異なる、かなり大きな可能性があるとも思…",
+            "url": "https://kaz-ataka.hatenablog.com/entry/2026/12/13/154407",
+            "title": "AとDのあいだ ―― サイバー革命の次のフロンティア | ニューロサイエンスとマーケティングの間 - Between Neuroscience and Marketing",
+            "summary": "Nagara River Estuary Barrage, near the mouth of the Kiso Three Rivers, Kuwana, Mie, Japan. Leica M10-P, Summilux-M 50mm f/1.4 ASPH., RAW.Physical AIでは日本に強みがあるという話をよく聞くが、本当にそう思うか、と聞かれることが増えた。日本はロボットに強い",
+            "image": {
+                "url": "https://cdn.image.st-hatena.com/image/scale/60d1417abd7ff604becbbbe9cf5aa30beb7cac9a/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fk%2Fkaz_ataka%2F20260903%2F20260903114058.jpg",
+                "alt": "AとDのあいだ ―― サイバー革命の次のフロンティア - ニューロサイエンスとマーケティングの間 - Between Neuroscience and Marketing",
+                "type": "jpg"
+            },
+            "date_modified": "2026-12-13T06:44:07.000Z",
+            "date_published": "2026-12-13T06:44:07.000Z",
+            "tags": [
+                "遠い分野"
+            ],
+            "_custom": {
+                "hatenaCount": 5,
+                "originalTitle": "AとDのあいだ ―― サイバー革命の次のフロンティア",
+                "blogTitle": "ニューロサイエンスとマーケティングの間 - Between Neuroscience and Marketing",
+                "blogLink": "https://kaz-ataka.hatenablog.com/",
+                "blogLinkMd5Hash": "548a3a5e91862da19d979a7480a7b255",
+                "favicon": "https://kaz-ataka.hatenablog.com/icon/favicon",
+                "genericImage": false,
+                "distinctSummary": true,
+                "pickReason": "",
+                "shelf": "far",
+                "shelfLabel": "遠い分野",
+                "sourceLabel": "安宅和人",
+                "score": 1.6,
+                "signals": [],
+                "penalties": []
+            }
+        },
+        {
+            "id": "https://kaz-ataka.hatenablog.com/entry/2026/12/06/140100",
+            "content_html": "Old stone walls and steps returning to the forest, Matsuno, in the upper reaches of the Shimanto River, Ehime, Japan. Leica M10-P, Summilux-M 50mm f/1.4 ASPH., RAW. 先日、シェアリングエコノミー協会の10周年イベント「シェアサミット2026」で、キーセッション「SHARE THE FUTURE ―AI時代の豊かさとは」に登壇した。山口周さん、協会代表理事の上田祐司さんと僕の三人を、WIRED日本版編集長の松島倫明さんがモデレートする…",
+            "url": "https://kaz-ataka.hatenablog.com/entry/2026/12/06/140100",
+            "title": "Not ready to share——シェアの上流にあるコモンズ・エコノミー | ニューロサイエンスとマーケティングの間 - Between Neuroscience and Marketing",
+            "summary": "Old stone walls and steps returning to the forest, Matsuno, in the upper reaches of the Shimanto River, Ehime, Japan. Leica M10-P, Summilux-M 50mm f/1.4 ASPH., RAW. 先日、シェアリングエコノミー協会の10周年イベント「シェアサミット20",
+            "image": {
+                "url": "https://cdn.image.st-hatena.com/image/scale/781124e7948e8298fa32b25339f21b0c8b4e9dd4/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fk%2Fkaz_ataka%2F20261122%2F20261122102044.jpg",
+                "alt": "Not ready to share——シェアの上流にあるコモンズ・エコノミー - ニューロサイエンスとマーケティングの間 - Between Neuroscience and Marketing",
+                "type": "jpg"
+            },
+            "date_modified": "2026-12-06T05:01:00.000Z",
+            "date_published": "2026-12-06T05:01:00.000Z",
+            "tags": [
+                "遠い分野"
+            ],
+            "_custom": {
+                "hatenaCount": 4,
+                "originalTitle": "Not ready to share——シェアの上流にあるコモンズ・エコノミー",
+                "blogTitle": "ニューロサイエンスとマーケティングの間 - Between Neuroscience and Marketing",
+                "blogLink": "https://kaz-ataka.hatenablog.com/",
+                "blogLinkMd5Hash": "548a3a5e91862da19d979a7480a7b255",
+                "favicon": "https://kaz-ataka.hatenablog.com/icon/favicon",
+                "genericImage": false,
+                "distinctSummary": true,
+                "pickReason": "",
+                "shelf": "far",
+                "shelfLabel": "遠い分野",
+                "sourceLabel": "安宅和人",
+                "score": 1.6,
+                "signals": [],
+                "penalties": []
+            }
+        },
+        {
+            "id": "https://kaz-ataka.hatenablog.com/entry/2026/11/28/085335",
+            "content_html": "Meguro River, in the uppermost reaches of the Shimanto River, Shikoku, Japan. Leica M10-P, Summilux-M 50mm f/1.4 ASPH., RAW.AIはすごい。そう感じていない人は、僕の周りにはもうほとんどいない。ちょっと指示を出せばメールの返信を書いてくれる。かなり面倒な分析も、こういうことをやりたいと伝えれば、それなりのものが出てくる。人間が短時間ではとても読み切れない量の資料も、一瞬で要約してくれる。かつては知的生産の基礎技能の一つだった会議のメモ取りすら、若い人たちの間ではAIに任せる…",
+            "url": "https://kaz-ataka.hatenablog.com/entry/2026/11/28/085335",
+            "title": "AIでしか生み出せない価値とは何か ― 4つの壁と8つの価値創造 | ニューロサイエンスとマーケティングの間 - Between Neuroscience and Marketing",
+            "summary": "Meguro River, in the uppermost reaches of the Shimanto River, Shikoku, Japan. Leica M10-P, Summilux-M 50mm f/1.4 ASPH., RAW.AIはすごい。そう感じていない人は、僕の周りにはもうほとんどいない。ちょっと指示を出せばメールの返信を書いてくれる。かなり面倒な分析も、こういうことをや",
+            "image": {
+                "url": "https://cdn.image.st-hatena.com/image/scale/42787d4b2f5cf738996f8bdb7e5610ab88beb08b/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fk%2Fkaz_ataka%2F20261121%2F20261121150642.jpg",
+                "alt": "AIでしか生み出せない価値とは何か ― 4つの壁と8つの価値創造 - ニューロサイエンスとマーケティングの間 - Between Neuroscience and Marketing",
+                "type": "jpg"
+            },
+            "date_modified": "2026-11-27T23:53:35.000Z",
+            "date_published": "2026-11-27T23:53:35.000Z",
+            "tags": [
+                "遠い分野"
+            ],
+            "_custom": {
+                "hatenaCount": 139,
+                "originalTitle": "AIでしか生み出せない価値とは何か ― 4つの壁と8つの価値創造",
+                "blogTitle": "ニューロサイエンスとマーケティングの間 - Between Neuroscience and Marketing",
+                "blogLink": "https://kaz-ataka.hatenablog.com/",
+                "blogLinkMd5Hash": "548a3a5e91862da19d979a7480a7b255",
+                "favicon": "https://kaz-ataka.hatenablog.com/icon/favicon",
+                "genericImage": false,
+                "distinctSummary": true,
+                "pickReason": "",
+                "shelf": "far",
+                "shelfLabel": "遠い分野",
+                "sourceLabel": "安宅和人",
+                "score": 1.6,
+                "signals": [],
+                "penalties": []
+            }
+        },
+        {
+            "id": "https://www.construction-physics.com/p/top-construction-physics-posts-of",
+            "content_html": "Construction Physics is taking a brief holiday break from the normal reading list this week.",
+            "url": "https://www.construction-physics.com/p/top-construction-physics-posts-of",
+            "title": "Top Construction Physics Posts of 2026, and Suggest a Post Idea | Construction Physics",
+            "summary": "Construction Physics is taking a brief holiday break from the normal reading list this week.",
+            "image": {
+                "url": "https://substackcdn.com/image/fetch/$s_!nRXT!,f_auto,q_auto:best,fl_progressive:steep/https%3A%2F%2Fconstructionphysics.substack.com%2Ftwitter%2Fsubscribe-card.jpg%3Fv%3D175918144%26version%3D9"
+            },
+            "date_modified": "2026-12-26T13:37:13.000Z",
+            "date_published": "2026-12-26T13:37:13.000Z",
+            "author": {
+                "name": "Brian Potter"
+            },
+            "tags": [
+                "遠い分野"
+            ],
+            "_custom": {
+                "hatenaCount": 0,
+                "originalTitle": "Top Construction Physics Posts of 2026, and Suggest a Post Idea",
+                "blogTitle": "Construction Physics",
+                "blogLink": "https://www.construction-physics.com",
+                "blogLinkMd5Hash": "73a70944bccf94d8d401c4d4e0955a3d",
+                "favicon": "https://substackcdn.com/image/fetch/$s_!8lke!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F996cb600-c77d-471b-ac46-8a9a3aac5709%2Ffavicon.ico",
+                "genericImage": false,
+                "distinctSummary": false,
+                "pickReason": "",
+                "shelf": "far",
+                "shelfLabel": "遠い分野",
+                "sourceLabel": "Construction Physics",
+                "score": 1,
+                "signals": [],
+                "penalties": []
+            }
+        },
+        {
+            "id": "https://nautil.us/?p=1287874",
+            "content_html": "Key limes aren’t from the Florida Keys",
+            "url": "https://nautil.us/750-year-old-key-lime-found-in-ancient-cave-1287874/",
+            "title": "750-Year-Old Key Lime Found in Ancient Cave | Nautilus",
+            "summary": "Key limes aren’t from the Florida Keys",
+            "image": {
+                "height": "900",
+                "url": "https://lede-admin.nautil.us/wp-content/uploads/sites/70/2026/12/old-lime-thumb.jpg",
+                "width": "1600",
+                "type": "jpg"
+            },
+            "date_modified": "2026-12-26T13:00:00.000Z",
+            "date_published": "2026-12-26T13:00:00.000Z",
+            "author": {
+                "name": "Jake Currie"
+            },
+            "tags": [
+                "遠い分野",
+                "History"
+            ],
+            "_custom": {
+                "hatenaCount": 0,
+                "originalTitle": "750-Year-Old Key Lime Found in Ancient Cave",
+                "blogTitle": "Nautilus",
+                "blogLink": "https://nautil.us/",
+                "blogLinkMd5Hash": "e86c7334e68f424b08ab9abb687d2bc1",
+                "favicon": "https://lede-admin.nautil.us/wp-content/uploads/sites/70/sites/3/nautilus/cropped-thicker_smaller_logo.png",
+                "genericImage": false,
+                "distinctSummary": false,
+                "pickReason": "",
+                "shelf": "far",
+                "shelfLabel": "遠い分野",
+                "sourceLabel": "Nautilus",
+                "score": 1,
+                "signals": [],
+                "penalties": []
+            }
+        },
+        {
+            "id": "https://note.com/ochyai/n/nebe9cfdaae87",
+            "content_html": "落合陽一です．ゲームのAIを長く研究してきた三宅陽一郎さんと，評論家の宇野常寛さんと僕の三人で，僕の本『マタギドライヴ』の話をした52分の動画が，12月25日に公開された．AIが一人ひとりに見たい物を出してくれる世の中で，人はそれでも外へ出るのか，という話になったので，文字に起こした物を横に置いて，もう一回考える． 連載「自分のエージェントは，自分で作る」の第7回では，宇野さんとルンバの話をした．今回はその番外で，三宅さんもいる． 出版界のサグラダファミリア この本はとにかく出なかった．2022年の1月には「マタギドライブの副題が猫・きのこ・遊牧民になってしまう可能性が…」と書い",
+            "url": "https://note.com/ochyai/n/nebe9cfdaae87",
+            "title": "マタギの本を書いた僕が，99%の人は見たい夢から出ないと宇野常寛さんに言われた話 | 落合陽一",
+            "summary": "落合陽一です．ゲームのAIを長く研究してきた三宅陽一郎さんと，評論家の宇野常寛さんと僕の三人で，僕の本『マタギドライヴ』の話をした52分の動画が，12月25日に公開された．AIが一人ひとりに見たい物を出してくれる世の中で，人はそれでも外へ出るのか，という話になったので，文字に起こした物を横に置いて，もう一回考える． 連載「自分のエージェントは，自分で作る」の第7回では，宇野さんとルンバの話をした．",
+            "image": {
+                "url": "https://assets.st-note.com/production/uploads/images/355757328/rectangle_large_type_2_eea2a2e62e563582fcb9784cf55fcd0c.jpeg?fit=bounds&quality=85&width=1280",
+                "type": "jpeg"
+            },
+            "date_modified": "2026-12-26T10:11:31.000Z",
+            "date_published": "2026-12-26T10:11:31.000Z",
+            "tags": [
+                "遠い分野"
+            ],
+            "_custom": {
+                "hatenaCount": 0,
+                "originalTitle": "マタギの本を書いた僕が，99%の人は見たい夢から出ないと宇野常寛さんに言われた話",
+                "blogTitle": "落合陽一",
+                "blogLink": "https://note.com/ochyai",
+                "blogLinkMd5Hash": "2d999f933e2bc87c5281cc3adba1f418",
+                "favicon": "https://assets.st-note.com/poc-image/manual/note-common-images/production/svg/production.ico",
+                "genericImage": false,
+                "distinctSummary": true,
+                "pickReason": "",
+                "shelf": "far",
+                "shelfLabel": "遠い分野",
+                "sourceLabel": "落合陽一",
+                "score": 1,
+                "signals": [],
+                "penalties": []
+            }
+        },
+        {
+            "id": "https://dailyportalz.jp/kiji/tsuna-and-mayo",
+            "content_html": "これをパンにかけたら、ツナマヨトーストができるし、酢飯にのせて海苔で巻いたらツナマヨ軍艦が作れる。ありがとう、ツナ＆マヨ。 (江ノ島茂道)",
+            "url": "https://dailyportalz.jp/kiji/tsuna-and-mayo",
+            "title": "ツナマヨトーストが簡単に作れる「パン工房のツナ＆マヨ」がおいしくて感謝（傑作選） | デイリーポータルＺ：ヘッドライン",
+            "summary": "これをパンにかけたら、ツナマヨトーストができるし、酢飯にのせて海苔で巻いたらツナマヨ軍艦が作れる。ありがとう、ツナ＆マヨ。 (江ノ島茂道)",
+            "image": {
+                "url": "https://dailyportalz.jp/application/files/5717/1318/9850/000.jpg",
+                "type": "jpg"
+            },
+            "date_modified": "2026-12-26T09:00:00.000Z",
+            "date_published": "2026-12-26T09:00:00.000Z",
+            "author": {
+                "name": "江ノ島茂道"
+            },
+            "tags": [
+                "遠い分野"
+            ],
+            "_custom": {
+                "hatenaCount": 23,
+                "originalTitle": "ツナマヨトーストが簡単に作れる「パン工房のツナ＆マヨ」がおいしくて感謝（傑作選）",
+                "blogTitle": "デイリーポータルＺ：ヘッドライン",
+                "blogLink": "https://dailyportalz.jp",
+                "blogLinkMd5Hash": "a2a083bcb028d42e7e778ade96aa2914",
+                "favicon": "https://dailyportalz.jp/application/files/1215/3733/5667/favicon.ico",
+                "genericImage": false,
+                "distinctSummary": true,
+                "pickReason": "",
+                "shelf": "far",
+                "shelfLabel": "遠い分野",
+                "sourceLabel": "デイリーポータルZ",
+                "score": 1,
+                "signals": [],
+                "penalties": []
+            }
+        },
+        {
+            "id": "https://dailyportalz.jp/koresugo/oranges-hakusai",
+            "content_html": "近所のスーパーで発見しました。 (読者投稿)",
+            "url": "https://dailyportalz.jp/koresugo/oranges-hakusai",
+            "title": "オレンジはくさい | デイリーポータルＺ：ヘッドライン",
+            "summary": "近所のスーパーで発見しました。 (読者投稿)",
+            "image": {
+                "url": "https://dailyportalz.jp/application/files/9117/9781/4953/form_image_1470_1_og.jpg",
+                "type": "jpg"
+            },
+            "date_modified": "2026-12-26T07:00:00.000Z",
+            "date_published": "2026-12-26T07:00:00.000Z",
+            "author": {
+                "name": "読者投稿"
+            },
+            "tags": [
+                "遠い分野"
+            ],
+            "_custom": {
+                "hatenaCount": 1,
+                "originalTitle": "オレンジはくさい",
+                "blogTitle": "デイリーポータルＺ：ヘッドライン",
+                "blogLink": "https://dailyportalz.jp",
+                "blogLinkMd5Hash": "a2a083bcb028d42e7e778ade96aa2914",
+                "favicon": "https://dailyportalz.jp/application/files/1215/3733/5667/favicon.ico",
+                "genericImage": false,
+                "distinctSummary": false,
+                "pickReason": "",
+                "shelf": "far",
+                "shelfLabel": "遠い分野",
+                "sourceLabel": "デイリーポータルZ",
+                "score": 1,
+                "signals": [],
+                "penalties": []
+            }
+        },
+        {
+            "id": "https://dailyportalz.jp/kiji/hitori-kohaku-2026",
+            "content_html": "手元の小物で済ませる最低限のアーティストものまね連発な「ひとり紅白歌合戦」、ぜんぶ理解できたキミは、エンタメ博士だ！！ (ヨシダプロ)",
+            "url": "https://dailyportalz.jp/kiji/hitori-kohaku-2026",
+            "title": "ひとり紅白歌合戦２０２６ | デイリーポータルＺ：ヘッドライン",
+            "summary": "手元の小物で済ませる最低限のアーティストものまね連発な「ひとり紅白歌合戦」、ぜんぶ理解できたキミは、エンタメ博士だ！！ (ヨシダプロ)",
+            "image": {
+                "url": "https://dailyportalz.jp/application/files/9417/9638/7526/00kou26.jpg",
+                "type": "jpg"
+            },
+            "date_modified": "2026-12-26T02:00:00.000Z",
+            "date_published": "2026-12-26T02:00:00.000Z",
+            "author": {
+                "name": "ヨシダプロ"
+            },
+            "tags": [
+                "遠い分野"
+            ],
+            "_custom": {
+                "hatenaCount": 2,
+                "originalTitle": "ひとり紅白歌合戦２０２６",
+                "blogTitle": "デイリーポータルＺ：ヘッドライン",
+                "blogLink": "https://dailyportalz.jp",
+                "blogLinkMd5Hash": "a2a083bcb028d42e7e778ade96aa2914",
+                "favicon": "https://dailyportalz.jp/application/files/1215/3733/5667/favicon.ico",
+                "genericImage": false,
+                "distinctSummary": true,
+                "pickReason": "",
+                "shelf": "far",
+                "shelfLabel": "遠い分野",
+                "sourceLabel": "デイリーポータルZ",
+                "score": 1,
+                "signals": [],
+                "penalties": []
+            }
+        },
+        {
+            "id": "https://note.com/ochyai/n/n230dd6c24540",
+            "content_html": "落合陽一です．連載「年末五夜」の第1回．12月26日から30日まで，一日に一本ずつ，作り方の話を出していく．今日だけ朝で，明日からは夜の19時に出す． モルフォ蝶の翅は金属みたいに青く光るのに，青い物がどこにも入っていない．それを計算で作ってみたら，本物の半分の明るさしか出なかった．何が足りないのかを見ていったら，9年前，僕の作品の前で子どもが言った一言に戻ってきた． 灯りに寄ってくる，計算のモルフォ蝶．300頭いる 2017年の2月，六本木の展覧会に，石けん水の薄い膜に青い蝶が映る作品を出していた．名前はコロイドディスプレイという．その前で交わされた親子の会話を，僕は2月25日の夜",
+            "url": "https://note.com/ochyai/n/n230dd6c24540",
+            "title": "モルフォ蝶が好きすぎて，画面に出ない青を14年追いかけている話 | 落合陽一",
+            "summary": "落合陽一です．連載「年末五夜」の第1回．12月26日から30日まで，一日に一本ずつ，作り方の話を出していく．今日だけ朝で，明日からは夜の19時に出す． モルフォ蝶の翅は金属みたいに青く光るのに，青い物がどこにも入っていない．それを計算で作ってみたら，本物の半分の明るさしか出なかった．何が足りないのかを見ていったら，9年前，僕の作品の前で子どもが言った一言に戻ってきた． 灯りに寄ってくる，計算のモル",
+            "image": {
+                "url": "https://assets.st-note.com/production/uploads/images/355040991/rectangle_large_type_2_edba4771c09b38338cc6c09d75d61a99.png?fit=bounds&quality=85&width=1280",
+                "type": "png"
+            },
+            "date_modified": "2026-12-26T00:03:30.000Z",
+            "date_published": "2026-12-26T00:03:30.000Z",
+            "tags": [
+                "遠い分野"
+            ],
+            "_custom": {
+                "hatenaCount": 0,
+                "originalTitle": "モルフォ蝶が好きすぎて，画面に出ない青を14年追いかけている話",
+                "blogTitle": "落合陽一",
+                "blogLink": "https://note.com/ochyai",
+                "blogLinkMd5Hash": "2d999f933e2bc87c5281cc3adba1f418",
+                "favicon": "https://assets.st-note.com/poc-image/manual/note-common-images/production/svg/production.ico",
+                "genericImage": false,
+                "distinctSummary": true,
+                "pickReason": "",
+                "shelf": "far",
+                "shelfLabel": "遠い分野",
+                "sourceLabel": "落合陽一",
+                "score": 1,
+                "signals": [],
+                "penalties": []
+            }
+        },
+        {
+            "id": "https://kangaeruhito.jp/article/764637",
+            "content_html": "「LINEが既読スルー」友人からの突然のサインに、「嫌われた？ でもなぜ？」と思い悩む。あるいは、仲の良かった友人と「もう会わない」そう決意して、自ら距離を置く――。友人関係をめぐって、そんなほろ苦い経験をしたことはありませんか？ 自らも友人との離別に苦しんだ経験のあるライターが、「いつ・どのようにして友達と別れたのか？」その経緯を20～80代の人々にインタビュー。「理由なきフェイドアウト」から「いわくつきの絶交」まで、さまざまなケースを紹介。離別の後悔を晴らすかのごとく、「大人になってからの友人関係」を見つめ直します。",
+            "url": "https://kangaeruhito.jp/article/764637",
+            "title": "【書籍未収録エピソード特別公開②】「ニューノーマル」の彼方に消えた仲良し家族 | 考える人",
+            "summary": "「LINEが既読スルー」友人からの突然のサインに、「嫌われた？ でもなぜ？」と思い悩む。あるいは、仲の良かった友人と「もう会わない」そう決意して、自ら距離を置く――。友人関係をめぐって、そんなほろ苦い経験をしたことはありませんか？ 自らも友人との離別に苦しんだ経験のあるライターが、「いつ・どのようにして友達と別れたのか？」その経緯を20～80代の人々にインタビュー。「理由なきフェイドアウト」から「",
+            "image": {
+                "url": "https://kangaeruhito.jp/wp-content/uploads/2025/03/tomodachi_icon.jpg",
+                "type": "jpg"
+            },
+            "date_modified": "2026-12-25T21:00:56.000Z",
+            "date_published": "2026-12-25T21:00:56.000Z",
+            "author": {
+                "name": "山野井春絵"
+            },
+            "tags": [
+                "遠い分野"
+            ],
+            "_custom": {
+                "hatenaCount": 0,
+                "originalTitle": "【書籍未収録エピソード特別公開②】「ニューノーマル」の彼方に消えた仲良し家族",
+                "blogTitle": "考える人",
+                "blogLink": "https://kangaeruhito.jp",
+                "blogLinkMd5Hash": "d9d4dabb4e962e9bac401b10eed6e5ab",
+                "favicon": "https://kangaeruhito.jp/wp-content/themes/kangaeruhito/favicon/favicon.ico",
+                "genericImage": false,
+                "distinctSummary": true,
+                "pickReason": "",
+                "shelf": "far",
+                "shelfLabel": "遠い分野",
+                "sourceLabel": "考える人",
+                "score": 1,
+                "signals": [],
+                "penalties": []
+            }
+        },
+        {
+            "id": "https://nautil.us/?p=1287912",
+            "content_html": "Needless to say, moving a 6,000 metric ton structure isn’t quick or easy",
+            "url": "https://nautil.us/check-out-the-worlds-largest-telescope-dome-perform-its-first-ever-half-turn-1287912/",
+            "title": "Check Out the World’s Largest Telescope Dome Perform Its First Ever Half-Turn | Nautilus",
+            "summary": "Needless to say, moving a 6,000 metric ton structure isn’t quick or easy",
+            "image": {
+                "height": "1440",
+                "url": "https://lede-admin.nautil.us/wp-content/uploads/sites/70/2026/12/01-dome.jpg",
+                "width": "2560",
+                "type": "jpg"
+            },
+            "date_modified": "2026-12-25T17:00:00.000Z",
+            "date_published": "2026-12-25T17:00:00.000Z",
+            "author": {
+                "name": "David Nield"
+            },
+            "tags": [
+                "遠い分野",
+                "Astronomy"
+            ],
+            "_custom": {
+                "hatenaCount": 0,
+                "originalTitle": "Check Out the World’s Largest Telescope Dome Perform Its First Ever Half-Turn",
+                "blogTitle": "Nautilus",
+                "blogLink": "https://nautil.us/",
+                "blogLinkMd5Hash": "e86c7334e68f424b08ab9abb687d2bc1",
+                "favicon": "https://lede-admin.nautil.us/wp-content/uploads/sites/70/sites/3/nautilus/cropped-thicker_smaller_logo.png",
+                "genericImage": false,
+                "distinctSummary": true,
+                "pickReason": "",
+                "shelf": "far",
+                "shelfLabel": "遠い分野",
+                "sourceLabel": "Nautilus",
+                "score": 1,
+                "signals": [],
+                "penalties": []
+            }
+        },
+        {
+            "id": "https://nautil.us/?p=1287922",
+            "content_html": "A success story for conservationists",
+            "url": "https://nautil.us/the-ultra-rare-all-white-giant-panda-has-finally-been-captured-on-camera-1287922/",
+            "title": "The Ultra-Rare, All-White Giant Panda Has Finally Been Captured on Camera | Nautilus",
+            "summary": "A success story for conservationists",
+            "image": {
+                "height": "937",
+                "url": "https://lede-admin.nautil.us/wp-content/uploads/sites/70/2026/12/white_panda_header.jpeg",
+                "width": "1280",
+                "type": "jpeg"
+            },
+            "date_modified": "2026-12-25T15:00:00.000Z",
+            "date_published": "2026-12-25T15:00:00.000Z",
+            "author": {
+                "name": "David Nield"
+            },
+            "tags": [
+                "遠い分野",
+                "Zoology"
+            ],
+            "_custom": {
+                "hatenaCount": 0,
+                "originalTitle": "The Ultra-Rare, All-White Giant Panda Has Finally Been Captured on Camera",
+                "blogTitle": "Nautilus",
+                "blogLink": "https://nautil.us/",
+                "blogLinkMd5Hash": "e86c7334e68f424b08ab9abb687d2bc1",
+                "favicon": "https://lede-admin.nautil.us/wp-content/uploads/sites/70/sites/3/nautilus/cropped-thicker_smaller_logo.png",
+                "genericImage": false,
+                "distinctSummary": false,
+                "pickReason": "",
+                "shelf": "far",
+                "shelfLabel": "遠い分野",
+                "sourceLabel": "Nautilus",
+                "score": 1,
+                "signals": [],
+                "penalties": []
+            }
+        },
+        {
+            "id": "https://kangaeruhito.jp/trial/764601",
+            "content_html": "宇宙から降り注ぐ素粒子などを観測する大型実験施設「カミオカンデ」が、2度のノーベル物理学賞につながったのはなぜなのか。雲をつかむような実験にもかかわらず、なぜ多額の予算をかけて建設することができたのか——。  その問いに、20年以上かけて向き合ってきた科学ジャーナリスト・古川雅子さんの著書『カミオカンデの奇跡 48年目の真実』が刊行されました。  最先端の研究に取り組む理論物理学者であり、カリフォルニア大バークレー校教授の野村泰紀さんは、この本をどう読んだのか。  野村さんによる書評を掲載します。",
+            "url": "https://kangaeruhito.jp/trial/764601",
+            "title": "前代未聞のスタンディングオベーション——「世紀の発見」の舞台裏 | 考える人",
+            "summary": "宇宙から降り注ぐ素粒子などを観測する大型実験施設「カミオカンデ」が、2度のノーベル物理学賞につながったのはなぜなのか。雲をつかむような実験にもかかわらず、なぜ多額の予算をかけて建設することができたのか——。  その問いに、20年以上かけて向き合ってきた科学ジャーナリスト・古川雅子さんの著書『カミオカンデの奇跡 48年目の真実』が刊行されました。  最先端の研究に取り組む理論物理学者であり、カリフォ",
+            "image": {
+                "url": "https://kangaeruhito.jp/wp-content/uploads/2026/12/kamiokande_review_icon.jpg",
+                "type": "jpg"
+            },
+            "date_modified": "2026-12-24T21:00:13.000Z",
+            "date_published": "2026-12-24T21:00:13.000Z",
+            "author": {
+                "name": "野村泰紀"
+            },
+            "tags": [
+                "遠い分野"
+            ],
+            "_custom": {
+                "hatenaCount": 0,
+                "originalTitle": "前代未聞のスタンディングオベーション——「世紀の発見」の舞台裏",
+                "blogTitle": "考える人",
+                "blogLink": "https://kangaeruhito.jp",
+                "blogLinkMd5Hash": "d9d4dabb4e962e9bac401b10eed6e5ab",
+                "favicon": "https://kangaeruhito.jp/wp-content/themes/kangaeruhito/favicon/favicon.ico",
+                "genericImage": false,
+                "distinctSummary": true,
+                "pickReason": "",
+                "shelf": "far",
+                "shelfLabel": "遠い分野",
+                "sourceLabel": "考える人",
+                "score": 1,
+                "signals": [],
+                "penalties": []
+            }
+        },
+        {
+            "id": "urn:id:9250",
+            "content_html": "As Lily enters her teens, she and her little brother Bodhi ponder their shifting bond and life beyond Colorado’s high desert",
+            "url": "https://aeon.co/videos/on-an-alligator-sanctuary-two-siblings-feel-the-pangs-of-growing-up",
+            "title": "Gatorville | Aeon | a world of ideas",
+            "summary": "As Lily enters her teens, she and her little brother Bodhi ponder their shifting bond and life beyond Colorado’s high desert",
+            "image": {
+                "height": "1440",
+                "type": "image/jpeg",
+                "url": "https://images.aeonmedia.co/images/fd976f5f-0e69-44b5-9a1f-59d22e08d81a/gatorville-landscape.jpg?width=1200&quality=75&format=jpeg",
+                "width": "2560",
+                "alt": "Photo of two children walking in a sunlit greenhouse with plants and tanks around, creating a warm atmospheric scene."
+            },
+            "date_modified": "2026-12-24T11:01:00.000Z",
+            "date_published": "2026-12-24T11:01:00.000Z",
+            "author": {
+                "name": "Aeon Video"
+            },
+            "tags": [
+                "遠い分野"
+            ],
+            "_custom": {
+                "hatenaCount": 0,
+                "originalTitle": "Gatorville",
+                "blogTitle": "Aeon | a world of ideas",
+                "blogLink": "https://aeon.co",
+                "blogLinkMd5Hash": "39791aa94bee245f7149b3a4884d8c06",
+                "favicon": "https://aeon.co/favicon.ico?favicon.1hwawo4wxq5ma.ico",
+                "genericImage": false,
+                "distinctSummary": true,
+                "pickReason": "",
+                "shelf": "far",
+                "shelfLabel": "遠い分野",
+                "sourceLabel": "Aeon",
+                "score": 1,
+                "signals": [],
+                "penalties": []
+            }
+        },
+        {
+            "id": "urn:id:9284",
+            "content_html": "Everybody weighs up risks, whether trivial or life-changing. Here’s a radically better way to understand what risk is",
+            "url": "https://aeon.co/essays/to-flourish-you-need-the-right-theory-of-risk",
+            "title": "What is a non-foolish risk? | Aeon | a world of ideas",
+            "summary": "Everybody weighs up risks, whether trivial or life-changing. Here’s a radically better way to understand what risk is",
+            "image": {
+                "height": "1868",
+                "type": "image/jpeg",
+                "url": "https://images.aeonmedia.co/images/911607cc-e88d-4daf-b39e-5da431d46957/essay-dynamite.jpg?width=1200&quality=75&format=jpeg",
+                "width": "2802",
+                "alt": "Illustration of a person juggling fireworks near a decorated Christmas tree, wearing a green top and red Santa hat."
+            },
+            "date_modified": "2026-12-24T11:00:00.000Z",
+            "date_published": "2026-12-24T11:00:00.000Z",
+            "author": {
+                "name": "Duncan Pritchard"
+            },
+            "tags": [
+                "遠い分野"
+            ],
+            "_custom": {
+                "hatenaCount": 0,
+                "originalTitle": "What is a non-foolish risk?",
+                "blogTitle": "Aeon | a world of ideas",
+                "blogLink": "https://aeon.co",
+                "blogLinkMd5Hash": "39791aa94bee245f7149b3a4884d8c06",
+                "favicon": "https://aeon.co/favicon.ico?favicon.1hwawo4wxq5ma.ico",
+                "genericImage": false,
+                "distinctSummary": true,
+                "pickReason": "",
+                "shelf": "far",
+                "shelfLabel": "遠い分野",
+                "sourceLabel": "Aeon",
+                "score": 1,
+                "signals": [],
+                "penalties": []
+            }
+        },
+        {
+            "id": "https://www.themarginalian.org/?p=87970",
+            "content_html": "Enchantment, J.R.R. Tolkien believed, is “as necessary for the health and complete functioning of the Human as is sunlight for physical life.” But enchantment is a story we tell ourselv…",
+            "url": "https://www.themarginalian.org/2026/12/23/love-enchantment/",
+            "title": "How to Fall in Love Better: A Field Guide to Enlightened Enchantment | The Marginalian",
+            "summary": "Enchantment, J.R.R. Tolkien believed, is “as necessary for the health and complete functioning of the Human as is sunlight for physical life.” But enchantment is a story we tell ourselv…",
+            "image": {
+                "height": "630",
+                "url": "https://www.themarginalian.org/wp-content/uploads/2020/01/elizabethblackwell_curiousherbal_poppy0.jpg?fit=1200%2C630&ssl=1",
+                "width": "1200",
+                "type": "jpg"
+            },
+            "date_modified": "2026-12-24T02:11:18.000Z",
+            "date_published": "2026-12-24T02:11:18.000Z",
+            "author": {
+                "name": "Maria Popova"
+            },
+            "tags": [
+                "遠い分野",
+                "culture",
+                "books",
+                "love",
+                "Patrick Curry",
+                "philosophy"
+            ],
+            "_custom": {
+                "hatenaCount": 0,
+                "originalTitle": "How to Fall in Love Better: A Field Guide to Enlightened Enchantment",
+                "blogTitle": "The Marginalian",
+                "blogLink": "https://www.themarginalian.org",
+                "blogLinkMd5Hash": "67ebc5f01c694d479762197dc79d5438",
+                "favicon": "https://www.themarginalian.org/wp-content/themes/themarginalian/images/favicon.ico",
+                "genericImage": false,
+                "distinctSummary": true,
+                "pickReason": "",
+                "shelf": "far",
+                "shelfLabel": "遠い分野",
+                "sourceLabel": "The Marginalian",
+                "score": 1,
+                "signals": [],
+                "penalties": []
+            }
+        },
+        {
+            "id": "https://www.quantamagazine.org/?p=170255",
+            "content_html": "This year’s video recapping the biggest breakthroughs in mathematics had to race to keep up with a torrent of groundbreaking AI-powered proofs.",
+            "url": "https://www.quantamagazine.org/the-year-mathematics-changed-forever-20261223/",
+            "title": "The Year Mathematics Changed Forever | Quanta Magazine",
+            "summary": "This year’s video recapping the biggest breakthroughs in mathematics had to race to keep up with a torrent of groundbreaking AI-powered proofs.",
+            "image": {
+                "height": "630",
+                "url": "https://www.quantamagazine.org/wp-content/uploads/2026/12/Math-video-cr.Ibrahim-Rayinkatath-Social-1.jpg",
+                "width": "1200",
+                "type": "jpg"
+            },
+            "date_modified": "2026-12-23T15:18:59.000Z",
+            "date_published": "2026-12-23T15:18:59.000Z",
+            "author": {
+                "name": "Emily Buder"
+            },
+            "tags": [
+                "遠い分野",
+                "Mathematics"
+            ],
+            "_custom": {
+                "hatenaCount": 0,
+                "originalTitle": "The Year Mathematics Changed Forever",
+                "blogTitle": "Quanta Magazine",
+                "blogLink": "https://www.quantamagazine.org",
+                "blogLinkMd5Hash": "52169e4585a87303f2df26d7ef194107",
+                "favicon": "https://www.quantamagazine.org/wp-content/themes/quanta2024/frontend/images/favicon.png",
+                "genericImage": false,
+                "distinctSummary": true,
+                "pickReason": "",
+                "shelf": "far",
+                "shelfLabel": "遠い分野",
+                "sourceLabel": "Quanta Magazine",
+                "score": 1,
+                "signals": [],
+                "penalties": []
+            }
+        },
+        {
+            "id": "https://www.construction-physics.com/p/is-technological-stagnation-behind",
+            "content_html": "A claim you often see when construction’s poor productivity record comes up is that construction technology is stagnant: that the tools and methods we use to put up buildings doesn’t seem to have changed much in decades.",
+            "url": "https://www.construction-physics.com/p/is-technological-stagnation-behind",
+            "title": "Is Technological Stagnation Behind Construction’s Poor Productivity? | Construction Physics",
+            "summary": "A claim you often see when construction’s poor productivity record comes up is that construction technology is stagnant: that the tools and methods we use to put up buildings doesn’t seem to have chan",
+            "image": {
+                "url": "https://substackcdn.com/image/fetch/$s_!kfWY!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,$fp_!0.5:0.4076!/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F21a2eac9-e807-4e75-9589-34d2481b6ce7_2048x1675.png",
+                "type": "png"
+            },
+            "date_modified": "2026-12-23T14:03:49.000Z",
+            "date_published": "2026-12-23T14:03:49.000Z",
+            "author": {
+                "name": "Brian Potter"
+            },
+            "tags": [
+                "遠い分野"
+            ],
+            "_custom": {
+                "hatenaCount": 1,
+                "originalTitle": "Is Technological Stagnation Behind Construction’s Poor Productivity?",
+                "blogTitle": "Construction Physics",
+                "blogLink": "https://www.construction-physics.com",
+                "blogLinkMd5Hash": "73a70944bccf94d8d401c4d4e0955a3d",
+                "favicon": "https://substackcdn.com/image/fetch/$s_!8lke!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F996cb600-c77d-471b-ac46-8a9a3aac5709%2Ffavicon.ico",
+                "genericImage": false,
+                "distinctSummary": true,
+                "pickReason": "",
+                "shelf": "far",
+                "shelfLabel": "遠い分野",
+                "sourceLabel": "Construction Physics",
+                "score": 1,
+                "signals": [],
+                "penalties": []
+            }
+        },
+        {
+            "id": "urn:id:9280",
+            "content_html": "On California’s wild coast, a free-spirited nonagenarian greets old age with Persian poetry and improvised piano",
+            "url": "https://aeon.co/videos/life-itself-seems-a-long-mystical-poem-for-95-year-old-penny",
+            "title": "Penny, here | Aeon | a world of ideas",
+            "summary": "On California’s wild coast, a free-spirited nonagenarian greets old age with Persian poetry and improvised piano",
+            "image": {
+                "height": "1440",
+                "type": "image/jpeg",
+                "url": "https://images.aeonmedia.co/images/379a23d7-0e71-4f26-8863-d3bb6ed9c6f3/penny-here-landscape-1-v2.jpg?width=1200&quality=75&format=jpeg",
+                "width": "2560",
+                "alt": "Photo of an elderly woman smiling with her arm raised, wearing a red scarf and dark coat, flowers in the background."
+            },
+            "date_modified": "2026-12-23T11:01:00.000Z",
+            "date_published": "2026-12-23T11:01:00.000Z",
+            "author": {
+                "name": "Aeon Video"
+            },
+            "tags": [
+                "遠い分野"
+            ],
+            "_custom": {
+                "hatenaCount": 0,
+                "originalTitle": "Penny, here",
+                "blogTitle": "Aeon | a world of ideas",
+                "blogLink": "https://aeon.co",
+                "blogLinkMd5Hash": "39791aa94bee245f7149b3a4884d8c06",
+                "favicon": "https://aeon.co/favicon.ico?favicon.1hwawo4wxq5ma.ico",
+                "genericImage": false,
+                "distinctSummary": true,
+                "pickReason": "",
+                "shelf": "far",
+                "shelfLabel": "遠い分野",
+                "sourceLabel": "Aeon",
+                "score": 1,
+                "signals": [],
+                "penalties": []
+            }
+        },
+        {
+            "id": "https://www.worksinprogress.news/p/why-does-england-have-green-belts",
+            "content_html": "Urban England’s strangest feature is often attributed to a love of the countryside. But much of Europe shares its feelings without copying it.",
+            "url": "https://www.worksinprogress.news/p/why-does-england-have-green-belts",
+            "title": "Why does England have green belts? | The Works in Progress Newsletter",
+            "summary": "Urban England’s strangest feature is often attributed to a love of the countryside. But much of Europe shares its feelings without copying it.",
+            "image": {
+                "url": "https://substackcdn.com/image/fetch/$s_!Xmzh!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7b4e10d1-16ca-4437-b5ea-b6974eafeda5_2048x1365.jpeg",
+                "type": "jpeg"
+            },
+            "date_modified": "2026-12-23T10:17:35.000Z",
+            "date_published": "2026-12-23T10:17:35.000Z",
+            "author": {
+                "name": "Samuel Hughes"
+            },
+            "tags": [
+                "遠い分野"
+            ],
+            "_custom": {
+                "hatenaCount": 0,
+                "originalTitle": "Why does England have green belts?",
+                "blogTitle": "The Works in Progress Newsletter",
+                "blogLink": "https://www.worksinprogress.news",
+                "blogLinkMd5Hash": "b075db8eaa56d86a63edd1a1f2011ac7",
+                "favicon": "https://substackcdn.com/image/fetch/$s_!_4iA!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1928a761-c368-4a01-adef-68f8656aa6fe%2Ffavicon.ico",
+                "genericImage": false,
+                "distinctSummary": true,
+                "pickReason": "",
+                "shelf": "far",
+                "shelfLabel": "遠い分野",
+                "sourceLabel": "Works in Progress",
+                "score": 1,
+                "signals": [],
+                "penalties": []
+            }
+        },
+        {
+            "id": "https://kangaeruhito.jp/article/764588",
+            "content_html": "育てる。売る。味わい喜んでもらう――年間なんと約70種もの野菜を有機栽培で作り、お客さんや飲食店に個別に直接販売する。脱サラ後、28年間、その方針で茨城県土浦市で久松農園を経営してきた久松達央さんが、農業の面白さも厄介さも自由自在に語ります。『キレイゴトぬきの農業論』『農家はもっと減っていい 農業の「常識」はウソだらけ』などの著作で論客としても知られる久松さんですが、「野菜の美味しさ」を語る能力も天下一品。 読むうちに、野菜の好き嫌いが消えてしまう（かもしれない）、うまみあふれる連載をお届けします。",
+            "url": "https://kangaeruhito.jp/article/764588",
+            "title": "第６回　ルッコラの野性 | 考える人",
+            "summary": "育てる。売る。味わい喜んでもらう――年間なんと約70種もの野菜を有機栽培で作り、お客さんや飲食店に個別に直接販売する。脱サラ後、28年間、その方針で茨城県土浦市で久松農園を経営してきた久松達央さんが、農業の面白さも厄介さも自由自在に語ります。『キレイゴトぬきの農業論』『農家はもっと減っていい 農業の「常識」はウソだらけ』などの著作で論客としても知られる久松さんですが、「野菜の美味しさ」を語る能力も",
+            "image": {
+                "url": "https://kangaeruhito.jp/wp-content/uploads/2026/10/hatakenoegumi_icon_A.jpg",
+                "type": "jpg"
+            },
+            "date_modified": "2026-12-22T21:00:07.000Z",
+            "date_published": "2026-12-22T21:00:07.000Z",
+            "author": {
+                "name": "久松達央"
+            },
+            "tags": [
+                "遠い分野"
+            ],
+            "_custom": {
+                "hatenaCount": 0,
+                "originalTitle": "第６回　ルッコラの野性",
+                "blogTitle": "考える人",
+                "blogLink": "https://kangaeruhito.jp",
+                "blogLinkMd5Hash": "d9d4dabb4e962e9bac401b10eed6e5ab",
+                "favicon": "https://kangaeruhito.jp/wp-content/themes/kangaeruhito/favicon/favicon.ico",
+                "genericImage": false,
+                "distinctSummary": true,
+                "pickReason": "",
+                "shelf": "far",
+                "shelfLabel": "遠い分野",
+                "sourceLabel": "考える人",
+                "score": 1,
+                "signals": [],
+                "penalties": []
+            }
+        },
+        {
+            "id": "https://www.themarginalian.org/?p=88640",
+            "content_html": "It is an admirable thing, exerting a disciplined effort along the vector of your dreams and desires. A rewarded thing, in a culture that has replaced religion with achievement as its chief distract…",
+            "url": "https://www.themarginalian.org/2026/12/22/zen-archery/",
+            "title": "The Art of Aimlessness: A Japanese Archery Master on How to Let Go of Yourself in Order to Lay Hold of Your Goal | The Marginalian",
+            "summary": "It is an admirable thing, exerting a disciplined effort along the vector of your dreams and desires. A rewarded thing, in a culture that has replaced religion with achievement as its chief distract…",
+            "image": {
+                "height": "467",
+                "url": "https://www.themarginalian.org/wp-content/uploads/2026/12/aimlessness_TheMarginalian.jpg?fit=889%2C467&ssl=1",
+                "width": "889",
+                "type": "jpg"
+            },
+            "date_modified": "2026-12-22T18:29:20.000Z",
+            "date_published": "2026-12-22T18:29:20.000Z",
+            "author": {
+                "name": "Maria Popova"
+            },
+            "tags": [
+                "遠い分野",
+                "culture",
+                "psychology",
+                "books",
+                "Eugen Herrigel",
+                "philosophy",
+                "Zen"
+            ],
+            "_custom": {
+                "hatenaCount": 0,
+                "originalTitle": "The Art of Aimlessness: A Japanese Archery Master on How to Let Go of Yourself in Order to Lay Hold of Your Goal",
+                "blogTitle": "The Marginalian",
+                "blogLink": "https://www.themarginalian.org",
+                "blogLinkMd5Hash": "67ebc5f01c694d479762197dc79d5438",
+                "favicon": "https://www.themarginalian.org/wp-content/themes/themarginalian/images/favicon.ico",
+                "genericImage": false,
+                "distinctSummary": true,
+                "pickReason": "",
+                "shelf": "far",
+                "shelfLabel": "遠い分野",
+                "sourceLabel": "The Marginalian",
+                "score": 1,
+                "signals": [],
+                "penalties": []
+            }
+        },
+        {
+            "id": "https://www.themarginalian.org/?p=86930",
+            "content_html": "Once our basic physical needs for sustenance and shelter are met, most of our psychological suffering is a problem of selfing — contracting the scope of reality to the pinhole of the self and…",
+            "url": "https://www.themarginalian.org/2026/12/22/astronaut-aurora-despair/",
+            "title": "How to Feel Whole in a Broken World: An Astronaut’s Antidote to Despair | The Marginalian",
+            "summary": "Once our basic physical needs for sustenance and shelter are met, most of our psychological suffering is a problem of selfing — contracting the scope of reality to the pinhole of the self and…",
+            "image": {
+                "height": "630",
+                "url": "https://www.themarginalian.org/wp-content/uploads/2026/03/ISS_Marginalian.jpg?fit=1200%2C630&ssl=1",
+                "width": "1200",
+                "type": "jpg"
+            },
+            "date_modified": "2026-12-22T16:43:43.000Z",
+            "date_published": "2026-12-22T16:43:43.000Z",
+            "author": {
+                "name": "Maria Popova"
+            },
+            "tags": [
+                "遠い分野",
+                "art",
+                "culture",
+                "science",
+                "Chris Hadfield",
+                "Harald Moltke",
+                "NASA",
+                "space"
+            ],
+            "_custom": {
+                "hatenaCount": 0,
+                "originalTitle": "How to Feel Whole in a Broken World: An Astronaut’s Antidote to Despair",
+                "blogTitle": "The Marginalian",
+                "blogLink": "https://www.themarginalian.org",
+                "blogLinkMd5Hash": "67ebc5f01c694d479762197dc79d5438",
+                "favicon": "https://www.themarginalian.org/wp-content/themes/themarginalian/images/favicon.ico",
+                "genericImage": false,
+                "distinctSummary": true,
+                "pickReason": "",
+                "shelf": "far",
+                "shelfLabel": "遠い分野",
+                "sourceLabel": "The Marginalian",
+                "score": 1,
+                "signals": [],
+                "penalties": []
+            }
+        },
+        {
+            "id": "https://www.worksinprogress.news/p/the-fall-and-rise-of-the-american",
+            "content_html": "Rooming houses helped millions of Americans move to opportunity. After decades of decline, technology and some ingenious lawyering may give them another chance.",
+            "url": "https://www.worksinprogress.news/p/the-fall-and-rise-of-the-american",
+            "title": "Bring back the boarding house | The Works in Progress Newsletter",
+            "summary": "Rooming houses helped millions of Americans move to opportunity. After decades of decline, technology and some ingenious lawyering may give them another chance.",
+            "image": {
+                "url": "https://substackcdn.com/image/fetch/$s_!eRSr!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb0ee1ea5-f456-4d03-9f82-1d161cff8c2b_2560x1707.jpeg",
+                "type": "jpeg"
+            },
+            "date_modified": "2026-12-22T11:16:08.000Z",
+            "date_published": "2026-12-22T11:16:08.000Z",
+            "author": {
+                "name": "Virginia Postrel"
+            },
+            "tags": [
+                "遠い分野"
+            ],
+            "_custom": {
+                "hatenaCount": 0,
+                "originalTitle": "Bring back the boarding house",
+                "blogTitle": "The Works in Progress Newsletter",
+                "blogLink": "https://www.worksinprogress.news",
+                "blogLinkMd5Hash": "b075db8eaa56d86a63edd1a1f2011ac7",
+                "favicon": "https://substackcdn.com/image/fetch/$s_!_4iA!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1928a761-c368-4a01-adef-68f8656aa6fe%2Ffavicon.ico",
+                "genericImage": false,
+                "distinctSummary": true,
+                "pickReason": "",
+                "shelf": "far",
+                "shelfLabel": "遠い分野",
+                "sourceLabel": "Works in Progress",
+                "score": 1,
+                "signals": [],
+                "penalties": []
+            }
+        },
+        {
+            "id": "urn:id:9291",
+            "content_html": "Whole-brain modelling promises a cartography of the turbulent, efficient patterns that make emotion and thought possible",
+            "url": "https://aeon.co/essays/how-whole-brain-models-map-our-turbulent-consciousness",
+            "title": "Mapping our dynamic minds | Aeon | a world of ideas",
+            "summary": "Whole-brain modelling promises a cartography of the turbulent, efficient patterns that make emotion and thought possible",
+            "image": {
+                "height": "1422",
+                "type": "image/jpeg",
+                "url": "https://images.aeonmedia.co/images/ef1898ec-b0f7-4f4a-9ed4-6f8ef5d80b92/gettyimages-3431874.jpg?width=1200&quality=75&format=jpeg",
+                "width": "2132",
+                "alt": "Colourful autumn leaves and twigs collected in a flowing stream, creating a vibrant natural composition."
+            },
+            "date_modified": "2026-12-22T11:00:00.000Z",
+            "date_published": "2026-12-22T11:00:00.000Z",
+            "author": {
+                "name": "Morten L Kringelbach &amp; Gustavo Deco"
+            },
+            "tags": [
+                "遠い分野"
+            ],
+            "_custom": {
+                "hatenaCount": 0,
+                "originalTitle": "Mapping our dynamic minds",
+                "blogTitle": "Aeon | a world of ideas",
+                "blogLink": "https://aeon.co",
+                "blogLinkMd5Hash": "39791aa94bee245f7149b3a4884d8c06",
+                "favicon": "https://aeon.co/favicon.ico?favicon.1hwawo4wxq5ma.ico",
+                "genericImage": false,
+                "distinctSummary": true,
+                "pickReason": "",
+                "shelf": "far",
+                "shelfLabel": "遠い分野",
+                "sourceLabel": "Aeon",
+                "score": 1,
+                "signals": [],
+                "penalties": []
+            }
+        },
+        {
+            "id": "https://www.quantamagazine.org/?p=170161",
+            "content_html": "The result, which deals with a question closely related to the famous “P versus NP” problem, has upended core assumptions about how hard computational problems really are.",
+            "url": "https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/",
+            "title": "Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling | Quanta Magazine",
+            "summary": "The result, which deals with a question closely related to the famous “P versus NP” problem, has upended core assumptions about how hard computational problems really are.",
+            "image": {
+                "height": "630",
+                "url": "https://www.quantamagazine.org/wp-content/uploads/2026/12/eth-disproved-cr.Nash-Weerasekera-Social.webp",
+                "width": "1200",
+                "type": "webp"
+            },
+            "date_modified": "2026-12-21T16:25:56.000Z",
+            "date_published": "2026-12-21T16:25:56.000Z",
+            "author": {
+                "name": "Erica Klarreich"
+            },
+            "tags": [
+                "遠い分野",
+                "Computer Science"
+            ],
+            "_custom": {
+                "hatenaCount": 0,
+                "originalTitle": "Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling",
+                "blogTitle": "Quanta Magazine",
+                "blogLink": "https://www.quantamagazine.org",
+                "blogLinkMd5Hash": "52169e4585a87303f2df26d7ef194107",
+                "favicon": "https://www.quantamagazine.org/wp-content/themes/quanta2024/frontend/images/favicon.png",
+                "genericImage": false,
+                "distinctSummary": true,
+                "pickReason": "",
+                "shelf": "far",
+                "shelfLabel": "遠い分野",
+                "sourceLabel": "Quanta Magazine",
+                "score": 1,
+                "signals": [],
+                "penalties": []
+            }
+        },
+        {
+            "id": "urn:id:9206",
+            "content_html": "Follow the Rohingya refugee who reconnects children and parents torn apart amid the chaos of fleeing violence in Myanmar",
+            "url": "https://aeon.co/videos/the-man-reuniting-families-in-the-worlds-largest-refugee-camp",
+            "title": "Lost and found | Aeon | a world of ideas",
+            "summary": "Follow the Rohingya refugee who reconnects children and parents torn apart amid the chaos of fleeing violence in Myanmar",
+            "image": {
+                "height": "1440",
+                "type": "image/jpeg",
+                "url": "https://images.aeonmedia.co/images/adb640c9-6e3c-4239-b7fb-70c3780555da/lost-and-found-landscape-1.jpg?width=1200&quality=75&format=jpeg",
+                "width": "2560",
+                "alt": "Photo of a man holding a child in a colourful dress, surrounded by people in an outdoor refugee camp."
+            },
+            "date_modified": "2026-12-21T11:01:00.000Z",
+            "date_published": "2026-12-21T11:01:00.000Z",
+            "author": {
+                "name": "Aeon Video"
+            },
+            "tags": [
+                "遠い分野"
+            ],
+            "_custom": {
+                "hatenaCount": 0,
+                "originalTitle": "Lost and found",
+                "blogTitle": "Aeon | a world of ideas",
+                "blogLink": "https://aeon.co",
+                "blogLinkMd5Hash": "39791aa94bee245f7149b3a4884d8c06",
+                "favicon": "https://aeon.co/favicon.ico?favicon.1hwawo4wxq5ma.ico",
+                "genericImage": false,
+                "distinctSummary": true,
+                "pickReason": "",
+                "shelf": "far",
+                "shelfLabel": "遠い分野",
+                "sourceLabel": "Aeon",
+                "score": 1,
+                "signals": [],
+                "penalties": []
+            }
+        },
+        {
+            "id": "https://www.construction-physics.com/p/reading-list-121926",
+            "content_html": "US housing recession, China’s car manufacturing capacity glut, future oil and gas demand, Fervo’s $4.8 billion in geothermal financing, and more",
+            "url": "https://www.construction-physics.com/p/reading-list-121926",
+            "title": "Reading List 12/19/26 | Construction Physics",
+            "summary": "US housing recession, China’s car manufacturing capacity glut, future oil and gas demand, Fervo’s $4.8 billion in geothermal financing, and more",
+            "image": {
+                "url": "https://substackcdn.com/image/fetch/$s_!sguG!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fcdf99451-b4b1-4782-9bd1-93c2891aa099_866x573.png",
+                "type": "png"
+            },
+            "date_modified": "2026-12-19T13:02:24.000Z",
+            "date_published": "2026-12-19T13:02:24.000Z",
+            "author": {
+                "name": "Brian Potter"
+            },
+            "tags": [
+                "遠い分野"
+            ],
+            "_custom": {
+                "hatenaCount": 0,
+                "originalTitle": "Reading List 12/19/26",
+                "blogTitle": "Construction Physics",
+                "blogLink": "https://www.construction-physics.com",
+                "blogLinkMd5Hash": "73a70944bccf94d8d401c4d4e0955a3d",
+                "favicon": "https://substackcdn.com/image/fetch/$s_!8lke!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F996cb600-c77d-471b-ac46-8a9a3aac5709%2Ffavicon.ico",
+                "genericImage": false,
+                "distinctSummary": true,
+                "pickReason": "",
+                "shelf": "far",
+                "shelfLabel": "遠い分野",
+                "sourceLabel": "Construction Physics",
+                "score": 1,
+                "signals": [],
+                "penalties": []
+            }
+        }
+    ]
+}

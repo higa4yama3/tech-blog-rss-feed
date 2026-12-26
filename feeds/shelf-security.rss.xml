@@ -1,0 +1,262 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom">
+    <channel>
+        <title>RSS (セキュリティ)</title>
+        <link>https://higa4yama3.github.io/tech-blog-rss-feed/feeds/shelf-security.atom.xml</link>
+        <description>注意喚起と、手口を追った記事。半日もすれば古くなるので、今日のうちに</description>
+        <lastBuildDate>Sat, 26 Dec 2026 20:02:45 GMT</lastBuildDate>
+        <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
+        <generator>higa4yama3/tech-blog-rss-feed</generator>
+        <language>ja</language>
+        <image>
+            <title>RSS (セキュリティ)</title>
+            <url>https://higa4yama3.github.io/tech-blog-rss-feed/images/icon.png</url>
+            <link>https://higa4yama3.github.io/tech-blog-rss-feed/feeds/shelf-security.atom.xml</link>
+        </image>
+        <copyright>higa4yama3/tech-blog-rss-feed</copyright>
+        <atom:link href="https://higa4yama3.github.io/tech-blog-rss-feed/feeds/shelf-security.rss.xml" rel="self" type="application/rss+xml"/>
+        <item>
+            <title><![CDATA[AIエージェント型の攻撃フレームワークを指す用語「AOF」についてまとめてみた | piyolog]]></title>
+            <link>https://piyolog.hatenadiary.jp/entry/2026/12/27/020600</link>
+            <guid>https://piyolog.hatenadiary.jp/entry/2026/12/27/020600</guid>
+            <pubDate>Sat, 26 Dec 2026 17:06:00 GMT</pubDate>
+            <description><![CDATA[手口の分析 · AI の攻撃面
+2026年10月31日、GoogleはAIエージェントを使う攻撃のフレームワークを扱う記事の題名に「Agentic Offensive Frameworks」の語を使いました。略語の「AOF」とともに公的機関や企業の文書でも使われていますが、意図や指す対象は組織によって異なります。ここでは関連する情報をまとめます。 AOFとは何か AOF(Agentic Offen]]></description>
+            <content:encoded><![CDATA[手口の分析 · AI の攻撃面
+2026年10月31日、GoogleはAIエージェントを使う攻撃のフレームワークを扱う記事の題名に「Agentic Offensive Frameworks」の語を使いました。略語の「AOF」とともに公的機関や企業の文書でも使われていますが、意図や指す対象は組織によって異なります。ここでは関連する情報をまとめます。 AOFとは何か AOF(Agentic Offensive Framework)はLLMで動くAIエージェントを使い、偵察や脆弱性の悪用といった攻撃側の活動の段階を自動化するフレームワークを指して使われる呼び名。定義は各組織がそれぞれの言葉で示している(出典: 5, 37, 38)…]]></content:encoded>
+            <category>セキュリティ</category>
+            <enclosure length="0" type="png" url="https://cdn.image.st-hatena.com/image/scale/88c35f26cf3c8320d6024c6882c2ea552cd96f78/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fp%2Fpiyokango%2F20261227%2F20261227020259.png" alt="AIエージェント型の攻撃フレームワークを指す用語「AOF」についてまとめてみた - piyolog"/>
+        </item>
+        <item>
+            <title><![CDATA[ベネッセの会員サイトへの不正アクセスについてまとめてみた | piyolog]]></title>
+            <link>https://piyolog.hatenadiary.jp/entry/2026/12/27/011149</link>
+            <guid>https://piyolog.hatenadiary.jp/entry/2026/12/27/011149</guid>
+            <pubDate>Sat, 26 Dec 2026 16:11:49 GMT</pubDate>
+            <description><![CDATA[手口の分析
+2026年12月24日、ベネッセは一部の会員サイトで不正なアクセスを検知したとして個人向けと学校向けの全てのデジタルサービスを停止すると公表しました。ここでは関連する情報をまとめます。 個人向けと学校向けの全デジタルサービス停止 ベネッセコーポレーションは12月24日、一部会員サイトで不正なアクセスを検知し、安全確認のため個人向けと学校向けの全てのデジタルサービスを停止すると公表。詳細]]></description>
+            <content:encoded><![CDATA[手口の分析
+2026年12月24日、ベネッセは一部の会員サイトで不正なアクセスを検知したとして個人向けと学校向けの全てのデジタルサービスを停止すると公表しました。ここでは関連する情報をまとめます。 個人向けと学校向けの全デジタルサービス停止 ベネッセコーポレーションは12月24日、一部会員サイトで不正なアクセスを検知し、安全確認のため個人向けと学校向けの全てのデジタルサービスを停止すると公表。詳細は調査中としている*1 (出典: 1)。停止の開始時刻や再開の見込みはサービスごとに異なる。学校向けにC4thなどを提供するEDUCOMも一部のサービスを停止した。主な状況は次のとおり(出典: 1, 2, 3, …]]></content:encoded>
+            <category>セキュリティ</category>
+            <enclosure length="0" type="png" url="https://cdn.image.st-hatena.com/image/scale/b91f3b0e1974f4255c87ab6941c5243fd9927615/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fp%2Fpiyokango%2F20261227%2F20261227011224.png" alt="ベネッセの会員サイトへの不正アクセスについてまとめてみた - piyolog"/>
+        </item>
+        <item>
+            <title><![CDATA[2026年に日本を狙ったKimsukyとみられる攻撃についてまとめてみた | piyolog]]></title>
+            <link>https://piyolog.hatenadiary.jp/entry/2026/12/27/010343</link>
+            <guid>https://piyolog.hatenadiary.jp/entry/2026/12/27/010343</guid>
+            <pubDate>Sat, 26 Dec 2026 16:03:43 GMT</pubDate>
+            <description><![CDATA[手口の分析
+2026年12月25日、外交に関わる国会関係者やジャーナリストらを標的にした、北朝鮮の攻撃グループKimsukyとみられるサイバー攻撃が相次いでいると報じられました。ここでは関連する情報をまとめます。 2026年に日本を狙った攻撃の観測 2026年は上半期以降に日本を狙った攻撃の観測が公表、報道されている(出典: 1, 5, 8, 9)。国会関係者らを狙う攻撃は12月も続いているとされ]]></description>
+            <content:encoded><![CDATA[手口の分析
+2026年12月25日、外交に関わる国会関係者やジャーナリストらを標的にした、北朝鮮の攻撃グループKimsukyとみられるサイバー攻撃が相次いでいると報じられました。ここでは関連する情報をまとめます。 2026年に日本を狙った攻撃の観測 2026年は上半期以降に日本を狙った攻撃の観測が公表、報道されている(出典: 1, 5, 8, 9)。国会関係者らを狙う攻撃は12月も続いているとされる(出典: 8, 9)。国会関係者らを狙う攻撃では関係者を名乗るメールで信用させ、文書に見せかけたファイルを開かせるとされる(出典: 8, 9)。ENKI、JPCERT/CC、Geniansが分析した攻撃ではLN…]]></content:encoded>
+            <category>セキュリティ</category>
+            <enclosure length="0" type="png" url="https://cdn.image.st-hatena.com/image/scale/2b1df4de6260219a1c34f50ceb0a6d0831fab9cf/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fp%2Fpiyokango%2F20261227%2F20261227005312.png" alt="2026年に日本を狙ったKimsukyとみられる攻撃についてまとめてみた - piyolog"/>
+        </item>
+        <item>
+            <title><![CDATA[復旧や対策の後に再び攻撃にあったインシデント事例についてまとめてみた | piyolog]]></title>
+            <link>https://piyolog.hatenadiary.jp/entry/2026/12/25/173726</link>
+            <guid>https://piyolog.hatenadiary.jp/entry/2026/12/25/173726</guid>
+            <pubDate>Fri, 25 Dec 2026 08:37:26 GMT</pubDate>
+            <description><![CDATA[手口の分析
+2026年9月以降、不正アクセスを受けた組織が復旧や対策の後、あるいは対応の途中で改めて被害を公表する事例が相次いでいます。ここでは関連する情報をまとめます。 対策後や対応中にも被害を公表した組織 対象は2026年9月以降に公表された事案で、復旧や対策の後、または対応の途中で改めて不正アクセスが起きたか検知された事例から21組織を取り上げる。*1 当事者が一連の事案と説明するものや不審]]></description>
+            <content:encoded><![CDATA[手口の分析
+2026年9月以降、不正アクセスを受けた組織が復旧や対策の後、あるいは対応の途中で改めて被害を公表する事例が相次いでいます。ここでは関連する情報をまとめます。 対策後や対応中にも被害を公表した組織 対象は2026年9月以降に公表された事案で、復旧や対策の後、または対応の途中で改めて不正アクセスが起きたか検知された事例から21組織を取り上げる。*1 当事者が一連の事案と説明するものや不審なアクセスの検知にとどまるものも含むため、21組織のすべてが2回の侵入を受けたものではない。21組織の最初の事案とその後の事案は次のとおり。 組織 最初の事案 その後の事案 2件の関係の説明 参考情報 デンマーク…]]></content:encoded>
+            <category>セキュリティ</category>
+            <enclosure length="0" type="png" url="https://cdn.image.st-hatena.com/image/scale/241dbeb024caf1cddd7bb4d9b704c2ca720fb6ec/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fp%2Fpiyokango%2F20261225%2F20261225172455.png" alt="復旧や対策の後に再び攻撃にあったインシデント事例についてまとめてみた - piyolog"/>
+        </item>
+        <item>
+            <title><![CDATA[GitHub上に残る「ARTEX」の複製と派生版についてまとめてみた | piyolog]]></title>
+            <link>https://piyolog.hatenadiary.jp/entry/2026/12/25/154345</link>
+            <guid>https://piyolog.hatenadiary.jp/entry/2026/12/25/154345</guid>
+            <pubDate>Fri, 25 Dec 2026 06:43:45 GMT</pubDate>
+            <description><![CDATA[手口の分析
+2026年10月8日、AIペネトレーションテストツール「ARTEX」の開発者は悪用を受けて非公開にすると表明しましたが、GitHub上にはその後も多数の複製と派生版が残っています。複製にはバックドア入りのDockerイメージを参照するものがあり、派生版では脆弱性の公表も続いています。ここでは関連する情報をまとめます。 閉鎖後も増えたフォーク piyolog.hatenadiary.jp]]></description>
+            <content:encoded><![CDATA[手口の分析
+2026年10月8日、AIペネトレーションテストツール「ARTEX」の開発者は悪用を受けて非公開にすると表明しましたが、GitHub上にはその後も多数の複製と派生版が残っています。複製にはバックドア入りのDockerイメージを参照するものがあり、派生版では脆弱性の公表も続いています。ここでは関連する情報をまとめます。 閉鎖後も増えたフォーク piyolog.hatenadiary.jp本家のリポジトリAutumn-27/ARTEXは12月24日時点で閲覧できず、10月8日の声明は開発者のプロフィールに掲載されている(出典: 1, 3)。FBIは11月13日の文書で、コミュニティのフォーク、現地…]]></content:encoded>
+            <category>セキュリティ</category>
+            <enclosure length="0" type="png" url="https://cdn.image.st-hatena.com/image/scale/712f2b27e671880f678934589ec5e9b65cbe0715/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fp%2Fpiyokango%2F20261225%2F20261225151538.png" alt="GitHub上に残る「ARTEX」の複製と派生版についてまとめてみた - piyolog"/>
+        </item>
+        <item>
+            <title><![CDATA[Friday Squid Blogging: El Nino Bringing More Jumbo Squid to California | Schneier on Security]]></title>
+            <link>https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-el-nino-bringing-more-jumbo-squid-to-california.html</link>
+            <guid>https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-el-nino-bringing-more-jumbo-squid-to-california.html</guid>
+            <pubDate>Fri, 25 Dec 2026 22:01:41 GMT</pubDate>
+            <description><![CDATA[Scientists are warning that this season’s El Nino will result in more jumbo squid off the Calfornia coast.]]></description>
+            <content:encoded><![CDATA[Scientists are warning that this season’s El Nino will result in more jumbo squid off the Calfornia coast.]]></content:encoded>
+            <category>セキュリティ</category>
+            <enclosure length="0" type="png" url="https://www.schneier.com/wp-content/uploads/2019/10/rss-32px.png"/>
+        </item>
+        <item>
+            <title><![CDATA[Anthropic’s 222 Cryptography Research Results | Schneier on Security]]></title>
+            <link>https://www.schneier.com/blog/archives/2026/12/anthropics-222-cryptography-research-results.html</link>
+            <guid>https://www.schneier.com/blog/archives/2026/12/anthropics-222-cryptography-research-results.html</guid>
+            <pubDate>Thu, 24 Dec 2026 12:07:46 GMT</pubDate>
+            <description><![CDATA[Without fanfare or explanation, Anthropic created a Github repository with 222 cryptography research papers. Initial perusals aren’t very positive: Takeaway: AI-assisted theorem proving is genuinely u]]></description>
+            <content:encoded><![CDATA[Without fanfare or explanation, Anthropic created a Github repository with 222 cryptography research papers. Initial perusals aren’t very positive: Takeaway: AI-assisted theorem proving is genuinely useful for formalizing well-scoped mathematics, and some of the pure-math and complexity notes in this repository check out cleanly. What breaks down here is the gap between volume-driven headlines and engineering reality. In the theoretical notes, “public-key encryption from symmetric cryptography” ]]></content:encoded>
+            <category>セキュリティ</category>
+            <enclosure length="0" type="png" url="https://www.schneier.com/wp-content/uploads/2019/10/rss-32px.png"/>
+        </item>
+        <item>
+            <title><![CDATA[注意喚起: Movable Typeにおける複数の脆弱性（CVE-2026-139968、CVE-2026-144980、CVE-2026-150519、CVE-2026-154040）に関する注意喚起  (更新) | JPCERT/CC RSS Feed]]></title>
+            <link>https://www.jpcert.or.jp/at/2026/at260042.html</link>
+            <guid>https://www.jpcert.or.jp/at/2026/at260042.html</guid>
+            <pubDate>Thu, 24 Dec 2026 07:40:00 GMT</pubDate>
+            <category>セキュリティ</category>
+            <enclosure length="0" type="jpg" url="https://www.jpcert.or.jp/common/image/ogp_image.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Weekly Report: JPCERT/CCが「AIエージェントを用いた .NET Frameworkの脆弱性（CVE-2026-142748）の悪用事例」を公開 | JPCERT/CC RSS Feed]]></title>
+            <link>https://www.jpcert.or.jp/wr/2026/wr261223.html#23</link>
+            <guid>https://www.jpcert.or.jp/wr/2026/wr261223.html#23</guid>
+            <pubDate>Wed, 23 Dec 2026 00:10:00 GMT</pubDate>
+            <description><![CDATA[悪用を確認 · AI の攻撃面
+JPCERT/CCが「AIエージェントを用いた .NET Frameworkの脆弱性（CVE-2026-142748）の悪用事例」を公開]]></description>
+            <content:encoded><![CDATA[悪用を確認 · AI の攻撃面
+JPCERT/CCが「AIエージェントを用いた .NET Frameworkの脆弱性（CVE-2026-142748）の悪用事例」を公開]]></content:encoded>
+            <category>セキュリティ</category>
+            <enclosure length="0" type="jpg" url="https://www.jpcert.or.jp/common/image/ogp_image.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Anthropic’s Offer to Fund Biology Research | Schneier on Security]]></title>
+            <link>https://www.schneier.com/blog/archives/2026/12/anthropics-offer-to-fund-biology-research.html</link>
+            <guid>https://www.schneier.com/blog/archives/2026/12/anthropics-offer-to-fund-biology-research.html</guid>
+            <pubDate>Wed, 23 Dec 2026 12:01:00 GMT</pubDate>
+            <description><![CDATA[This essay was written with Barath Raghavan, and originally appeared in The Guardian. AI is coming for biology. Last week, Anthropic announced new possible breakthroughs in biology research, ones that]]></description>
+            <content:encoded><![CDATA[This essay was written with Barath Raghavan, and originally appeared in The Guardian. AI is coming for biology. Last week, Anthropic announced new possible breakthroughs in biology research, ones that might have been under our noses all along. By trawling through decades of research papers, genomic databases and other public sources, their AI models found hints of surprising new biological concepts, mechanisms and technologies to go with them. These are hypotheses: things that Claude is suggesti]]></content:encoded>
+            <category>セキュリティ</category>
+            <enclosure length="0" type="png" url="https://www.schneier.com/wp-content/uploads/2019/10/rss-32px.png"/>
+        </item>
+        <item>
+            <title><![CDATA[Build a cryptographic inventory with Cryptogrep | The Trail of Bits Blog]]></title>
+            <link>https://blog.trailofbits.com/2026/12/23/its-10-p.m.-do-you-know-what-your-crypto-is-doing/</link>
+            <guid>https://blog.trailofbits.com/2026/12/23/its-10-p.m.-do-you-know-what-your-crypto-is-doing/</guid>
+            <pubDate>Wed, 23 Dec 2026 12:00:00 GMT</pubDate>
+            <description><![CDATA[Today we’re releasing Cryptogrep, a static analysis tool that finds and inventories cryptographic use across an entire codebase.]]></description>
+            <content:encoded><![CDATA[Today we’re releasing Cryptogrep, a static analysis tool that finds and inventories cryptographic use across an entire codebase.]]></content:encoded>
+            <category>セキュリティ</category>
+            <enclosure length="0" type="png" url="https://blog.trailofbits.com/2026/12/23/its-10-p.m.-do-you-know-what-your-crypto-is-doing/10pmcrypto_socialbanner.png"/>
+        </item>
+        <item>
+            <title><![CDATA[Weekly Report: ServiceNow AI Platformに複数の脆弱性 | JPCERT/CC RSS Feed]]></title>
+            <link>https://www.jpcert.or.jp/wr/2026/wr261223.html#3</link>
+            <guid>https://www.jpcert.or.jp/wr/2026/wr261223.html#3</guid>
+            <pubDate>Wed, 23 Dec 2026 00:10:00 GMT</pubDate>
+            <description><![CDATA[AI の攻撃面
+ServiceNow AI Platformに複数の脆弱性]]></description>
+            <content:encoded><![CDATA[AI の攻撃面
+ServiceNow AI Platformに複数の脆弱性]]></content:encoded>
+            <category>セキュリティ</category>
+            <enclosure length="0" type="jpg" url="https://www.jpcert.or.jp/common/image/ogp_image.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Weekly Report: Google Chromeに複数の脆弱性 | JPCERT/CC RSS Feed]]></title>
+            <link>https://www.jpcert.or.jp/wr/2026/wr261223.html#1</link>
+            <guid>https://www.jpcert.or.jp/wr/2026/wr261223.html#1</guid>
+            <pubDate>Wed, 23 Dec 2026 00:10:00 GMT</pubDate>
+            <description><![CDATA[Google Chromeに複数の脆弱性]]></description>
+            <content:encoded><![CDATA[Google Chromeに複数の脆弱性]]></content:encoded>
+            <category>セキュリティ</category>
+            <enclosure length="0" type="jpg" url="https://www.jpcert.or.jp/common/image/ogp_image.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Weekly Report: 複数のSonicWall製品に脆弱性 | JPCERT/CC RSS Feed]]></title>
+            <link>https://www.jpcert.or.jp/wr/2026/wr261223.html#2</link>
+            <guid>https://www.jpcert.or.jp/wr/2026/wr261223.html#2</guid>
+            <pubDate>Wed, 23 Dec 2026 00:10:00 GMT</pubDate>
+            <description><![CDATA[複数のSonicWall製品に脆弱性]]></description>
+            <content:encoded><![CDATA[複数のSonicWall製品に脆弱性]]></content:encoded>
+            <category>セキュリティ</category>
+            <enclosure length="0" type="jpg" url="https://www.jpcert.or.jp/common/image/ogp_image.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[XSS golfing with AI | PortSwigger Research]]></title>
+            <link>https://portswigger.net/research/xss-golfing-with-ai</link>
+            <guid>xss-golfing-with-ai</guid>
+            <pubDate>Tue, 22 Dec 2026 13:55:03 GMT</pubDate>
+            <description><![CDATA[AI の攻撃面
+In this post, I'll show you how I used AI to find new ways to call functions with arguments but without parentheses, then golfed the results down hole by hole. We'll start with a 127 character]]></description>
+            <content:encoded><![CDATA[AI の攻撃面
+In this post, I'll show you how I used AI to find new ways to call functions with arguments but without parentheses, then golfed the results down hole by hole. We'll start with a 127 character vector]]></content:encoded>
+            <category>セキュリティ</category>
+            <enclosure length="0" type="png" url="https://portswigger.net/cms/images/16/d4/68ab-twittercard-xss-golf-twitter.png"/>
+        </item>
+        <item>
+            <title><![CDATA[Escaping the Lean web editor's sandbox | The Trail of Bits Blog]]></title>
+            <link>https://blog.trailofbits.com/2026/12/22/escaping-the-lean-web-editors-sandbox/</link>
+            <guid>https://blog.trailofbits.com/2026/12/22/escaping-the-lean-web-editors-sandbox/</guid>
+            <pubDate>Tue, 22 Dec 2026 12:00:00 GMT</pubDate>
+            <description><![CDATA[We found a sandbox escape bug in Lean’s web editor that allows one user’s session to read messages created in another user’s session, breaking the editor’s intended isolation.]]></description>
+            <content:encoded><![CDATA[We found a sandbox escape bug in Lean’s web editor that allows one user’s session to read messages created in another user’s session, breaking the editor’s intended isolation.]]></content:encoded>
+            <category>セキュリティ</category>
+            <enclosure length="0" type="png" url="https://blog.trailofbits.com/2026/12/22/escaping-the-lean-web-editors-sandbox/leansandboxescape_socialbanner.png"/>
+        </item>
+        <item>
+            <title><![CDATA[Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge | Krebs on Security]]></title>
+            <link>https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/</link>
+            <guid>https://krebsonsecurity.com/?p=74848</guid>
+            <pubDate>Mon, 21 Dec 2026 23:05:56 GMT</pubDate>
+            <description><![CDATA[The Department of Justice (DOJ) today unsealed an indictment against two French nationals wanted for alleged involvement with ShinyHunters, a prolific data theft and cyber extortion group. Meanwhile, ]]></description>
+            <content:encoded><![CDATA[The Department of Justice (DOJ) today unsealed an indictment against two French nationals wanted for alleged involvement with ShinyHunters, a prolific data theft and cyber extortion group. Meanwhile, the alleged leader of the cybercrime gang faced murder-for-hire charges in a Netherlands court today, where he was accused of plotting to kill one of the French suspects and a security researcher at Google.]]></content:encoded>
+            <category>セキュリティ</category>
+            <category>A Little Sunshine</category>
+            <category>Data Breaches</category>
+            <category>Ne'er-Do-Well News</category>
+            <category>Abdel-Kahim El Ahmadi</category>
+            <category>Adel Zohair El Mainy</category>
+            <category>Allison Nixon</category>
+            <category>Austin Larsen</category>
+            <category>Charles Carmakal</category>
+            <category>Gabriel Kimiaie-Asadi Bildstein</category>
+            <category>Gnostic Players</category>
+            <category>Google Threat Intelligence Group</category>
+            <category>Instructure</category>
+            <category>iVerify</category>
+            <category>Kuroi</category>
+            <category>LAPSUS$</category>
+            <category>Pepijn van der Stap</category>
+            <category>Raphael Lenoir</category>
+            <category>RTL</category>
+            <category>Salesloft</category>
+            <category>Salesloft Drift</category>
+            <category>Scattered LAPSUS$ Hunters</category>
+            <category>Scattered Spider</category>
+            <category>Sébastien Raoult</category>
+            <category>Sezyo Kaizen</category>
+            <category>ShinyHunters</category>
+            <category>Snowflake</category>
+            <category>TeamPCP</category>
+            <category>The Department of Justice</category>
+            <category>Unit 221B</category>
+            <enclosure length="0" type="jpg" url="https://krebsonsecurity.com/wp-content/uploads/2021/03/kos-27-03-2021.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[「Movable Type」における複数の脆弱性について（JVN#87281170） | 緊急対策情報・注意喚起（重要なセキュリティ情報）RSS]]></title>
+            <link>https://www.ipa.go.jp/security/security-alert/2026/20261222-jvn.html</link>
+            <guid>https://www.ipa.go.jp/security/security-alert/2026/20261222-jvn.html</guid>
+            <pubDate>Mon, 21 Dec 2026 15:00:00 GMT</pubDate>
+            <description><![CDATA[情報処理推進機構（IPA）の「「Movable Type」における複数の脆弱性について（JVN#87281170）」に関する情報です。]]></description>
+            <content:encoded><![CDATA[情報処理推進機構（IPA）の「「Movable Type」における複数の脆弱性について（JVN#87281170）」に関する情報です。]]></content:encoded>
+            <category>セキュリティ</category>
+            <enclosure length="0" type="jpg" url="https://www.ipa.go.jp/k3q2q400000050d7-img/k3q2q400000050dg.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Meta Spies on Muse Conversations | Schneier on Security]]></title>
+            <link>https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html</link>
+            <guid>https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html</guid>
+            <pubDate>Mon, 21 Dec 2026 12:02:10 GMT</pubDate>
+            <description><![CDATA[Of course Meta is spying on your conversations with its AI models—how could they resist? Now they’ve made it official, with something called “interests“: We are introducing Interests, an optional new ]]></description>
+            <content:encoded><![CDATA[Of course Meta is spying on your conversations with its AI models—how could they resist? Now they’ve made it official, with something called “interests“: We are introducing Interests, an optional new connector that enables Muse to share your interests with Meta’s other apps, including Instagram and Facebook. This will help personalize your experience and show you better content, including more relevant ads and shopping recommendations. Basically, they will use your Muse conversations to target a]]></content:encoded>
+            <category>セキュリティ</category>
+            <enclosure length="0" type="png" url="https://www.schneier.com/wp-content/uploads/2019/10/rss-32px.png"/>
+        </item>
+        <item>
+            <title><![CDATA[SEI CERT Secure Coding Standards日本語版のGitHub移行 | JPCERT/CCブログ 日本語版]]></title>
+            <link>https://blogs.jpcert.or.jp/ja/2026/12/sei-cert-secure-coding-standards-ja-github.html</link>
+            <guid>https://blogs.jpcert.or.jp/ja/2026/12/sei-cert-secure-coding-standards-ja-github.html</guid>
+            <pubDate>Mon, 21 Dec 2026 05:30:00 GMT</pubDate>
+            <description><![CDATA[JPCERT/CCがこれまでWebサイトで公開してきた「SEI CERT Sec...]]></description>
+            <content:encoded><![CDATA[JPCERT/CCがこれまでWebサイトで公開してきた「SEI CERT Sec...]]></content:encoded>
+            <category>セキュリティ</category>
+            <enclosure length="0" type="jpg" url="https://blogs.jpcert.or.jp/ja/.assets/thumbnail/JPCERT07-800wi.jpg"/>
+        </item>
+    </channel>
+</rss>

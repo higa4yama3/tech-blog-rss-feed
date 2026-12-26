@@ -1,0 +1,1867 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom">
+    <channel>
+        <title>RSS</title>
+        <link>https://higa4yama3.github.io/tech-blog-rss-feed</link>
+        <description>ふだん読まないものを読むためのRSSフィード。セキュリティ、論文、行政、遠い分野</description>
+        <lastBuildDate>Sat, 26 Dec 2026 20:02:45 GMT</lastBuildDate>
+        <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
+        <generator>higa4yama3/tech-blog-rss-feed</generator>
+        <language>ja</language>
+        <image>
+            <title>RSS</title>
+            <url>https://higa4yama3.github.io/tech-blog-rss-feed/images/icon.png</url>
+            <link>https://higa4yama3.github.io/tech-blog-rss-feed</link>
+        </image>
+        <copyright>higa4yama3/tech-blog-rss-feed</copyright>
+        <atom:link href="https://higa4yama3.github.io/tech-blog-rss-feed/feeds/rss.xml" rel="self" type="application/rss+xml"/>
+        <item>
+            <title><![CDATA[[セキュリティ] AIエージェント型の攻撃フレームワークを指す用語「AOF」についてまとめてみた | piyolog]]></title>
+            <link>https://piyolog.hatenadiary.jp/entry/2026/12/27/020600</link>
+            <guid>https://piyolog.hatenadiary.jp/entry/2026/12/27/020600</guid>
+            <pubDate>Sat, 26 Dec 2026 17:06:00 GMT</pubDate>
+            <description><![CDATA[2026年10月31日、GoogleはAIエージェントを使う攻撃のフレームワークを扱う記事の題名に「Agentic Offensive Frameworks」の語を使いました。略語の「AOF」とともに公的機関や企業の文書でも使われていますが、意図や指す対象は組織によって異なります。ここでは関連する情報をまとめます。 AOFとは何か AOF(Agentic Offensive Framework)は]]></description>
+            <content:encoded><![CDATA[2026年10月31日、GoogleはAIエージェントを使う攻撃のフレームワークを扱う記事の題名に「Agentic Offensive Frameworks」の語を使いました。略語の「AOF」とともに公的機関や企業の文書でも使われていますが、意図や指す対象は組織によって異なります。ここでは関連する情報をまとめます。 AOFとは何か AOF(Agentic Offensive Framework)はLLMで動くAIエージェントを使い、偵察や脆弱性の悪用といった攻撃側の活動の段階を自動化するフレームワークを指して使われる呼び名。定義は各組織がそれぞれの言葉で示している(出典: 5, 37, 38)…]]></content:encoded>
+            <category>セキュリティ</category>
+            <enclosure length="0" type="png" url="https://cdn.image.st-hatena.com/image/scale/88c35f26cf3c8320d6024c6882c2ea552cd96f78/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fp%2Fpiyokango%2F20261227%2F20261227020259.png" alt="AIエージェント型の攻撃フレームワークを指す用語「AOF」についてまとめてみた - piyolog"/>
+        </item>
+        <item>
+            <title><![CDATA[[セキュリティ] ベネッセの会員サイトへの不正アクセスについてまとめてみた | piyolog]]></title>
+            <link>https://piyolog.hatenadiary.jp/entry/2026/12/27/011149</link>
+            <guid>https://piyolog.hatenadiary.jp/entry/2026/12/27/011149</guid>
+            <pubDate>Sat, 26 Dec 2026 16:11:49 GMT</pubDate>
+            <description><![CDATA[2026年12月24日、ベネッセは一部の会員サイトで不正なアクセスを検知したとして個人向けと学校向けの全てのデジタルサービスを停止すると公表しました。ここでは関連する情報をまとめます。 個人向けと学校向けの全デジタルサービス停止 ベネッセコーポレーションは12月24日、一部会員サイトで不正なアクセスを検知し、安全確認のため個人向けと学校向けの全てのデジタルサービスを停止すると公表。詳細は調査中とし]]></description>
+            <content:encoded><![CDATA[2026年12月24日、ベネッセは一部の会員サイトで不正なアクセスを検知したとして個人向けと学校向けの全てのデジタルサービスを停止すると公表しました。ここでは関連する情報をまとめます。 個人向けと学校向けの全デジタルサービス停止 ベネッセコーポレーションは12月24日、一部会員サイトで不正なアクセスを検知し、安全確認のため個人向けと学校向けの全てのデジタルサービスを停止すると公表。詳細は調査中としている*1 (出典: 1)。停止の開始時刻や再開の見込みはサービスごとに異なる。学校向けにC4thなどを提供するEDUCOMも一部のサービスを停止した。主な状況は次のとおり(出典: 1, 2, 3, …]]></content:encoded>
+            <category>セキュリティ</category>
+            <enclosure length="0" type="png" url="https://cdn.image.st-hatena.com/image/scale/b91f3b0e1974f4255c87ab6941c5243fd9927615/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fp%2Fpiyokango%2F20261227%2F20261227011224.png" alt="ベネッセの会員サイトへの不正アクセスについてまとめてみた - piyolog"/>
+        </item>
+        <item>
+            <title><![CDATA[[セキュリティ] 2026年に日本を狙ったKimsukyとみられる攻撃についてまとめてみた | piyolog]]></title>
+            <link>https://piyolog.hatenadiary.jp/entry/2026/12/27/010343</link>
+            <guid>https://piyolog.hatenadiary.jp/entry/2026/12/27/010343</guid>
+            <pubDate>Sat, 26 Dec 2026 16:03:43 GMT</pubDate>
+            <description><![CDATA[2026年12月25日、外交に関わる国会関係者やジャーナリストらを標的にした、北朝鮮の攻撃グループKimsukyとみられるサイバー攻撃が相次いでいると報じられました。ここでは関連する情報をまとめます。 2026年に日本を狙った攻撃の観測 2026年は上半期以降に日本を狙った攻撃の観測が公表、報道されている(出典: 1, 5, 8, 9)。国会関係者らを狙う攻撃は12月も続いているとされる(出典: ]]></description>
+            <content:encoded><![CDATA[2026年12月25日、外交に関わる国会関係者やジャーナリストらを標的にした、北朝鮮の攻撃グループKimsukyとみられるサイバー攻撃が相次いでいると報じられました。ここでは関連する情報をまとめます。 2026年に日本を狙った攻撃の観測 2026年は上半期以降に日本を狙った攻撃の観測が公表、報道されている(出典: 1, 5, 8, 9)。国会関係者らを狙う攻撃は12月も続いているとされる(出典: 8, 9)。国会関係者らを狙う攻撃では関係者を名乗るメールで信用させ、文書に見せかけたファイルを開かせるとされる(出典: 8, 9)。ENKI、JPCERT/CC、Geniansが分析した攻撃ではLN…]]></content:encoded>
+            <category>セキュリティ</category>
+            <enclosure length="0" type="png" url="https://cdn.image.st-hatena.com/image/scale/2b1df4de6260219a1c34f50ceb0a6d0831fab9cf/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fp%2Fpiyokango%2F20261227%2F20261227005312.png" alt="2026年に日本を狙ったKimsukyとみられる攻撃についてまとめてみた - piyolog"/>
+        </item>
+        <item>
+            <title><![CDATA[[遠い分野] Top Construction Physics Posts of 2026, and Suggest a Post Idea | Construction Physics]]></title>
+            <link>https://www.construction-physics.com/p/top-construction-physics-posts-of</link>
+            <guid>https://www.construction-physics.com/p/top-construction-physics-posts-of</guid>
+            <pubDate>Sat, 26 Dec 2026 13:37:13 GMT</pubDate>
+            <description><![CDATA[Construction Physics is taking a brief holiday break from the normal reading list this week.]]></description>
+            <content:encoded><![CDATA[Construction Physics is taking a brief holiday break from the normal reading list this week.]]></content:encoded>
+            <category>遠い分野</category>
+            <enclosure length="0" type="image/jpg%3Fv%3D175918144%26version%3D9" url="https://substackcdn.com/image/fetch/$s_!nRXT!,f_auto,q_auto:best,fl_progressive:steep/https%3A%2F%2Fconstructionphysics.substack.com%2Ftwitter%2Fsubscribe-card.jpg%3Fv%3D175918144%26version%3D9"/>
+        </item>
+        <item>
+            <title><![CDATA[[遠い分野] 750-Year-Old Key Lime Found in Ancient Cave | Nautilus]]></title>
+            <link>https://nautil.us/750-year-old-key-lime-found-in-ancient-cave-1287874/</link>
+            <guid>https://nautil.us/?p=1287874</guid>
+            <pubDate>Sat, 26 Dec 2026 13:00:00 GMT</pubDate>
+            <description><![CDATA[Key limes aren’t from the Florida Keys]]></description>
+            <content:encoded><![CDATA[Key limes aren’t from the Florida Keys]]></content:encoded>
+            <category>遠い分野</category>
+            <category>History</category>
+            <enclosure length="0" type="jpg" height="900" url="https://lede-admin.nautil.us/wp-content/uploads/sites/70/2026/12/old-lime-thumb.jpg" width="1600"/>
+        </item>
+        <item>
+            <title><![CDATA[[遠い分野] マタギの本を書いた僕が，99%の人は見たい夢から出ないと宇野常寛さんに言われた話 | 落合陽一]]></title>
+            <link>https://note.com/ochyai/n/nebe9cfdaae87</link>
+            <guid>https://note.com/ochyai/n/nebe9cfdaae87</guid>
+            <pubDate>Sat, 26 Dec 2026 10:11:31 GMT</pubDate>
+            <description><![CDATA[落合陽一です．ゲームのAIを長く研究してきた三宅陽一郎さんと，評論家の宇野常寛さんと僕の三人で，僕の本『マタギドライヴ』の話をした52分の動画が，12月25日に公開された．AIが一人ひとりに見たい物を出してくれる世の中で，人はそれでも外へ出るのか，という話になったので，文字に起こした物を横に置いて，もう一回考える． 連載「自分のエージェントは，自分で作る」の第7回では，宇野さんとルンバの話をした．]]></description>
+            <content:encoded><![CDATA[落合陽一です．ゲームのAIを長く研究してきた三宅陽一郎さんと，評論家の宇野常寛さんと僕の三人で，僕の本『マタギドライヴ』の話をした52分の動画が，12月25日に公開された．AIが一人ひとりに見たい物を出してくれる世の中で，人はそれでも外へ出るのか，という話になったので，文字に起こした物を横に置いて，もう一回考える． 連載「自分のエージェントは，自分で作る」の第7回では，宇野さんとルンバの話をした．今回はその番外で，三宅さんもいる． 出版界のサグラダファミリア この本はとにかく出なかった．2022年の1月には「マタギドライブの副題が猫・きのこ・遊牧民になってしまう可能性が…」と書い]]></content:encoded>
+            <category>遠い分野</category>
+            <enclosure length="0" type="jpeg" url="https://assets.st-note.com/production/uploads/images/355757328/rectangle_large_type_2_eea2a2e62e563582fcb9784cf55fcd0c.jpeg?fit=bounds&amp;quality=85&amp;width=1280"/>
+        </item>
+        <item>
+            <title><![CDATA[[遠い分野] ツナマヨトーストが簡単に作れる「パン工房のツナ＆マヨ」がおいしくて感謝（傑作選） | デイリーポータルＺ：ヘッドライン]]></title>
+            <link>https://dailyportalz.jp/kiji/tsuna-and-mayo</link>
+            <guid>https://dailyportalz.jp/kiji/tsuna-and-mayo</guid>
+            <pubDate>Sat, 26 Dec 2026 09:00:00 GMT</pubDate>
+            <description><![CDATA[これをパンにかけたら、ツナマヨトーストができるし、酢飯にのせて海苔で巻いたらツナマヨ軍艦が作れる。ありがとう、ツナ＆マヨ。 (江ノ島茂道)]]></description>
+            <content:encoded><![CDATA[これをパンにかけたら、ツナマヨトーストができるし、酢飯にのせて海苔で巻いたらツナマヨ軍艦が作れる。ありがとう、ツナ＆マヨ。 (江ノ島茂道)]]></content:encoded>
+            <category>遠い分野</category>
+            <enclosure length="0" type="jpg" url="https://dailyportalz.jp/application/files/5717/1318/9850/000.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[[遠い分野] オレンジはくさい | デイリーポータルＺ：ヘッドライン]]></title>
+            <link>https://dailyportalz.jp/koresugo/oranges-hakusai</link>
+            <guid>https://dailyportalz.jp/koresugo/oranges-hakusai</guid>
+            <pubDate>Sat, 26 Dec 2026 07:00:00 GMT</pubDate>
+            <description><![CDATA[近所のスーパーで発見しました。 (読者投稿)]]></description>
+            <content:encoded><![CDATA[近所のスーパーで発見しました。 (読者投稿)]]></content:encoded>
+            <category>遠い分野</category>
+            <enclosure length="0" type="jpg" url="https://dailyportalz.jp/application/files/9117/9781/4953/form_image_1470_1_og.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[[遠い分野] ひとり紅白歌合戦２０２６ | デイリーポータルＺ：ヘッドライン]]></title>
+            <link>https://dailyportalz.jp/kiji/hitori-kohaku-2026</link>
+            <guid>https://dailyportalz.jp/kiji/hitori-kohaku-2026</guid>
+            <pubDate>Sat, 26 Dec 2026 02:00:00 GMT</pubDate>
+            <description><![CDATA[手元の小物で済ませる最低限のアーティストものまね連発な「ひとり紅白歌合戦」、ぜんぶ理解できたキミは、エンタメ博士だ！！ (ヨシダプロ)]]></description>
+            <content:encoded><![CDATA[手元の小物で済ませる最低限のアーティストものまね連発な「ひとり紅白歌合戦」、ぜんぶ理解できたキミは、エンタメ博士だ！！ (ヨシダプロ)]]></content:encoded>
+            <category>遠い分野</category>
+            <enclosure length="0" type="jpg" url="https://dailyportalz.jp/application/files/9417/9638/7526/00kou26.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[[遠い分野] モルフォ蝶が好きすぎて，画面に出ない青を14年追いかけている話 | 落合陽一]]></title>
+            <link>https://note.com/ochyai/n/n230dd6c24540</link>
+            <guid>https://note.com/ochyai/n/n230dd6c24540</guid>
+            <pubDate>Sat, 26 Dec 2026 00:03:30 GMT</pubDate>
+            <description><![CDATA[落合陽一です．連載「年末五夜」の第1回．12月26日から30日まで，一日に一本ずつ，作り方の話を出していく．今日だけ朝で，明日からは夜の19時に出す． モルフォ蝶の翅は金属みたいに青く光るのに，青い物がどこにも入っていない．それを計算で作ってみたら，本物の半分の明るさしか出なかった．何が足りないのかを見ていったら，9年前，僕の作品の前で子どもが言った一言に戻ってきた． 灯りに寄ってくる，計算のモル]]></description>
+            <content:encoded><![CDATA[落合陽一です．連載「年末五夜」の第1回．12月26日から30日まで，一日に一本ずつ，作り方の話を出していく．今日だけ朝で，明日からは夜の19時に出す． モルフォ蝶の翅は金属みたいに青く光るのに，青い物がどこにも入っていない．それを計算で作ってみたら，本物の半分の明るさしか出なかった．何が足りないのかを見ていったら，9年前，僕の作品の前で子どもが言った一言に戻ってきた． 灯りに寄ってくる，計算のモルフォ蝶．300頭いる 2017年の2月，六本木の展覧会に，石けん水の薄い膜に青い蝶が映る作品を出していた．名前はコロイドディスプレイという．その前で交わされた親子の会話を，僕は2月25日の夜]]></content:encoded>
+            <category>遠い分野</category>
+            <enclosure length="0" type="png" url="https://assets.st-note.com/production/uploads/images/355040991/rectangle_large_type_2_edba4771c09b38338cc6c09d75d61a99.png?fit=bounds&amp;quality=85&amp;width=1280"/>
+        </item>
+        <item>
+            <title><![CDATA[[セキュリティ] Friday Squid Blogging: El Nino Bringing More Jumbo Squid to California | Schneier on Security]]></title>
+            <link>https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-el-nino-bringing-more-jumbo-squid-to-california.html</link>
+            <guid>https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-el-nino-bringing-more-jumbo-squid-to-california.html</guid>
+            <pubDate>Fri, 25 Dec 2026 22:01:41 GMT</pubDate>
+            <description><![CDATA[Scientists are warning that this season’s El Nino will result in more jumbo squid off the Calfornia coast.]]></description>
+            <content:encoded><![CDATA[Scientists are warning that this season’s El Nino will result in more jumbo squid off the Calfornia coast.]]></content:encoded>
+            <category>セキュリティ</category>
+            <enclosure length="0" type="png" url="https://www.schneier.com/wp-content/uploads/2019/10/rss-32px.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[遠い分野] 【書籍未収録エピソード特別公開②】「ニューノーマル」の彼方に消えた仲良し家族 | 考える人]]></title>
+            <link>https://kangaeruhito.jp/article/764637</link>
+            <guid>https://kangaeruhito.jp/article/764637</guid>
+            <pubDate>Fri, 25 Dec 2026 21:00:56 GMT</pubDate>
+            <description><![CDATA[「LINEが既読スルー」友人からの突然のサインに、「嫌われた？ でもなぜ？」と思い悩む。あるいは、仲の良かった友人と「もう会わない」そう決意して、自ら距離を置く――。友人関係をめぐって、そんなほろ苦い経験をしたことはありませんか？ 自らも友人との離別に苦しんだ経験のあるライターが、「いつ・どのようにして友達と別れたのか？」その経緯を20～80代の人々にインタビュー。「理由なきフェイドアウト」から「]]></description>
+            <content:encoded><![CDATA[「LINEが既読スルー」友人からの突然のサインに、「嫌われた？ でもなぜ？」と思い悩む。あるいは、仲の良かった友人と「もう会わない」そう決意して、自ら距離を置く――。友人関係をめぐって、そんなほろ苦い経験をしたことはありませんか？ 自らも友人との離別に苦しんだ経験のあるライターが、「いつ・どのようにして友達と別れたのか？」その経緯を20～80代の人々にインタビュー。「理由なきフェイドアウト」から「いわくつきの絶交」まで、さまざまなケースを紹介。離別の後悔を晴らすかのごとく、「大人になってからの友人関係」を見つめ直します。]]></content:encoded>
+            <category>遠い分野</category>
+            <enclosure length="0" type="jpg" url="https://kangaeruhito.jp/wp-content/uploads/2025/03/tomodachi_icon.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[[遠い分野] Check Out the World’s Largest Telescope Dome Perform Its First Ever Half-Turn | Nautilus]]></title>
+            <link>https://nautil.us/check-out-the-worlds-largest-telescope-dome-perform-its-first-ever-half-turn-1287912/</link>
+            <guid>https://nautil.us/?p=1287912</guid>
+            <pubDate>Fri, 25 Dec 2026 17:00:00 GMT</pubDate>
+            <description><![CDATA[Needless to say, moving a 6,000 metric ton structure isn’t quick or easy]]></description>
+            <content:encoded><![CDATA[Needless to say, moving a 6,000 metric ton structure isn’t quick or easy]]></content:encoded>
+            <category>遠い分野</category>
+            <category>Astronomy</category>
+            <enclosure length="0" type="jpg" height="1440" url="https://lede-admin.nautil.us/wp-content/uploads/sites/70/2026/12/01-dome.jpg" width="2560"/>
+        </item>
+        <item>
+            <title><![CDATA[[遠い分野] The Ultra-Rare, All-White Giant Panda Has Finally Been Captured on Camera | Nautilus]]></title>
+            <link>https://nautil.us/the-ultra-rare-all-white-giant-panda-has-finally-been-captured-on-camera-1287922/</link>
+            <guid>https://nautil.us/?p=1287922</guid>
+            <pubDate>Fri, 25 Dec 2026 15:00:00 GMT</pubDate>
+            <description><![CDATA[A success story for conservationists]]></description>
+            <content:encoded><![CDATA[A success story for conservationists]]></content:encoded>
+            <category>遠い分野</category>
+            <category>Zoology</category>
+            <enclosure length="0" type="jpeg" height="937" url="https://lede-admin.nautil.us/wp-content/uploads/sites/70/2026/12/white_panda_header.jpeg" width="1280"/>
+        </item>
+        <item>
+            <title><![CDATA[[遠い分野] 計算で運べるものが全部運べた後に，体はなぜ動くのか．国交省で話した2075年までの移動と国土 | 落合陽一]]></title>
+            <link>https://note.com/ochyai/n/n70a3d9d1337b</link>
+            <guid>https://note.com/ochyai/n/n70a3d9d1337b</guid>
+            <pubDate>Fri, 25 Dec 2026 11:30:30 GMT</pubDate>
+            <description><![CDATA[落合陽一です．連載「身のまわりの計算」の第2回では，黒い猫の毛を計算した．今回は番外で，家の中よりずっと大きいものを計算する．2075年までの，日本の移動と国土である． 2026年の12月24日に，国土交通省の検討会で話をした．「新時代の幹線公共交通ネットワークのあり方に関する検討会」という長い名前の会で，新幹線や飛行機のように都市と都市を結ぶ太い足が，これから何のためにあってどんな役割を持つのか]]></description>
+            <content:encoded><![CDATA[落合陽一です．連載「身のまわりの計算」の第2回では，黒い猫の毛を計算した．今回は番外で，家の中よりずっと大きいものを計算する．2075年までの，日本の移動と国土である． 2026年の12月24日に，国土交通省の検討会で話をした．「新時代の幹線公共交通ネットワークのあり方に関する検討会」という長い名前の会で，新幹線や飛行機のように都市と都市を結ぶ太い足が，これから何のためにあってどんな役割を持つのかを，長い目で考え直している．僕の受け持ちは2075年までの移動と国土の話だったので，人口もAIも電気も移動も，高いほうと低いほうの二つの数で挟んで並べた． 資料の本編は32枚ある．順に並べ]]></content:encoded>
+            <category>遠い分野</category>
+            <enclosure length="0" type="png" url="https://assets.st-note.com/production/uploads/images/355197978/rectangle_large_type_2_2f7fffbb089fcdcb4c12ada6e01ffe93.png?fit=bounds&amp;quality=85&amp;width=1280"/>
+        </item>
+        <item>
+            <title><![CDATA[[行政・政策] 政策評価・行政事業レビューに係る「デジタル庁政策評価基本計画」を更新しました | デジタル庁 新着・更新]]></title>
+            <link>https://www.digital.go.jp/policies/assessment</link>
+            <guid>4f7deace-ade0-4282-a4a8-bf4a834d5ada</guid>
+            <pubDate>Fri, 25 Dec 2026 09:12:27 GMT</pubDate>
+            <description><![CDATA[デジタル庁は、デジタル社会形成の司令塔として、未来志向のDX（デジタル・トランスフォーメーション）を大胆に推進し、デジタル時代の官民のインフラを一気呵成に作り上げることを目指します。]]></description>
+            <content:encoded><![CDATA[デジタル庁は、デジタル社会形成の司令塔として、未来志向のDX（デジタル・トランスフォーメーション）を大胆に推進し、デジタル時代の官民のインフラを一気呵成に作り上げることを目指します。]]></content:encoded>
+            <category>行政・政策</category>
+            <category>政策</category>
+            <enclosure length="0" type="png" url="https://www.digital.go.jp/themes/custom/gov_theme_da_2023/assets/images/ogp.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[セキュリティ] 復旧や対策の後に再び攻撃にあったインシデント事例についてまとめてみた | piyolog]]></title>
+            <link>https://piyolog.hatenadiary.jp/entry/2026/12/25/173726</link>
+            <guid>https://piyolog.hatenadiary.jp/entry/2026/12/25/173726</guid>
+            <pubDate>Fri, 25 Dec 2026 08:37:26 GMT</pubDate>
+            <description><![CDATA[2026年9月以降、不正アクセスを受けた組織が復旧や対策の後、あるいは対応の途中で改めて被害を公表する事例が相次いでいます。ここでは関連する情報をまとめます。 対策後や対応中にも被害を公表した組織 対象は2026年9月以降に公表された事案で、復旧や対策の後、または対応の途中で改めて不正アクセスが起きたか検知された事例から21組織を取り上げる。*1 当事者が一連の事案と説明するものや不審なアクセスの]]></description>
+            <content:encoded><![CDATA[2026年9月以降、不正アクセスを受けた組織が復旧や対策の後、あるいは対応の途中で改めて被害を公表する事例が相次いでいます。ここでは関連する情報をまとめます。 対策後や対応中にも被害を公表した組織 対象は2026年9月以降に公表された事案で、復旧や対策の後、または対応の途中で改めて不正アクセスが起きたか検知された事例から21組織を取り上げる。*1 当事者が一連の事案と説明するものや不審なアクセスの検知にとどまるものも含むため、21組織のすべてが2回の侵入を受けたものではない。21組織の最初の事案とその後の事案は次のとおり。 組織 最初の事案 その後の事案 2件の関係の説明 参考情報 デンマーク…]]></content:encoded>
+            <category>セキュリティ</category>
+            <enclosure length="0" type="png" url="https://cdn.image.st-hatena.com/image/scale/241dbeb024caf1cddd7bb4d9b704c2ca720fb6ec/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fp%2Fpiyokango%2F20261225%2F20261225172455.png" alt="復旧や対策の後に再び攻撃にあったインシデント事例についてまとめてみた - piyolog"/>
+        </item>
+        <item>
+            <title><![CDATA[[セキュリティ] GitHub上に残る「ARTEX」の複製と派生版についてまとめてみた | piyolog]]></title>
+            <link>https://piyolog.hatenadiary.jp/entry/2026/12/25/154345</link>
+            <guid>https://piyolog.hatenadiary.jp/entry/2026/12/25/154345</guid>
+            <pubDate>Fri, 25 Dec 2026 06:43:45 GMT</pubDate>
+            <description><![CDATA[2026年10月8日、AIペネトレーションテストツール「ARTEX」の開発者は悪用を受けて非公開にすると表明しましたが、GitHub上にはその後も多数の複製と派生版が残っています。複製にはバックドア入りのDockerイメージを参照するものがあり、派生版では脆弱性の公表も続いています。ここでは関連する情報をまとめます。 閉鎖後も増えたフォーク piyolog.hatenadiary.jp本家のリポジ]]></description>
+            <content:encoded><![CDATA[2026年10月8日、AIペネトレーションテストツール「ARTEX」の開発者は悪用を受けて非公開にすると表明しましたが、GitHub上にはその後も多数の複製と派生版が残っています。複製にはバックドア入りのDockerイメージを参照するものがあり、派生版では脆弱性の公表も続いています。ここでは関連する情報をまとめます。 閉鎖後も増えたフォーク piyolog.hatenadiary.jp本家のリポジトリAutumn-27/ARTEXは12月24日時点で閲覧できず、10月8日の声明は開発者のプロフィールに掲載されている(出典: 1, 3)。FBIは11月13日の文書で、コミュニティのフォーク、現地…]]></content:encoded>
+            <category>セキュリティ</category>
+            <enclosure length="0" type="png" url="https://cdn.image.st-hatena.com/image/scale/712f2b27e671880f678934589ec5e9b65cbe0715/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fp%2Fpiyokango%2F20261225%2F20261225151538.png" alt="GitHub上に残る「ARTEX」の複製と派生版についてまとめてみた - piyolog"/>
+        </item>
+        <item>
+            <title><![CDATA[[行政・政策] 第7回先進的AI利活用アドバイザリーボードの開催情報や会議資料を掲載しました | デジタル庁 新着・更新]]></title>
+            <link>https://www.digital.go.jp/councils/ai-advisory-board/583047cd-baad-4e0d-811c-06f6c8f8f71b</link>
+            <guid>464bfa53-7ecd-4342-a0e5-0a9114e9f507</guid>
+            <pubDate>Fri, 25 Dec 2026 06:03:50 GMT</pubDate>
+            <description><![CDATA[デジタル庁は、デジタル社会形成の司令塔として、未来志向のDX（デジタル・トランスフォーメーション）を大胆に推進し、デジタル時代の官民のインフラを一気呵成に作り上げることを目指します。]]></description>
+            <content:encoded><![CDATA[デジタル庁は、デジタル社会形成の司令塔として、未来志向のDX（デジタル・トランスフォーメーション）を大胆に推進し、デジタル時代の官民のインフラを一気呵成に作り上げることを目指します。]]></content:encoded>
+            <category>行政・政策</category>
+            <category>会議等</category>
+            <enclosure length="0" type="png" url="https://www.digital.go.jp/themes/custom/gov_theme_da_2023/assets/images/ogp.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[行政・政策] 教える人のためのデジタル情報ひろばを更新しました | デジタル庁 新着・更新]]></title>
+            <link>https://www.digital.go.jp/policies/digital_promotion_staff/curation</link>
+            <guid>190bfcc0-8ec6-49d6-b6f8-45c2a3895b9b</guid>
+            <pubDate>Fri, 25 Dec 2026 06:01:04 GMT</pubDate>
+            <description><![CDATA[デジタル庁は、デジタル社会形成の司令塔として、未来志向のDX（デジタル・トランスフォーメーション）を大胆に推進し、デジタル時代の官民のインフラを一気呵成に作り上げることを目指します。]]></description>
+            <content:encoded><![CDATA[デジタル庁は、デジタル社会形成の司令塔として、未来志向のDX（デジタル・トランスフォーメーション）を大胆に推進し、デジタル時代の官民のインフラを一気呵成に作り上げることを目指します。]]></content:encoded>
+            <category>行政・政策</category>
+            <category>政策</category>
+            <enclosure length="0" type="png" url="https://www.digital.go.jp/themes/custom/gov_theme_da_2023/assets/images/ogp.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[行政・政策] マイナンバーカードの普及と利活用に関するダッシュボードを更新しました | デジタル庁 新着・更新]]></title>
+            <link>https://www.digital.go.jp/resources/govdashboard/mynumber_card_penetration_usage</link>
+            <guid>c98058a5-663b-49de-893c-d27f17cb2ec4</guid>
+            <pubDate>Fri, 25 Dec 2026 06:00:00 GMT</pubDate>
+            <description><![CDATA[デジタル庁は、デジタル社会形成の司令塔として、未来志向のDX（デジタル・トランスフォーメーション）を大胆に推進し、デジタル時代の官民のインフラを一気呵成に作り上げることを目指します。]]></description>
+            <content:encoded><![CDATA[デジタル庁は、デジタル社会形成の司令塔として、未来志向のDX（デジタル・トランスフォーメーション）を大胆に推進し、デジタル時代の官民のインフラを一気呵成に作り上げることを目指します。]]></content:encoded>
+            <category>行政・政策</category>
+            <category>資料</category>
+            <enclosure length="0" type="png" url="https://www.digital.go.jp/themes/custom/gov_theme_da_2023/assets/images/ogp.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[行政・政策] 政府情報システムにおけるプライバシー・バイ・デザインに関する検討会 の開催情報を掲載しました | デジタル庁 新着・更新]]></title>
+            <link>https://www.digital.go.jp/councils/privacy_by_design</link>
+            <guid>4221167a-2547-49ee-8ad7-652d960be02d</guid>
+            <pubDate>Fri, 25 Dec 2026 06:00:00 GMT</pubDate>
+            <description><![CDATA[デジタル庁は、デジタル社会形成の司令塔として、未来志向のDX（デジタル・トランスフォーメーション）を大胆に推進し、デジタル時代の官民のインフラを一気呵成に作り上げることを目指します。]]></description>
+            <content:encoded><![CDATA[デジタル庁は、デジタル社会形成の司令塔として、未来志向のDX（デジタル・トランスフォーメーション）を大胆に推進し、デジタル時代の官民のインフラを一気呵成に作り上げることを目指します。]]></content:encoded>
+            <category>行政・政策</category>
+            <category>会議等</category>
+            <enclosure length="0" type="png" url="https://www.digital.go.jp/themes/custom/gov_theme_da_2023/assets/images/ogp.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[行政・政策] 公金受取口座の登録状況に関するダッシュボードを更新しました | デジタル庁 新着・更新]]></title>
+            <link>https://www.digital.go.jp/resources/govdashboard/account_registration_status</link>
+            <guid>35ff5554-4f5f-4b11-8309-a8aba5a8c077</guid>
+            <pubDate>Fri, 25 Dec 2026 06:00:00 GMT</pubDate>
+            <description><![CDATA[デジタル庁は、デジタル社会形成の司令塔として、未来志向のDX（デジタル・トランスフォーメーション）を大胆に推進し、デジタル時代の官民のインフラを一気呵成に作り上げることを目指します。]]></description>
+            <content:encoded><![CDATA[デジタル庁は、デジタル社会形成の司令塔として、未来志向のDX（デジタル・トランスフォーメーション）を大胆に推進し、デジタル時代の官民のインフラを一気呵成に作り上げることを目指します。]]></content:encoded>
+            <category>行政・政策</category>
+            <category>資料</category>
+            <enclosure length="0" type="png" url="https://www.digital.go.jp/themes/custom/gov_theme_da_2023/assets/images/ogp.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[行政・政策] 公的給付の支給等の迅速かつ確実な実施のための預貯金口座の登録等に関する法律施行規則の一部を改正する庁令案に係る意見募集の結果が公表されました | デジタル庁 新着・更新]]></title>
+            <link>https://www.digital.go.jp/get-involved/procedure/5681ec86-0b83-47d7-9945-1e0fcddf875a</link>
+            <guid>c74571e9-b55b-4e41-b2f3-dbce327556b2</guid>
+            <pubDate>Fri, 25 Dec 2026 05:59:07 GMT</pubDate>
+            <description><![CDATA[デジタル庁は、デジタル社会形成の司令塔として、未来志向のDX（デジタル・トランスフォーメーション）を大胆に推進し、デジタル時代の官民のインフラを一気呵成に作り上げることを目指します。]]></description>
+            <content:encoded><![CDATA[デジタル庁は、デジタル社会形成の司令塔として、未来志向のDX（デジタル・トランスフォーメーション）を大胆に推進し、デジタル時代の官民のインフラを一気呵成に作り上げることを目指します。]]></content:encoded>
+            <category>行政・政策</category>
+            <category>政策</category>
+            <enclosure length="0" type="png" url="https://www.digital.go.jp/themes/custom/gov_theme_da_2023/assets/images/ogp.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[行政・政策] 預貯金者の意思に基づく個人番号の利用による預貯金口座の管理等に関する法律施行規則の一部を改正する命令案に係る意見募集の結果が公表されました | デジタル庁 新着・更新]]></title>
+            <link>https://www.digital.go.jp/get-involved/procedure/24d25794-a4b3-4924-87f3-ca7b1e3b0584</link>
+            <guid>cc2f81e1-a0ed-4370-af73-acf6f0681afd</guid>
+            <pubDate>Fri, 25 Dec 2026 05:58:58 GMT</pubDate>
+            <description><![CDATA[デジタル庁は、デジタル社会形成の司令塔として、未来志向のDX（デジタル・トランスフォーメーション）を大胆に推進し、デジタル時代の官民のインフラを一気呵成に作り上げることを目指します。]]></description>
+            <content:encoded><![CDATA[デジタル庁は、デジタル社会形成の司令塔として、未来志向のDX（デジタル・トランスフォーメーション）を大胆に推進し、デジタル時代の官民のインフラを一気呵成に作り上げることを目指します。]]></content:encoded>
+            <category>行政・政策</category>
+            <category>政策</category>
+            <enclosure length="0" type="png" url="https://www.digital.go.jp/themes/custom/gov_theme_da_2023/assets/images/ogp.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[行政・政策] 特定分野の観光を産業として育てる仕組み：韓国の治癒観光産業育成法からの示唆 | 独立行政法人経済産業研究所:更新情報]]></title>
+            <link>http://www.rieti.go.jp/jp/columns/a01_0826.html</link>
+            <guid>http://www.rieti.go.jp/jp/columns/a01_0826.html</guid>
+            <pubDate>Fri, 25 Dec 2026 05:29:27 GMT</pubDate>
+            <description><![CDATA[「特定分野の観光を産業として育てる仕組み：韓国の治癒観光産業育成法からの示唆」は関口陽一フェローのコラムです。]]></description>
+            <content:encoded><![CDATA[「特定分野の観光を産業として育てる仕組み：韓国の治癒観光産業育成法からの示唆」は関口陽一フェローのコラムです。]]></content:encoded>
+            <category>行政・政策</category>
+            <enclosure length="0" type="jpg" url="https://www.rieti.go.jp/users/sekiguchi-yoichi/photo_fb.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[[行政・政策] NISTEP注目科学技術2026データセット[NISTEP RESEARCH MATERIAL No. 003]を公表しました(12/25) | 科学技術・学術政策研究所 (NISTEP)]]></title>
+            <link>https://www.nistep.go.jp/archives/65272/</link>
+            <guid>https://www.nistep.go.jp/?p=65272</guid>
+            <pubDate>Fri, 25 Dec 2026 05:00:47 GMT</pubDate>
+            <description><![CDATA[科学技術・学術政策研究所（NISTEP）では、専門家が注目する科学技術等に関する調査を継続的に実施し、科学技術の変化の兆しや着眼点の変化の把握に取り組んでいます。 4回目となる2026年調査は、2026年3月26日から5月29日の間で、NISTEPが運用する専門家ネットワークを対象に実施し、1,107人から計2,727件の回答を得ました。その内訳は、注目科学技術1,212件、兆し科学技術697件に]]></description>
+            <content:encoded><![CDATA[科学技術・学術政策研究所（NISTEP）では、専門家が注目する科学技術等に関する調査を継続的に実施し、科学技術の変化の兆しや着眼点の変化の把握に取り組んでいます。 4回目となる2026年調査は、2026年3月26日から5月29日の間で、NISTEPが運用する専門家ネットワークを対象に実施し、1,107人から計2,727件の回答を得ました。その内訳は、注目科学技術1,212件、兆し科学技術697件に加えて、今回新たに調査対象とした社会変化の兆し818件です。 データセットには、各注目科学技術 ... 続きを読む]]></content:encoded>
+            <category>行政・政策</category>
+            <category>調査研究成果公表</category>
+            <enclosure length="0" type="gif" url="https://www.nistep.go.jp/wp/wp-content/uploads/bt_english.gif" height="28"/>
+        </item>
+        <item>
+            <title><![CDATA[[遠い分野] 前代未聞のスタンディングオベーション——「世紀の発見」の舞台裏 | 考える人]]></title>
+            <link>https://kangaeruhito.jp/trial/764601</link>
+            <guid>https://kangaeruhito.jp/trial/764601</guid>
+            <pubDate>Thu, 24 Dec 2026 21:00:13 GMT</pubDate>
+            <description><![CDATA[宇宙から降り注ぐ素粒子などを観測する大型実験施設「カミオカンデ」が、2度のノーベル物理学賞につながったのはなぜなのか。雲をつかむような実験にもかかわらず、なぜ多額の予算をかけて建設することができたのか——。  その問いに、20年以上かけて向き合ってきた科学ジャーナリスト・古川雅子さんの著書『カミオカンデの奇跡 48年目の真実』が刊行されました。  最先端の研究に取り組む理論物理学者であり、カリフォ]]></description>
+            <content:encoded><![CDATA[宇宙から降り注ぐ素粒子などを観測する大型実験施設「カミオカンデ」が、2度のノーベル物理学賞につながったのはなぜなのか。雲をつかむような実験にもかかわらず、なぜ多額の予算をかけて建設することができたのか——。  その問いに、20年以上かけて向き合ってきた科学ジャーナリスト・古川雅子さんの著書『カミオカンデの奇跡 48年目の真実』が刊行されました。  最先端の研究に取り組む理論物理学者であり、カリフォルニア大バークレー校教授の野村泰紀さんは、この本をどう読んだのか。  野村さんによる書評を掲載します。]]></content:encoded>
+            <category>遠い分野</category>
+            <enclosure length="0" type="jpg" url="https://kangaeruhito.jp/wp-content/uploads/2026/12/kamiokande_review_icon.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[[行政・政策] ��77��Ɨ��s���@�l�]�����x�ψ���]������@�c���T�v | ������ �z�[���y�[�W�V�����]]></title>
+            <link>https://www.soumu.go.jp/main_sosiki/singi/dokuritugyousei/02gyokan01_04000551.html</link>
+            <guid>https://www.soumu.go.jp/main_sosiki/singi/dokuritugyousei/02gyokan01_04000551.html</guid>
+            <pubDate>Thu, 24 Dec 2026 20:00:00 GMT</pubDate>
+            <description><![CDATA[��77��Ɨ��s���@�l�]�����x�ψ���]������@�c���T�v]]></description>
+            <content:encoded><![CDATA[��77��Ɨ��s���@�l�]�����x�ψ���]������@�c���T�v]]></content:encoded>
+            <category>行政・政策</category>
+            <enclosure length="0" type="jpg" url="https://www.soumu.go.jp/main_content/000372150.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[[行政・政策] ��59��Ɨ��s���@�l�]�����x�ψ���@�c���T�v | ������ �z�[���y�[�W�V�����]]></title>
+            <link>https://www.soumu.go.jp/main_sosiki/singi/dokuritugyousei/02gyokan01_04000550.html</link>
+            <guid>https://www.soumu.go.jp/main_sosiki/singi/dokuritugyousei/02gyokan01_04000550.html</guid>
+            <pubDate>Thu, 24 Dec 2026 20:00:00 GMT</pubDate>
+            <description><![CDATA[��59��Ɨ��s���@�l�]�����x�ψ���@�c���T�v]]></description>
+            <content:encoded><![CDATA[��59��Ɨ��s���@�l�]�����x�ψ���@�c���T�v]]></content:encoded>
+            <category>行政・政策</category>
+            <enclosure length="0" type="jpg" url="https://www.soumu.go.jp/main_content/000372150.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[[行政・政策] ���䑍����b�t�c��L�҉�̊T�v | ������ �z�[���y�[�W�V�����]]></title>
+            <link>https://www.soumu.go.jp/menu_news/kaiken/01koho01_02001605.html</link>
+            <guid>https://www.soumu.go.jp/menu_news/kaiken/01koho01_02001605.html</guid>
+            <pubDate>Thu, 24 Dec 2026 20:00:00 GMT</pubDate>
+            <description><![CDATA[���䑍����b�t�c��L�҉�̊T�v]]></description>
+            <content:encoded><![CDATA[���䑍����b�t�c��L�҉�̊T�v]]></content:encoded>
+            <category>行政・政策</category>
+            <enclosure length="0" type="jpg" url="https://www.soumu.go.jp/main_content/000372150.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[[行政・政策] �}�C�i�|�[�^���̈ꕔ�@�\��~�ɔ����e��葱���ւ̉e���ɂ��� | ������ �z�[���y�[�W�V�����]]></title>
+            <link>https://www.soumu.go.jp/menu_kyotsuu/important/kinkyu02_000691.html</link>
+            <guid>https://www.soumu.go.jp/menu_kyotsuu/important/kinkyu02_000691.html</guid>
+            <pubDate>Thu, 24 Dec 2026 20:00:00 GMT</pubDate>
+            <description><![CDATA[デジタル庁が運営する「マイナポータル」において、不正アクセスが検知されたため、現在、一部機能が停止されています。 総務省が所管する手続きへの影響については、各制度・手続きのページをご確認ください。  マイナポータルによる転出・転入手続について]]></description>
+            <content:encoded><![CDATA[デジタル庁が運営する「マイナポータル」において、不正アクセスが検知されたため、現在、一部機能が停止されています。 総務省が所管する手続きへの影響については、各制度・手続きのページをご確認ください。  マイナポータルによる転出・転入手続について]]></content:encoded>
+            <category>行政・政策</category>
+            <enclosure length="0" type="jpg" url="https://www.soumu.go.jp/main_content/000372150.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[[行政・政策] �ߘa8�N�x�␳�\�Z�i��2���j�ɔ����Ή��� | ������ �z�[���y�[�W�V�����]]></title>
+            <link>https://www.soumu.go.jp/menu_news/s-news/01zaisei02_02000432.html</link>
+            <guid>https://www.soumu.go.jp/menu_news/s-news/01zaisei02_02000432.html</guid>
+            <pubDate>Thu, 24 Dec 2026 20:00:00 GMT</pubDate>
+            <description><![CDATA[�ߘa8�N�x�␳�\�Z�i��2���j�ɔ����Ή���]]></description>
+            <content:encoded><![CDATA[�ߘa8�N�x�␳�\�Z�i��2���j�ɔ����Ή���]]></content:encoded>
+            <category>行政・政策</category>
+            <enclosure length="0" type="jpg" url="https://www.soumu.go.jp/main_content/000372150.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[[論文・研究] Cross-Carrier Composition Attacks: A Novel Attack Surface in Pluggable LLM Agent Harnesses | arXiv（セキュリティ × LLM・エージェント）]]></title>
+            <link>https://arxiv.org/abs/2612.41397v1</link>
+            <guid>https://arxiv.org/abs/2612.41397v1</guid>
+            <pubDate>Thu, 24 Dec 2026 18:37:23 GMT</pubDate>
+            <description><![CDATA[A pluggable LLM agent harness extends its capabilities with third-party components from different carriers, namely skills, memory, and MCP tools. Prior work has proposed defenses for such components, ]]></description>
+            <content:encoded><![CDATA[A pluggable LLM agent harness extends its capabilities with third-party components from different carriers, namely skills, memory, and MCP tools. Prior work has proposed defenses for such components, but most apply to a single carrier. In this paper, we reveal cross-carrier composition attacks, a new class of threats in which two modified components from different carriers each pass their own security review and cause no violation individually, yet violate a security boundary when used together ]]></content:encoded>
+            <category>論文・研究</category>
+            <enclosure length="0" type="png" height="700" url="https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png" width="1200" alt="arXiv logo"/>
+        </item>
+        <item>
+            <title><![CDATA[[論文・研究] Shrinking the Exposure Envelope: Headless Data Mediation for Agentic Access in the Post-Quantum Era | arXiv（セキュリティ × LLM・エージェント）]]></title>
+            <link>https://arxiv.org/abs/2612.41280v1</link>
+            <guid>https://arxiv.org/abs/2612.41280v1</guid>
+            <pubDate>Thu, 24 Dec 2026 17:14:37 GMT</pubDate>
+            <description><![CDATA[AI agents are being given direct access to enterprise data, and one compromised identity can then take everything its role can reach, as the 2024 Snowflake and 2025 Salesloft Drift campaigns showed. I]]></description>
+            <content:encoded><![CDATA[AI agents are being given direct access to enterprise data, and one compromised identity can then take everything its role can reach, as the 2024 Snowflake and 2025 Salesloft Drift campaigns showed. Identity management and Zero Trust decide who may ask; neither bounds how much a permitted identity can extract. This paper describes headless, ontology-driven data mediation. A thin control plane binds each request to an identity and an assigned purpose, releases only the entities and fields that a ]]></content:encoded>
+            <category>論文・研究</category>
+            <enclosure length="0" type="png" height="700" url="https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png" width="1200" alt="arXiv logo"/>
+        </item>
+        <item>
+            <title><![CDATA[[論文・研究] Utility-Guided Knowledge Sharing for Efficient and Privacy-Preserving Edge-Cloud Collaboration | arXiv（セキュリティ × LLM・エージェント）]]></title>
+            <link>https://arxiv.org/abs/2612.41260v1</link>
+            <guid>https://arxiv.org/abs/2612.41260v1</guid>
+            <pubDate>Thu, 24 Dec 2026 17:04:47 GMT</pubDate>
+            <description><![CDATA[In edge-cloud systems, sharing private edge knowledge with cloud large language models (LLMs) requires balancing utility, privacy, and communication. We propose DUPLEX, a differentially private framew]]></description>
+            <content:encoded><![CDATA[In edge-cloud systems, sharing private edge knowledge with cloud large language models (LLMs) requires balancing utility, privacy, and communication. We propose DUPLEX, a differentially private framework for edge-to-cloud knowledge sharing. Each client distills knowledge from its local small language model (SLM) into a lightweight proxy using a dynamic subspace selection algorithm. The algorithm builds on a second-order analysis showing that updating more parameters may not reduce the loss furth]]></content:encoded>
+            <category>論文・研究</category>
+            <enclosure length="0" type="png" height="700" url="https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png" width="1200" alt="arXiv logo"/>
+        </item>
+        <item>
+            <title><![CDATA[[セキュリティ] Anthropic’s 222 Cryptography Research Results | Schneier on Security]]></title>
+            <link>https://www.schneier.com/blog/archives/2026/12/anthropics-222-cryptography-research-results.html</link>
+            <guid>https://www.schneier.com/blog/archives/2026/12/anthropics-222-cryptography-research-results.html</guid>
+            <pubDate>Thu, 24 Dec 2026 12:07:46 GMT</pubDate>
+            <description><![CDATA[Without fanfare or explanation, Anthropic created a Github repository with 222 cryptography research papers. Initial perusals aren’t very positive: Takeaway: AI-assisted theorem proving is genuinely u]]></description>
+            <content:encoded><![CDATA[Without fanfare or explanation, Anthropic created a Github repository with 222 cryptography research papers. Initial perusals aren’t very positive: Takeaway: AI-assisted theorem proving is genuinely useful for formalizing well-scoped mathematics, and some of the pure-math and complexity notes in this repository check out cleanly. What breaks down here is the gap between volume-driven headlines and engineering reality. In the theoretical notes, “public-key encryption from symmetric cryptography” ]]></content:encoded>
+            <category>セキュリティ</category>
+            <enclosure length="0" type="png" url="https://www.schneier.com/wp-content/uploads/2019/10/rss-32px.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[遠い分野] Gatorville | Aeon | a world of ideas]]></title>
+            <link>https://aeon.co/videos/on-an-alligator-sanctuary-two-siblings-feel-the-pangs-of-growing-up</link>
+            <guid>urn:id:9250</guid>
+            <pubDate>Thu, 24 Dec 2026 11:01:00 GMT</pubDate>
+            <description><![CDATA[As Lily enters her teens, she and her little brother Bodhi ponder their shifting bond and life beyond Colorado’s high desert]]></description>
+            <content:encoded><![CDATA[As Lily enters her teens, she and her little brother Bodhi ponder their shifting bond and life beyond Colorado’s high desert]]></content:encoded>
+            <category>遠い分野</category>
+            <enclosure length="0" type="image/jpeg" height="1440" url="https://images.aeonmedia.co/images/fd976f5f-0e69-44b5-9a1f-59d22e08d81a/gatorville-landscape.jpg?width=1200&amp;quality=75&amp;format=jpeg" width="2560" alt="Photo of two children walking in a sunlit greenhouse with plants and tanks around, creating a warm atmospheric scene."/>
+        </item>
+        <item>
+            <title><![CDATA[[論文・研究] Can Data Flows Be Tracked and Governed Across Systems? Towards an Interoperable Data Flow Protocol for Digital Public Infrastructures, Distributed Systems and AI Agents | arXiv（社会と計算機 × 行政）]]></title>
+            <link>https://arxiv.org/abs/2612.40764v1</link>
+            <guid>https://arxiv.org/abs/2612.40764v1</guid>
+            <pubDate>Thu, 24 Dec 2026 11:00:35 GMT</pubDate>
+            <description><![CDATA[Personal data is shared across organisations, borders, and increasingly, AI agents and models, under laws that differ by jurisdiction and sector but share a common foundation: a stated purpose, a lawf]]></description>
+            <content:encoded><![CDATA[Personal data is shared across organisations, borders, and increasingly, AI agents and models, under laws that differ by jurisdiction and sector but share a common foundation: a stated purpose, a lawful basis, rights of withdrawal, and accountability. Protocols such as HTTP and India's Unified Payments Interface (UPI) demonstrate how shared specifications enable interoperability across independently developed systems and applications.We propose a similar approach for consent-bound data exchange,]]></content:encoded>
+            <category>論文・研究</category>
+            <enclosure length="0" type="png" height="700" url="https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png" width="1200" alt="arXiv logo"/>
+        </item>
+        <item>
+            <title><![CDATA[[遠い分野] What is a non-foolish risk? | Aeon | a world of ideas]]></title>
+            <link>https://aeon.co/essays/to-flourish-you-need-the-right-theory-of-risk</link>
+            <guid>urn:id:9284</guid>
+            <pubDate>Thu, 24 Dec 2026 11:00:00 GMT</pubDate>
+            <description><![CDATA[Everybody weighs up risks, whether trivial or life-changing. Here’s a radically better way to understand what risk is]]></description>
+            <content:encoded><![CDATA[Everybody weighs up risks, whether trivial or life-changing. Here’s a radically better way to understand what risk is]]></content:encoded>
+            <category>遠い分野</category>
+            <enclosure length="0" type="image/jpeg" height="1868" url="https://images.aeonmedia.co/images/911607cc-e88d-4daf-b39e-5da431d46957/essay-dynamite.jpg?width=1200&amp;quality=75&amp;format=jpeg" width="2802" alt="Illustration of a person juggling fireworks near a decorated Christmas tree, wearing a green top and red Santa hat."/>
+        </item>
+        <item>
+            <title><![CDATA[[セキュリティ] 注意喚起: Movable Typeにおける複数の脆弱性（CVE-2026-139968、CVE-2026-144980、CVE-2026-150519、CVE-2026-154040）に関する注意喚起  (更新) | JPCERT/CC RSS Feed]]></title>
+            <link>https://www.jpcert.or.jp/at/2026/at260042.html</link>
+            <guid>https://www.jpcert.or.jp/at/2026/at260042.html</guid>
+            <pubDate>Thu, 24 Dec 2026 07:40:00 GMT</pubDate>
+            <category>セキュリティ</category>
+            <enclosure length="0" type="jpg" url="https://www.jpcert.or.jp/common/image/ogp_image.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[[論文・研究] Auth2State: Benchmarking Personalized Privacy in LLM Agent Memory | arXiv（セキュリティ × LLM・エージェント）]]></title>
+            <link>https://arxiv.org/abs/2612.40465v1</link>
+            <guid>https://arxiv.org/abs/2612.40465v1</guid>
+            <pubDate>Thu, 24 Dec 2026 07:16:44 GMT</pubDate>
+            <description><![CDATA[Memory benchmarks for LLM agents test whether an assistant can remember what a user said, but rarely whether it may, and for how long. This authorization is personal and changes over time: users stop ]]></description>
+            <content:encoded><![CDATA[Memory benchmarks for LLM agents test whether an assistant can remember what a user said, but rarely whether it may, and for how long. This authorization is personal and changes over time: users stop categories, delete facts and narrow consent, and time-limited memories expire. We introduce Auth2State (60 synthetic personas, 491 facts, 72 lifecycle events), which derives for every fact and day the memory state each user's evolving authorization permits, and audits the model's decisions, the memo]]></content:encoded>
+            <category>論文・研究</category>
+            <enclosure length="0" type="png" height="700" url="https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png" width="1200" alt="arXiv logo"/>
+        </item>
+        <item>
+            <title><![CDATA[[行政・政策] ガバメントクラウドとガバメントAI 源内で、AIの外側に引く6つの論理的境界 | デジタル庁]]></title>
+            <link>https://digital-gov.note.jp/n/nc3308cbf2d28</link>
+            <guid>https://digital-gov.note.jp/n/nc3308cbf2d28</guid>
+            <pubDate>Thu, 24 Dec 2026 07:06:29 GMT</pubDate>
+            <description><![CDATA[2026年11月18日から19日に開催された「CloudNative Days Winter 2026」に、デジタル庁はダイヤモンドスポンサーとして協賛しました。本イベントはクラウドネイティブムーブメントを牽引することを目的としたテックカンファレンスで、オンライン・現地あわせて1,141名が参加しました。 発表の概要 Day2（11月19日）には、デジタル庁 Chief Cloud Officer]]></description>
+            <content:encoded><![CDATA[2026年11月18日から19日に開催された「CloudNative Days Winter 2026」に、デジタル庁はダイヤモンドスポンサーとして協賛しました。本イベントはクラウドネイティブムーブメントを牽引することを目的としたテックカンファレンスで、オンライン・現地あわせて1,141名が参加しました。 発表の概要 Day2（11月19日）には、デジタル庁 Chief Cloud Officer 山本 教仁が「AIの外側に論理的境界を引く」と題して登壇し、ガバメントクラウドとガバメントAI 源内で、データの統制とAIの自律性をどう両立しているかを紹介しました。 ※この記事は、]]></content:encoded>
+            <category>行政・政策</category>
+            <enclosure length="0" type="png" url="https://assets.st-note.com/production/uploads/images/351459065/rectangle_large_type_2_1bb797063825a09320018ef93111d906.png?fit=bounds&amp;quality=85&amp;width=1280"/>
+        </item>
+        <item>
+            <title><![CDATA[[論文・研究] The Impact of the MIT + NO CLAUDE License | arXiv（社会と計算機 × 行政）]]></title>
+            <link>https://arxiv.org/abs/2612.40448v1</link>
+            <guid>https://arxiv.org/abs/2612.40448v1</guid>
+            <pubDate>Thu, 24 Dec 2026 06:58:58 GMT</pubDate>
+            <description><![CDATA[Can a software license that singles out one AI provider change what enterprises buy? We examine the MIT + NO CLAUDE License (MITNC-1.0) against standard MIT, public procurement and governance document]]></description>
+            <content:encoded><![CDATA[Can a software license that singles out one AI provider change what enterprises buy? We examine the MIT + NO CLAUDE License (MITNC-1.0) against standard MIT, public procurement and governance documents, nine earlier restrictive licenses, Anthropic's commercial terms, statutes and court decisions, and the routes through which Claude is offered. The license withholds a grant from a named provider without stopping independent customers from choosing Claude for their own purposes, but it names Claud]]></content:encoded>
+            <category>論文・研究</category>
+            <enclosure length="0" type="png" height="700" url="https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png" width="1200" alt="arXiv logo"/>
+        </item>
+        <item>
+            <title><![CDATA[[行政・政策] 企画競争：令和8年度マイナンバーカードを活用したエンタメチケット不正転売対策の業界標準化実証実験（プレイガイド横断での複数購入防止、生体認証入場、社会実装モデルの検証）を掲載しました | デジタル庁 新着・更新]]></title>
+            <link>https://www.digital.go.jp/procurement</link>
+            <guid>aaad5c5c-9dcc-43c9-bba3-d5793aebe6a5</guid>
+            <pubDate>Thu, 24 Dec 2026 06:00:00 GMT</pubDate>
+            <description><![CDATA[デジタル庁の入札公告情報、公募情報等]]></description>
+            <content:encoded><![CDATA[デジタル庁の入札公告情報、公募情報等]]></content:encoded>
+            <category>行政・政策</category>
+            <category>調達情報</category>
+            <enclosure length="0" type="png" url="https://www.digital.go.jp/themes/custom/gov_theme_da_2023/assets/images/ogp.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[行政・政策] AI時代における自動運転車の社会的ルールの在り方検討サブワーキンググループ（第7回）の議事録を掲載しました | デジタル庁 新着・更新]]></title>
+            <link>https://www.digital.go.jp/councils/mobility-subworking-group/381811c5-6db7-4cca-82d9-58b059286d5e</link>
+            <guid>6145cdb5-2fb3-41fc-9206-08719f2e1eea</guid>
+            <pubDate>Thu, 24 Dec 2026 06:00:00 GMT</pubDate>
+            <description><![CDATA[デジタル庁は、デジタル社会形成の司令塔として、未来志向のDX（デジタル・トランスフォーメーション）を大胆に推進し、デジタル時代の官民のインフラを一気呵成に作り上げることを目指します。]]></description>
+            <content:encoded><![CDATA[デジタル庁は、デジタル社会形成の司令塔として、未来志向のDX（デジタル・トランスフォーメーション）を大胆に推進し、デジタル時代の官民のインフラを一気呵成に作り上げることを目指します。]]></content:encoded>
+            <category>行政・政策</category>
+            <category>会議等</category>
+            <enclosure length="0" type="png" url="https://www.digital.go.jp/themes/custom/gov_theme_da_2023/assets/images/ogp.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[行政・政策] 水道事業等の経営状況に関するダッシュボードを更新しました | デジタル庁 新着・更新]]></title>
+            <link>https://www.digital.go.jp/resources/govdashboard/watersupply</link>
+            <guid>85968478-4069-4ef3-a0fa-cb4c4985fa26</guid>
+            <pubDate>Thu, 24 Dec 2026 06:00:00 GMT</pubDate>
+            <description><![CDATA[デジタル庁は、デジタル社会形成の司令塔として、未来志向のDX（デジタル・トランスフォーメーション）を大胆に推進し、デジタル時代の官民のインフラを一気呵成に作り上げることを目指します。]]></description>
+            <content:encoded><![CDATA[デジタル庁は、デジタル社会形成の司令塔として、未来志向のDX（デジタル・トランスフォーメーション）を大胆に推進し、デジタル時代の官民のインフラを一気呵成に作り上げることを目指します。]]></content:encoded>
+            <category>行政・政策</category>
+            <category>資料</category>
+            <enclosure length="0" type="png" url="https://www.digital.go.jp/themes/custom/gov_theme_da_2023/assets/images/ogp.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[行政・政策] マイナンバーカードの属性証明がブラウザで使える：DC API対応の実装・活用事例・申請手順 | デジタル庁]]></title>
+            <link>https://digital-gov.note.jp/n/nb7a1cd236c58</link>
+            <guid>https://digital-gov.note.jp/n/nb7a1cd236c58</guid>
+            <pubDate>Thu, 24 Dec 2026 04:33:52 GMT</pubDate>
+            <description><![CDATA[このたび、「スマートフォンのマイナンバーカード」のうちカード代替電磁的記録（属性証明機能）を非対面（オンライン）、かつ「クロスデバイス」で提示できるようになりました。 これまでも、カード代替電磁的記録を非対面で活用いただく場合には、モバイル端末のウォレット、具体的にはAppleウォレット（iPhone）やGoogle ウォレット（Android）に格納されたカード代替電磁的記録について、事業者が作]]></description>
+            <content:encoded><![CDATA[このたび、「スマートフォンのマイナンバーカード」のうちカード代替電磁的記録（属性証明機能）を非対面（オンライン）、かつ「クロスデバイス」で提示できるようになりました。 これまでも、カード代替電磁的記録を非対面で活用いただく場合には、モバイル端末のウォレット、具体的にはAppleウォレット（iPhone）やGoogle ウォレット（Android）に格納されたカード代替電磁的記録について、事業者が作成するネイティブアプリで属性情報の提示を受ける方法（In-App）と、モバイル端末のWebブラウザを介して事業者が運営するWebアプリケーションで属性情報の提示を受ける方法（In-Brows]]></content:encoded>
+            <category>行政・政策</category>
+            <enclosure length="0" type="png" url="https://assets.st-note.com/production/uploads/images/350048489/rectangle_large_type_2_095dfae56f5badd1125cfc6502cc84e0.png?fit=bounds&amp;quality=85&amp;width=1280"/>
+        </item>
+        <item>
+            <title><![CDATA[[論文・研究] Certified Robustness for Deep Reinforcement Learning: A Survey | arXiv（セキュリティ × LLM・エージェント）]]></title>
+            <link>https://arxiv.org/abs/2612.40271v1</link>
+            <guid>https://arxiv.org/abs/2612.40271v1</guid>
+            <pubDate>Thu, 24 Dec 2026 03:59:43 GMT</pubDate>
+            <description><![CDATA[Deep Reinforcement Learning (DRL) plays a crucial role in Artificial Intelligence (AI) and has made remarkable advances in solving sequential decision-making problems. Robustness is essential for DRL ]]></description>
+            <content:encoded><![CDATA[Deep Reinforcement Learning (DRL) plays a crucial role in Artificial Intelligence (AI) and has made remarkable advances in solving sequential decision-making problems. Robustness is essential for DRL agents in defending against environmental or adversarial noise that causes misleading signals. Certified robustness represents a more powerful method, as it offers a theoretical guarantee that ensures reliability across all possible perturbations within a predefined bound, while empirical methods pr]]></content:encoded>
+            <category>論文・研究</category>
+            <enclosure length="0" type="png" height="700" url="https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png" width="1200" alt="arXiv logo"/>
+        </item>
+        <item>
+            <title><![CDATA[[遠い分野] How to Fall in Love Better: A Field Guide to Enlightened Enchantment | The Marginalian]]></title>
+            <link>https://www.themarginalian.org/2026/12/23/love-enchantment/</link>
+            <guid>https://www.themarginalian.org/?p=87970</guid>
+            <pubDate>Thu, 24 Dec 2026 02:11:18 GMT</pubDate>
+            <description><![CDATA[Enchantment, J.R.R. Tolkien believed, is “as necessary for the health and complete functioning of the Human as is sunlight for physical life.” But enchantment is a story we tell ourselv…]]></description>
+            <content:encoded><![CDATA[Enchantment, J.R.R. Tolkien believed, is “as necessary for the health and complete functioning of the Human as is sunlight for physical life.” But enchantment is a story we tell ourselv…]]></content:encoded>
+            <category>遠い分野</category>
+            <category>culture</category>
+            <category>books</category>
+            <category>love</category>
+            <category>Patrick Curry</category>
+            <category>philosophy</category>
+            <enclosure length="0" type="jpg" height="630" url="https://www.themarginalian.org/wp-content/uploads/2020/01/elizabethblackwell_curiousherbal_poppy0.jpg?fit=1200%2C630&amp;ssl=1" width="1200"/>
+        </item>
+        <item>
+            <title><![CDATA[[論文・研究] Agentic AI in Project Management | arXiv（社会と計算機 × 行政）]]></title>
+            <link>https://arxiv.org/abs/2612.40131v1</link>
+            <guid>https://arxiv.org/abs/2612.40131v1</guid>
+            <pubDate>Thu, 24 Dec 2026 01:00:24 GMT</pubDate>
+            <description><![CDATA[The rapid integration of Artificial Intelligence (AI) into organizational workflows is inducing a structural transformation in Project Management (PM), shifting operational paradigms from statistical ]]></description>
+            <content:encoded><![CDATA[The rapid integration of Artificial Intelligence (AI) into organizational workflows is inducing a structural transformation in Project Management (PM), shifting operational paradigms from statistical forecasting and prompt-driven content synthesis toward bounded autonomous execution. However, the extant literature frequently mixes commercial product nomenclature with underlying computational architectures, obscuring critical distinctions in autonomy, system design, and governance risk. This stud]]></content:encoded>
+            <category>論文・研究</category>
+            <enclosure length="0" type="png" height="700" url="https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png" width="1200" alt="arXiv logo"/>
+        </item>
+        <item>
+            <title><![CDATA[[セキュリティ] セキュリティ企業や関連組織が公表した2027年の脅威予測についてまとめてみた | piyolog]]></title>
+            <link>https://piyolog.hatenadiary.jp/entry/2026/12/24/074222</link>
+            <guid>https://piyolog.hatenadiary.jp/entry/2026/12/24/074222</guid>
+            <pubDate>Wed, 23 Dec 2026 22:42:22 GMT</pubDate>
+            <description><![CDATA[2026年10月以降、セキュリティ企業や保険会社、各国の公的機関が2027年を見通す脅威予測を相次いで公表しています。ここでは関連する情報をまとめます。 予測を公表した企業と機関 集計対象は企業35社、保険会社2社、保険分野の分析企業1社、団体1、公的機関4の計43者。期間と根拠は発信元ごとに異なり、自社の観測データを示すものもあれば担当者の見解にとどまるものもある。公的機関には2027年単年でな]]></description>
+            <content:encoded><![CDATA[2026年10月以降、セキュリティ企業や保険会社、各国の公的機関が2027年を見通す脅威予測を相次いで公表しています。ここでは関連する情報をまとめます。 予測を公表した企業と機関 集計対象は企業35社、保険会社2社、保険分野の分析企業1社、団体1、公的機関4の計43者。期間と根拠は発信元ごとに異なり、自社の観測データを示すものもあれば担当者の見解にとどまるものもある。公的機関には2027年単年でない評価が含まれる*1。このほかに参考として引いた企業や機関の資料は件数に含めていない。 企業 発信元 主な根拠 出典 TrendAI(トレンドマイクロの法人向け事業) 自社の研究と観測 11 Goog…]]></content:encoded>
+            <category>セキュリティ</category>
+            <enclosure length="0" type="png" url="https://cdn.image.st-hatena.com/image/scale/61fc2a8cace65018b72cf2fb93b1c985e0ab561e/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fp%2Fpiyokango%2F20261223%2F20261223230904.png" alt="セキュリティ企業や関連組織が公表した2027年の脅威予測についてまとめてみた - piyolog"/>
+        </item>
+        <item>
+            <title><![CDATA[[論文・研究] Transforming raw NMR spectra into precise molecular structures | The latest research from Google]]></title>
+            <link>https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures/</link>
+            <guid>https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures/</guid>
+            <pubDate>Wed, 23 Dec 2026 15:21:10 GMT</pubDate>
+            <description><![CDATA[General Science]]></description>
+            <content:encoded><![CDATA[General Science]]></content:encoded>
+            <category>論文・研究</category>
+            <category>General Science</category>
+            <category>Health &amp;amp; Bioscience</category>
+            <category>Machine Intelligence</category>
+            <enclosure length="0" type="jpg" url="https://storage.googleapis.com/gweb-research2023-media/images/HO_previewImage1.width-800.format-jpeg.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[[遠い分野] The Year Mathematics Changed Forever | Quanta Magazine]]></title>
+            <link>https://www.quantamagazine.org/the-year-mathematics-changed-forever-20261223/</link>
+            <guid>https://www.quantamagazine.org/?p=170255</guid>
+            <pubDate>Wed, 23 Dec 2026 15:18:59 GMT</pubDate>
+            <description><![CDATA[This year’s video recapping the biggest breakthroughs in mathematics had to race to keep up with a torrent of groundbreaking AI-powered proofs.]]></description>
+            <content:encoded><![CDATA[This year’s video recapping the biggest breakthroughs in mathematics had to race to keep up with a torrent of groundbreaking AI-powered proofs.]]></content:encoded>
+            <category>遠い分野</category>
+            <category>Mathematics</category>
+            <enclosure length="0" type="jpg" height="630" url="https://www.quantamagazine.org/wp-content/uploads/2026/12/Math-video-cr.Ibrahim-Rayinkatath-Social-1.jpg" width="1200"/>
+        </item>
+        <item>
+            <title><![CDATA[[遠い分野] Is Technological Stagnation Behind Construction’s Poor Productivity? | Construction Physics]]></title>
+            <link>https://www.construction-physics.com/p/is-technological-stagnation-behind</link>
+            <guid>https://www.construction-physics.com/p/is-technological-stagnation-behind</guid>
+            <pubDate>Wed, 23 Dec 2026 14:03:49 GMT</pubDate>
+            <description><![CDATA[A claim you often see when construction’s poor productivity record comes up is that construction technology is stagnant: that the tools and methods we use to put up buildings doesn’t seem to have chan]]></description>
+            <content:encoded><![CDATA[A claim you often see when construction’s poor productivity record comes up is that construction technology is stagnant: that the tools and methods we use to put up buildings doesn’t seem to have changed much in decades.]]></content:encoded>
+            <category>遠い分野</category>
+            <enclosure length="0" type="png" url="https://substackcdn.com/image/fetch/$s_!kfWY!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,$fp_!0.5:0.4076!/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F21a2eac9-e807-4e75-9589-34d2481b6ce7_2048x1675.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[セキュリティ] Anthropic’s Offer to Fund Biology Research | Schneier on Security]]></title>
+            <link>https://www.schneier.com/blog/archives/2026/12/anthropics-offer-to-fund-biology-research.html</link>
+            <guid>https://www.schneier.com/blog/archives/2026/12/anthropics-offer-to-fund-biology-research.html</guid>
+            <pubDate>Wed, 23 Dec 2026 12:01:00 GMT</pubDate>
+            <description><![CDATA[This essay was written with Barath Raghavan, and originally appeared in The Guardian. AI is coming for biology. Last week, Anthropic announced new possible breakthroughs in biology research, ones that]]></description>
+            <content:encoded><![CDATA[This essay was written with Barath Raghavan, and originally appeared in The Guardian. AI is coming for biology. Last week, Anthropic announced new possible breakthroughs in biology research, ones that might have been under our noses all along. By trawling through decades of research papers, genomic databases and other public sources, their AI models found hints of surprising new biological concepts, mechanisms and technologies to go with them. These are hypotheses: things that Claude is suggesti]]></content:encoded>
+            <category>セキュリティ</category>
+            <enclosure length="0" type="png" url="https://www.schneier.com/wp-content/uploads/2019/10/rss-32px.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[セキュリティ] Build a cryptographic inventory with Cryptogrep | The Trail of Bits Blog]]></title>
+            <link>https://blog.trailofbits.com/2026/12/23/its-10-p.m.-do-you-know-what-your-crypto-is-doing/</link>
+            <guid>https://blog.trailofbits.com/2026/12/23/its-10-p.m.-do-you-know-what-your-crypto-is-doing/</guid>
+            <pubDate>Wed, 23 Dec 2026 12:00:00 GMT</pubDate>
+            <description><![CDATA[Today we’re releasing Cryptogrep, a static analysis tool that finds and inventories cryptographic use across an entire codebase.]]></description>
+            <content:encoded><![CDATA[Today we’re releasing Cryptogrep, a static analysis tool that finds and inventories cryptographic use across an entire codebase.]]></content:encoded>
+            <category>セキュリティ</category>
+            <enclosure length="0" type="png" url="https://blog.trailofbits.com/2026/12/23/its-10-p.m.-do-you-know-what-your-crypto-is-doing/10pmcrypto_socialbanner.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[遠い分野] Penny, here | Aeon | a world of ideas]]></title>
+            <link>https://aeon.co/videos/life-itself-seems-a-long-mystical-poem-for-95-year-old-penny</link>
+            <guid>urn:id:9280</guid>
+            <pubDate>Wed, 23 Dec 2026 11:01:00 GMT</pubDate>
+            <description><![CDATA[On California’s wild coast, a free-spirited nonagenarian greets old age with Persian poetry and improvised piano]]></description>
+            <content:encoded><![CDATA[On California’s wild coast, a free-spirited nonagenarian greets old age with Persian poetry and improvised piano]]></content:encoded>
+            <category>遠い分野</category>
+            <enclosure length="0" type="image/jpeg" height="1440" url="https://images.aeonmedia.co/images/379a23d7-0e71-4f26-8863-d3bb6ed9c6f3/penny-here-landscape-1-v2.jpg?width=1200&amp;quality=75&amp;format=jpeg" width="2560" alt="Photo of an elderly woman smiling with her arm raised, wearing a red scarf and dark coat, flowers in the background."/>
+        </item>
+        <item>
+            <title><![CDATA[[遠い分野] Why does England have green belts? | The Works in Progress Newsletter]]></title>
+            <link>https://www.worksinprogress.news/p/why-does-england-have-green-belts</link>
+            <guid>https://www.worksinprogress.news/p/why-does-england-have-green-belts</guid>
+            <pubDate>Wed, 23 Dec 2026 10:17:35 GMT</pubDate>
+            <description><![CDATA[Urban England’s strangest feature is often attributed to a love of the countryside. But much of Europe shares its feelings without copying it.]]></description>
+            <content:encoded><![CDATA[Urban England’s strangest feature is often attributed to a love of the countryside. But much of Europe shares its feelings without copying it.]]></content:encoded>
+            <category>遠い分野</category>
+            <enclosure length="0" type="jpeg" url="https://substackcdn.com/image/fetch/$s_!Xmzh!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7b4e10d1-16ca-4437-b5ea-b6974eafeda5_2048x1365.jpeg"/>
+        </item>
+        <item>
+            <title><![CDATA[[行政・政策] 地方自治体の事務の共同処理に関するダッシュボードを更新しました | デジタル庁 新着・更新]]></title>
+            <link>https://www.digital.go.jp/resources/govdashboard/wide-area-cooperation</link>
+            <guid>d4a3e987-201d-4034-990a-e2310d86717e</guid>
+            <pubDate>Wed, 23 Dec 2026 06:00:00 GMT</pubDate>
+            <description><![CDATA[デジタル庁は、デジタル社会形成の司令塔として、未来志向のDX（デジタル・トランスフォーメーション）を大胆に推進し、デジタル時代の官民のインフラを一気呵成に作り上げることを目指します。]]></description>
+            <content:encoded><![CDATA[デジタル庁は、デジタル社会形成の司令塔として、未来志向のDX（デジタル・トランスフォーメーション）を大胆に推進し、デジタル時代の官民のインフラを一気呵成に作り上げることを目指します。]]></content:encoded>
+            <category>行政・政策</category>
+            <category>資料</category>
+            <enclosure length="0" type="png" url="https://www.digital.go.jp/themes/custom/gov_theme_da_2023/assets/images/ogp.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[行政・政策] GビズIDの利用状況に関するダッシュボードを更新しました | デジタル庁 新着・更新]]></title>
+            <link>https://www.digital.go.jp/resources/govdashboard/gbiz-id</link>
+            <guid>1e1cf123-92bd-4f2b-84eb-d0aec1ee4ccd</guid>
+            <pubDate>Wed, 23 Dec 2026 06:00:00 GMT</pubDate>
+            <description><![CDATA[デジタル庁は、デジタル社会形成の司令塔として、未来志向のDX（デジタル・トランスフォーメーション）を大胆に推進し、デジタル時代の官民のインフラを一気呵成に作り上げることを目指します。]]></description>
+            <content:encoded><![CDATA[デジタル庁は、デジタル社会形成の司令塔として、未来志向のDX（デジタル・トランスフォーメーション）を大胆に推進し、デジタル時代の官民のインフラを一気呵成に作り上げることを目指します。]]></content:encoded>
+            <category>行政・政策</category>
+            <category>資料</category>
+            <enclosure length="0" type="png" url="https://www.digital.go.jp/themes/custom/gov_theme_da_2023/assets/images/ogp.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[行政・政策] 日本版バイ・ドール条項適用出願と一般出願の権利化・発明価値の比較分析 ― 2015～2019年の国内特許出願を対象として ― [DISCUSSION PAPER No.262]を公表しました(12/23) | 科学技術・学術政策研究所 (NISTEP)]]></title>
+            <link>https://www.nistep.go.jp/archives/65191/</link>
+            <guid>https://www.nistep.go.jp/?p=65191</guid>
+            <pubDate>Wed, 23 Dec 2026 05:00:18 GMT</pubDate>
+            <description><![CDATA[本稿では、2015～2019年を分析対象期間とし、日本国内の特許出願のうち、日本版バイ・ドール条項が適用された出願（JBD群）12,266件と、一般出願（一般群）61,114件を比較しました。一般群については、分析年、出願経路（国内直接出願またはPCT経由国内移行出願）および国際特許分類（IPC）のサブクラスを層化条件として、JBD群に対応する一般出願を無作為に抽出しました。その上で、権利化指標お]]></description>
+            <content:encoded><![CDATA[本稿では、2015～2019年を分析対象期間とし、日本国内の特許出願のうち、日本版バイ・ドール条項が適用された出願（JBD群）12,266件と、一般出願（一般群）61,114件を比較しました。一般群については、分析年、出願経路（国内直接出願またはPCT経由国内移行出願）および国際特許分類（IPC）のサブクラスを層化条件として、JBD群に対応する一般出願を無作為に抽出しました。その上で、権利化指標および特許情報から把握できる発明価値の代理指標について、両群の差を統計的に検証しました。 その結果、J ... 続きを読む]]></content:encoded>
+            <category>行政・政策</category>
+            <category>調査研究成果公表</category>
+            <enclosure length="0" type="gif" url="https://www.nistep.go.jp/wp/wp-content/uploads/bt_english.gif" height="28"/>
+        </item>
+        <item>
+            <title><![CDATA[[論文・研究] My personal takes on METR’s alignment assessment of Anthropic models | AI Alignment Forum]]></title>
+            <link>https://www.alignmentforum.org/posts/bn2tAgg5SH6ghbygM/my-personal-takes-on-metr-s-alignment-assessment-of</link>
+            <guid>bn2tAgg5SH6ghbygM</guid>
+            <pubDate>Wed, 23 Dec 2026 03:38:42 GMT</pubDate>
+            <description><![CDATA[Today, METR released their reports on the state of alignment and control at Anthropic. Unlike the AI R&amp;amp;D update a few months ago, most of the evidenc…]]></description>
+            <content:encoded><![CDATA[Today, METR released their reports on the state of alignment and control at Anthropic. Unlike the AI R&amp;amp;D update a few months ago, most of the evidenc…]]></content:encoded>
+            <category>論文・研究</category>
+            <enclosure length="0" type="image//lesswrong-2-0/image/upload/c_limit,w_1200,q_auto,f_jpg/f_auto,q_auto/v1/mirroredImages/bn2tAgg5SH6ghbygM/asz353clzmgguceto13l" url="https://res.cloudinary.com/lesswrong-2-0/image/upload/c_limit,w_1200,q_auto,f_jpg/f_auto,q_auto/v1/mirroredImages/bn2tAgg5SH6ghbygM/asz353clzmgguceto13l"/>
+        </item>
+        <item>
+            <title><![CDATA[[セキュリティ] 年末年始の不正アクセス防止を理由とするサービス計画停止についてまとめてみた | piyolog]]></title>
+            <link>https://piyolog.hatenadiary.jp/entry/2026/12/23/103620</link>
+            <guid>https://piyolog.hatenadiary.jp/entry/2026/12/23/103620</guid>
+            <pubDate>Wed, 23 Dec 2026 01:36:20 GMT</pubDate>
+            <description><![CDATA[2026年11月以降、不正アクセスの防止などを理由に年末年始のサービスを停止する告知が国内の企業や大学、自治体などから相次いでいます。ここでは関連する情報をまとめます。 10月の注意喚起で不要な公開機能の停止を提示 10月7日から9日にかけて、個人情報保護委員会、JPCERT/CC、国家サイバー統括室、IPAは国内組織で相次ぐ不正アクセスを受けた注意喚起などを公表(出典: 5, 6, 7, 8)。]]></description>
+            <content:encoded><![CDATA[2026年11月以降、不正アクセスの防止などを理由に年末年始のサービスを停止する告知が国内の企業や大学、自治体などから相次いでいます。ここでは関連する情報をまとめます。 10月の注意喚起で不要な公開機能の停止を提示 10月7日から9日にかけて、個人情報保護委員会、JPCERT/CC、国家サイバー統括室、IPAは国内組織で相次ぐ不正アクセスを受けた注意喚起などを公表(出典: 5, 6, 7, 8)。piyolog.hatenadiary.jpこのうちJPCERT/CCは業務上必要のないサービスや機能がインターネットに公開されている場合の公開停止を、国家サイバー統括室は利用していないシステムや機能…]]></content:encoded>
+            <category>セキュリティ</category>
+            <enclosure length="0" type="png" url="https://cdn.image.st-hatena.com/image/scale/5167ded1eb37a0c41b9d0aa63fbd9dfa813100ae/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fp%2Fpiyokango%2F20261223%2F20261223102739.png" alt="年末年始の不正アクセス防止を理由とするサービス計画停止についてまとめてみた - piyolog"/>
+        </item>
+        <item>
+            <title><![CDATA[[セキュリティ] 警視庁の運転免許学科試験の予約で取り入れられたボット対策についてまとめてみた | piyolog]]></title>
+            <link>https://piyolog.hatenadiary.jp/entry/2026/12/23/101404</link>
+            <guid>https://piyolog.hatenadiary.jp/entry/2026/12/23/101404</guid>
+            <pubDate>Wed, 23 Dec 2026 01:14:04 GMT</pubDate>
+            <description><![CDATA[2026年12月21日、警視庁は運転免許学科試験の予約サイトに設定した予約枠が全て埋まる状態になっていると公表しました。学科試験の予約では7月ごろから無断キャンセルが相次ぎ、警視庁は10月以降、電話予約、本人確認の厳格化、CAPTCHAによる認証などの対策を順に取り入れていました。ここでは関連する情報をまとめます。 無断キャンセル急増 学科試験は2024年2月から原則オンラインの完全予約制となって]]></description>
+            <content:encoded><![CDATA[2026年12月21日、警視庁は運転免許学科試験の予約サイトに設定した予約枠が全て埋まる状態になっていると公表しました。学科試験の予約では7月ごろから無断キャンセルが相次ぎ、警視庁は10月以降、電話予約、本人確認の厳格化、CAPTCHAによる認証などの対策を順に取り入れていました。ここでは関連する情報をまとめます。 無断キャンセル急増 学科試験は2024年2月から原則オンラインの完全予約制となっていた(出典: 7, 10)。無断キャンセルは2026年7月ごろから急増し、警視庁運転免許本部(以下、免許本部)が異変に気付いたのも7月(出典: 7, 9, 10)。1日ごとでは予約人数の1～3割に当た…]]></content:encoded>
+            <category>セキュリティ</category>
+            <enclosure length="0" type="png" url="https://cdn.image.st-hatena.com/image/scale/90367e3c30103b7026282ed7aa12e338d9d69193/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fp%2Fpiyokango%2F20261223%2F20261223101135.png" alt="警視庁の運転免許学科試験の予約で取り入れられたボット対策についてまとめてみた - piyolog"/>
+        </item>
+        <item>
+            <title><![CDATA[[論文・研究] Independent Assessment of Anthropic’s Agent Control and Monitoring Systems [METR Mid-Oct to Early Dec] | AI Alignment Forum]]></title>
+            <link>https://www.alignmentforum.org/posts/N3LHaPaHHyny4oGNd/independent-assessment-of-anthropic-s-agent-control-and</link>
+            <guid>N3LHaPaHHyny4oGNd</guid>
+            <pubDate>Wed, 23 Dec 2026 00:45:09 GMT</pubDate>
+            <description><![CDATA[Authors: David Rein, Asa Cooper Stickland, and Hjalmar Wijk • Primary assessment window: Mid-October – early December …]]></description>
+            <content:encoded><![CDATA[Authors: David Rein, Asa Cooper Stickland, and Hjalmar Wijk • Primary assessment window: Mid-October – early December …]]></content:encoded>
+            <category>論文・研究</category>
+            <enclosure length="0" type="image//lesswrong-2-0/image/upload/c_limit,w_1200,q_auto,f_jpg/f_auto,q_auto/v1/mirroredImages/N3LHaPaHHyny4oGNd/v4trimdq3rfar09ddcqt" url="https://res.cloudinary.com/lesswrong-2-0/image/upload/c_limit,w_1200,q_auto,f_jpg/f_auto,q_auto/v1/mirroredImages/N3LHaPaHHyny4oGNd/v4trimdq3rfar09ddcqt"/>
+        </item>
+        <item>
+            <title><![CDATA[[セキュリティ] Weekly Report: JPCERT/CCが「AIエージェントを用いた .NET Frameworkの脆弱性（CVE-2026-142748）の悪用事例」を公開 | JPCERT/CC RSS Feed]]></title>
+            <link>https://www.jpcert.or.jp/wr/2026/wr261223.html#23</link>
+            <guid>https://www.jpcert.or.jp/wr/2026/wr261223.html#23</guid>
+            <pubDate>Wed, 23 Dec 2026 00:10:00 GMT</pubDate>
+            <description><![CDATA[JPCERT/CCが「AIエージェントを用いた .NET Frameworkの脆弱性（CVE-2026-142748）の悪用事例」を公開]]></description>
+            <content:encoded><![CDATA[JPCERT/CCが「AIエージェントを用いた .NET Frameworkの脆弱性（CVE-2026-142748）の悪用事例」を公開]]></content:encoded>
+            <category>セキュリティ</category>
+            <enclosure length="0" type="jpg" url="https://www.jpcert.or.jp/common/image/ogp_image.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[[セキュリティ] Weekly Report: ServiceNow AI Platformに複数の脆弱性 | JPCERT/CC RSS Feed]]></title>
+            <link>https://www.jpcert.or.jp/wr/2026/wr261223.html#3</link>
+            <guid>https://www.jpcert.or.jp/wr/2026/wr261223.html#3</guid>
+            <pubDate>Wed, 23 Dec 2026 00:10:00 GMT</pubDate>
+            <description><![CDATA[ServiceNow AI Platformに複数の脆弱性]]></description>
+            <content:encoded><![CDATA[ServiceNow AI Platformに複数の脆弱性]]></content:encoded>
+            <category>セキュリティ</category>
+            <enclosure length="0" type="jpg" url="https://www.jpcert.or.jp/common/image/ogp_image.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[[セキュリティ] Weekly Report: Google Chromeに複数の脆弱性 | JPCERT/CC RSS Feed]]></title>
+            <link>https://www.jpcert.or.jp/wr/2026/wr261223.html#1</link>
+            <guid>https://www.jpcert.or.jp/wr/2026/wr261223.html#1</guid>
+            <pubDate>Wed, 23 Dec 2026 00:10:00 GMT</pubDate>
+            <description><![CDATA[Google Chromeに複数の脆弱性]]></description>
+            <content:encoded><![CDATA[Google Chromeに複数の脆弱性]]></content:encoded>
+            <category>セキュリティ</category>
+            <enclosure length="0" type="jpg" url="https://www.jpcert.or.jp/common/image/ogp_image.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[[セキュリティ] Weekly Report: 複数のSonicWall製品に脆弱性 | JPCERT/CC RSS Feed]]></title>
+            <link>https://www.jpcert.or.jp/wr/2026/wr261223.html#2</link>
+            <guid>https://www.jpcert.or.jp/wr/2026/wr261223.html#2</guid>
+            <pubDate>Wed, 23 Dec 2026 00:10:00 GMT</pubDate>
+            <description><![CDATA[複数のSonicWall製品に脆弱性]]></description>
+            <content:encoded><![CDATA[複数のSonicWall製品に脆弱性]]></content:encoded>
+            <category>セキュリティ</category>
+            <enclosure length="0" type="jpg" url="https://www.jpcert.or.jp/common/image/ogp_image.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[[セキュリティ] Weekly Report: WordPress用プラグインMeta Box AIOなどに不適切な権限管理の脆弱性 | JPCERT/CC RSS Feed]]></title>
+            <link>https://www.jpcert.or.jp/wr/2026/wr261223.html#4</link>
+            <guid>https://www.jpcert.or.jp/wr/2026/wr261223.html#4</guid>
+            <pubDate>Wed, 23 Dec 2026 00:10:00 GMT</pubDate>
+            <description><![CDATA[WordPress用プラグインMeta Box AIOなどに不適切な権限管理の脆弱性]]></description>
+            <content:encoded><![CDATA[WordPress用プラグインMeta Box AIOなどに不適切な権限管理の脆弱性]]></content:encoded>
+            <category>セキュリティ</category>
+            <enclosure length="0" type="jpg" url="https://www.jpcert.or.jp/common/image/ogp_image.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[[セキュリティ] Weekly Report: ヤマハ製無線LANアクセスポイントに複数の脆弱性 | JPCERT/CC RSS Feed]]></title>
+            <link>https://www.jpcert.or.jp/wr/2026/wr261223.html#5</link>
+            <guid>https://www.jpcert.or.jp/wr/2026/wr261223.html#5</guid>
+            <pubDate>Wed, 23 Dec 2026 00:10:00 GMT</pubDate>
+            <description><![CDATA[ヤマハ製無線LANアクセスポイントに複数の脆弱性]]></description>
+            <content:encoded><![CDATA[ヤマハ製無線LANアクセスポイントに複数の脆弱性]]></content:encoded>
+            <category>セキュリティ</category>
+            <enclosure length="0" type="jpg" url="https://www.jpcert.or.jp/common/image/ogp_image.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[[セキュリティ] Weekly Report: GroupSessionに複数の脆弱性 | JPCERT/CC RSS Feed]]></title>
+            <link>https://www.jpcert.or.jp/wr/2026/wr261223.html#6</link>
+            <guid>https://www.jpcert.or.jp/wr/2026/wr261223.html#6</guid>
+            <pubDate>Wed, 23 Dec 2026 00:10:00 GMT</pubDate>
+            <description><![CDATA[GroupSessionに複数の脆弱性]]></description>
+            <content:encoded><![CDATA[GroupSessionに複数の脆弱性]]></content:encoded>
+            <category>セキュリティ</category>
+            <enclosure length="0" type="jpg" url="https://www.jpcert.or.jp/common/image/ogp_image.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[[論文・研究] Tools for building a golden library for all of mathematics | Anthropic Research]]></title>
+            <link>https://www.anthropic.com/research/tools-for-a-golden-library</link>
+            <guid>https://www.anthropic.com/research/tools-for-a-golden-library</guid>
+            <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[Our engineers have been working with mathematicians to formalize the current state of quantum topology in Lean. In a guest post, the quantum topologist David Jordan discusses building this library and]]></description>
+            <content:encoded><![CDATA[Our engineers have been working with mathematicians to formalize the current state of quantum topology in Lean. In a guest post, the quantum topologist David Jordan discusses building this library and how he hopes it might help mathematicians.]]></content:encoded>
+            <category>論文・研究</category>
+            <category>Research</category>
+            <enclosure length="0" type="jpg" height="630" url="https://assets.claude.com/6f1fe9e147a704ba9678586955c90b04af7c297e.jpg?rect=0%2C0%2C1200%2C630&amp;w=1200&amp;h=630&amp;fit=crop" width="1200" alt="Two versions of the Pythagorean theorem's diagram of squares on a right triangle, side by side. On the left, the squares are cut from an old printed table of calculations and laid on blue dotted paper; on the right, the same shapes are cut out of the table, showing blue beneath."/>
+        </item>
+        <item>
+            <title><![CDATA[[論文・研究] Independent Assessment of Plausible Worst-Case Misalignment in Anthropic Models [METR; Oct-early Nov] | AI Alignment Forum]]></title>
+            <link>https://www.alignmentforum.org/posts/FGdMJgonhrwewLJne/independent-assessment-of-plausible-worst-case-misalignment</link>
+            <guid>FGdMJgonhrwewLJne</guid>
+            <pubDate>Tue, 22 Dec 2026 23:39:44 GMT</pubDate>
+            <description><![CDATA[Primary assessment window: Sep 28, 2026 – early November (frontier model: Model 4) …]]></description>
+            <content:encoded><![CDATA[Primary assessment window: Sep 28, 2026 – early November (frontier model: Model 4) …]]></content:encoded>
+            <category>論文・研究</category>
+            <enclosure length="0" type="image//lesswrong-2-0/image/upload/c_limit,w_1200,q_auto,f_jpg/f_auto,q_auto/v1/mirroredImages/FGdMJgonhrwewLJne/cvr8zrlf7xdfg497qqxl" url="https://res.cloudinary.com/lesswrong-2-0/image/upload/c_limit,w_1200,q_auto,f_jpg/f_auto,q_auto/v1/mirroredImages/FGdMJgonhrwewLJne/cvr8zrlf7xdfg497qqxl"/>
+        </item>
+        <item>
+            <title><![CDATA[[遠い分野] 第６回　ルッコラの野性 | 考える人]]></title>
+            <link>https://kangaeruhito.jp/article/764588</link>
+            <guid>https://kangaeruhito.jp/article/764588</guid>
+            <pubDate>Tue, 22 Dec 2026 21:00:07 GMT</pubDate>
+            <description><![CDATA[育てる。売る。味わい喜んでもらう――年間なんと約70種もの野菜を有機栽培で作り、お客さんや飲食店に個別に直接販売する。脱サラ後、28年間、その方針で茨城県土浦市で久松農園を経営してきた久松達央さんが、農業の面白さも厄介さも自由自在に語ります。『キレイゴトぬきの農業論』『農家はもっと減っていい 農業の「常識」はウソだらけ』などの著作で論客としても知られる久松さんですが、「野菜の美味しさ」を語る能力も]]></description>
+            <content:encoded><![CDATA[育てる。売る。味わい喜んでもらう――年間なんと約70種もの野菜を有機栽培で作り、お客さんや飲食店に個別に直接販売する。脱サラ後、28年間、その方針で茨城県土浦市で久松農園を経営してきた久松達央さんが、農業の面白さも厄介さも自由自在に語ります。『キレイゴトぬきの農業論』『農家はもっと減っていい 農業の「常識」はウソだらけ』などの著作で論客としても知られる久松さんですが、「野菜の美味しさ」を語る能力も天下一品。 読むうちに、野菜の好き嫌いが消えてしまう（かもしれない）、うまみあふれる連載をお届けします。]]></content:encoded>
+            <category>遠い分野</category>
+            <enclosure length="0" type="jpg" url="https://kangaeruhito.jp/wp-content/uploads/2026/10/hatakenoegumi_icon_A.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[[遠い分野] The Art of Aimlessness: A Japanese Archery Master on How to Let Go of Yourself in Order to Lay Hold of Your Goal | The Marginalian]]></title>
+            <link>https://www.themarginalian.org/2026/12/22/zen-archery/</link>
+            <guid>https://www.themarginalian.org/?p=88640</guid>
+            <pubDate>Tue, 22 Dec 2026 18:29:20 GMT</pubDate>
+            <description><![CDATA[It is an admirable thing, exerting a disciplined effort along the vector of your dreams and desires. A rewarded thing, in a culture that has replaced religion with achievement as its chief distract…]]></description>
+            <content:encoded><![CDATA[It is an admirable thing, exerting a disciplined effort along the vector of your dreams and desires. A rewarded thing, in a culture that has replaced religion with achievement as its chief distract…]]></content:encoded>
+            <category>遠い分野</category>
+            <category>culture</category>
+            <category>psychology</category>
+            <category>books</category>
+            <category>Eugen Herrigel</category>
+            <category>philosophy</category>
+            <category>Zen</category>
+            <enclosure length="0" type="jpg" height="467" url="https://www.themarginalian.org/wp-content/uploads/2026/12/aimlessness_TheMarginalian.jpg?fit=889%2C467&amp;ssl=1" width="889"/>
+        </item>
+        <item>
+            <title><![CDATA[[論文・研究] About Them, Without Them: Understanding Third-Party Privacy in LLM-Based Conversational Agents | arXiv（社会と計算機 × 行政）]]></title>
+            <link>https://arxiv.org/abs/2612.37647v1</link>
+            <guid>https://arxiv.org/abs/2612.37647v1</guid>
+            <pubDate>Tue, 22 Dec 2026 18:20:12 GMT</pubDate>
+            <description><![CDATA[Interactions with conversational agents (CAs) built on large language models often reference people who did not submit the request and may not know the interaction took place. We call these people con]]></description>
+            <content:encoded><![CDATA[Interactions with conversational agents (CAs) built on large language models often reference people who did not submit the request and may not know the interaction took place. We call these people conversational third parties (CTPs). To enable the systematic study of how and why CTPs are referenced in messages to CAs, we introduce DRIP, a taxonomy that categorises CTP-related messages along four dimensions: Domain (the social context of the request, e.g., legal or financial), Referent (the kind ]]></content:encoded>
+            <category>論文・研究</category>
+            <enclosure length="0" type="png" height="700" url="https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png" width="1200" alt="arXiv logo"/>
+        </item>
+        <item>
+            <title><![CDATA[[遠い分野] How to Feel Whole in a Broken World: An Astronaut’s Antidote to Despair | The Marginalian]]></title>
+            <link>https://www.themarginalian.org/2026/12/22/astronaut-aurora-despair/</link>
+            <guid>https://www.themarginalian.org/?p=86930</guid>
+            <pubDate>Tue, 22 Dec 2026 16:43:43 GMT</pubDate>
+            <description><![CDATA[Once our basic physical needs for sustenance and shelter are met, most of our psychological suffering is a problem of selfing — contracting the scope of reality to the pinhole of the self and…]]></description>
+            <content:encoded><![CDATA[Once our basic physical needs for sustenance and shelter are met, most of our psychological suffering is a problem of selfing — contracting the scope of reality to the pinhole of the self and…]]></content:encoded>
+            <category>遠い分野</category>
+            <category>art</category>
+            <category>culture</category>
+            <category>science</category>
+            <category>Chris Hadfield</category>
+            <category>Harald Moltke</category>
+            <category>NASA</category>
+            <category>space</category>
+            <enclosure length="0" type="jpg" height="630" url="https://www.themarginalian.org/wp-content/uploads/2026/03/ISS_Marginalian.jpg?fit=1200%2C630&amp;ssl=1" width="1200"/>
+        </item>
+        <item>
+            <title><![CDATA[[論文・研究] Embedding-free topic discovery in Google Shopping | The latest research from Google]]></title>
+            <link>https://research.google/blog/embedding-free-topic-discovery-in-google-shopping/</link>
+            <guid>https://research.google/blog/embedding-free-topic-discovery-in-google-shopping/</guid>
+            <pubDate>Tue, 22 Dec 2026 15:57:40 GMT</pubDate>
+            <description><![CDATA[Machine Intelligence]]></description>
+            <content:encoded><![CDATA[Machine Intelligence]]></content:encoded>
+            <category>論文・研究</category>
+            <category>Machine Intelligence</category>
+            <category>Natural Language Processing</category>
+            <category>Responsible AI</category>
+            <category>Security, Privacy and Abuse Prevention</category>
+            <enclosure length="0" type="jpg" url="https://storage.googleapis.com/gweb-research2023-media/images/HO_previewImage1.width-800.format-jpeg.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[[論文・研究] Bringing real-time security oversight to AI agents | Google DeepMind News]]></title>
+            <link>https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/</link>
+            <guid>https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/</guid>
+            <pubDate>Tue, 22 Dec 2026 14:02:46 GMT</pubDate>
+            <description><![CDATA[Google DeepMind shares an early assessment of its built-in security oversight agent—combining AI reasoning, code-based rules, and Google security tools.]]></description>
+            <content:encoded><![CDATA[Google DeepMind shares an early assessment of its built-in security oversight agent—combining AI reasoning, code-based rules, and Google security tools.]]></content:encoded>
+            <category>論文・研究</category>
+            <enclosure length="0" type="image//ZhM8IQLqznSEvNgPz5cIS2Y8XdnM8v8VvXVpNyuyVQPm0uEnw4t1nJL6CN2Z2lkL4lRbnvCu7PaHQ789CKLIU87IINwXApI9c25vTQCgracm9nPIrw=w1200-h630-n-nu-rw" url="https://lh3.googleusercontent.com/ZhM8IQLqznSEvNgPz5cIS2Y8XdnM8v8VvXVpNyuyVQPm0uEnw4t1nJL6CN2Z2lkL4lRbnvCu7PaHQ789CKLIU87IINwXApI9c25vTQCgracm9nPIrw=w1200-h630-n-nu-rw"/>
+        </item>
+        <item>
+            <title><![CDATA[[セキュリティ] NHK ONEへの不正アクセスについてまとめてみた | piyolog]]></title>
+            <link>https://piyolog.hatenadiary.jp/entry/2026/12/22/230245</link>
+            <guid>https://piyolog.hatenadiary.jp/entry/2026/12/22/230245</guid>
+            <pubDate>Tue, 22 Dec 2026 14:02:45 GMT</pubDate>
+            <description><![CDATA[2026年12月22日、NHKは配信サービス「NHK ONE」のアカウントを管理するシステムが不正アクセスを受け、個人情報が漏えいしたと公表しました。ここでは関連する情報をまとめます。 本人の操作なしでパスワード再設定 NHK ONEアカウントはサービスの利用に使うもので、世帯で1つ登録し家族で共有する(出典: 4)。不正アクセスの流れは次のとおり。 12月21日午後11時すぎから、アカウントを管]]></description>
+            <content:encoded><![CDATA[2026年12月22日、NHKは配信サービス「NHK ONE」のアカウントを管理するシステムが不正アクセスを受け、個人情報が漏えいしたと公表しました。ここでは関連する情報をまとめます。 本人の操作なしでパスワード再設定 NHK ONEアカウントはサービスの利用に使うもので、世帯で1つ登録し家族で共有する(出典: 4)。不正アクセスの流れは次のとおり。 12月21日午後11時すぎから、アカウントを管理するシステムに対して特定の複数のIPアドレスからのアクセスが急増した。いずれも海外からのアクセスとみられる(出典: 1, 5, 7)。 本人が操作していないのに、1,937件のアカウントでパスワード…]]></content:encoded>
+            <category>セキュリティ</category>
+            <enclosure length="0" type="png" url="https://cdn.image.st-hatena.com/image/scale/0ce83b1ff60f83b184b709a8e5f30a734ecccda3/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fp%2Fpiyokango%2F20261222%2F20261222230108.png" alt="NHK ONEへの不正アクセスについてまとめてみた - piyolog"/>
+        </item>
+        <item>
+            <title><![CDATA[[セキュリティ] XSS golfing with AI | PortSwigger Research]]></title>
+            <link>https://portswigger.net/research/xss-golfing-with-ai</link>
+            <guid>xss-golfing-with-ai</guid>
+            <pubDate>Tue, 22 Dec 2026 13:55:03 GMT</pubDate>
+            <description><![CDATA[In this post, I'll show you how I used AI to find new ways to call functions with arguments but without parentheses, then golfed the results down hole by hole. We'll start with a 127 character vector]]></description>
+            <content:encoded><![CDATA[In this post, I'll show you how I used AI to find new ways to call functions with arguments but without parentheses, then golfed the results down hole by hole. We'll start with a 127 character vector]]></content:encoded>
+            <category>セキュリティ</category>
+            <enclosure length="0" type="png" url="https://portswigger.net/cms/images/16/d4/68ab-twittercard-xss-golf-twitter.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[セキュリティ] マイナポータル関連システムへの不正アクセスについてまとめてみた | piyolog]]></title>
+            <link>https://piyolog.hatenadiary.jp/entry/2026/12/22/215554</link>
+            <guid>https://piyolog.hatenadiary.jp/entry/2026/12/22/215554</guid>
+            <pubDate>Tue, 22 Dec 2026 12:55:54 GMT</pubDate>
+            <description><![CDATA[2026年12月25日、デジタル庁はマイナポータルから手続きできる電子申請関連のシステムへの不正アクセスにより、個人情報の一部が漏えいした可能性があると公表しました。ここでは関連する情報をまとめます。 申請データ約30万人分に漏えいの可能性 デジタル庁は12月25日、マイナポータルを利用した電子申請システムと法人設立等ワンストップサービスへの外部からの不正アクセスにより、個人情報の一部が漏えいした]]></description>
+            <content:encoded><![CDATA[2026年12月25日、デジタル庁はマイナポータルから手続きできる電子申請関連のシステムへの不正アクセスにより、個人情報の一部が漏えいした可能性があると公表しました。ここでは関連する情報をまとめます。 申請データ約30万人分に漏えいの可能性 デジタル庁は12月25日、マイナポータルを利用した電子申請システムと法人設立等ワンストップサービスへの外部からの不正アクセスにより、個人情報の一部が漏えいした可能性があると公表(出典: 1)。漏えいの可能性があるのは総数約30万人分。主に2つのシステムに関連する申請データのうち、申請を完了せずに中断した際のデータ等の一部が対象で、今後の調査により数値が変動…]]></content:encoded>
+            <category>セキュリティ</category>
+            <enclosure length="0" type="png" url="https://cdn.image.st-hatena.com/image/scale/289d7b952921352f4f413859549b76cb0e0ebf05/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fp%2Fpiyokango%2F20261222%2F20261222215416.png" alt="マイナポータル関連システムへの不正アクセスについてまとめてみた - piyolog"/>
+        </item>
+        <item>
+            <title><![CDATA[[セキュリティ] 「Movable Type」の脆弱性CVE-2026-144980などについてまとめてみた | piyolog]]></title>
+            <link>https://piyolog.hatenadiary.jp/entry/2026/12/22/215112</link>
+            <guid>https://piyolog.hatenadiary.jp/entry/2026/12/22/215112</guid>
+            <pubDate>Tue, 22 Dec 2026 12:51:12 GMT</pubDate>
+            <description><![CDATA[2026年12月22日、Movable Typeを開発するシックス・アパートは4件の脆弱性を修正したバージョンの提供を開始し、このうちCVE-2026-144980を悪用した攻撃を観測していると公表しました。ここでは関連する情報をまとめます。 どんな脆弱性が確認されたの? Movable TypeのリスティングフレームワークとData APIで4件の脆弱性が確認された。悪用が観測されているのはDa]]></description>
+            <content:encoded><![CDATA[2026年12月22日、Movable Typeを開発するシックス・アパートは4件の脆弱性を修正したバージョンの提供を開始し、このうちCVE-2026-144980を悪用した攻撃を観測していると公表しました。ここでは関連する情報をまとめます。 どんな脆弱性が確認されたの? Movable TypeのリスティングフレームワークとData APIで4件の脆弱性が確認された。悪用が観測されているのはData APIの情報漏えいの脆弱性CVE-2026-144980。(出典: 1, 2) CVE 種別と該当機能 悪用時の影響 CVSS(基本値) 悪用状況 CVE-2026-144980 ・Data A…]]></content:encoded>
+            <category>セキュリティ</category>
+            <enclosure length="0" type="png" url="https://cdn.image.st-hatena.com/image/scale/06983f2a8b8a3be07f75ed35b2baae526f4c011d/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fp%2Fpiyokango%2F20261222%2F20261222214920.png" alt="「Movable Type」の脆弱性CVE-2026-144980などについてまとめてみた - piyolog"/>
+        </item>
+        <item>
+            <title><![CDATA[[セキュリティ] Escaping the Lean web editor's sandbox | The Trail of Bits Blog]]></title>
+            <link>https://blog.trailofbits.com/2026/12/22/escaping-the-lean-web-editors-sandbox/</link>
+            <guid>https://blog.trailofbits.com/2026/12/22/escaping-the-lean-web-editors-sandbox/</guid>
+            <pubDate>Tue, 22 Dec 2026 12:00:00 GMT</pubDate>
+            <description><![CDATA[We found a sandbox escape bug in Lean’s web editor that allows one user’s session to read messages created in another user’s session, breaking the editor’s intended isolation.]]></description>
+            <content:encoded><![CDATA[We found a sandbox escape bug in Lean’s web editor that allows one user’s session to read messages created in another user’s session, breaking the editor’s intended isolation.]]></content:encoded>
+            <category>セキュリティ</category>
+            <enclosure length="0" type="png" url="https://blog.trailofbits.com/2026/12/22/escaping-the-lean-web-editors-sandbox/leansandboxescape_socialbanner.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[遠い分野] Bring back the boarding house | The Works in Progress Newsletter]]></title>
+            <link>https://www.worksinprogress.news/p/the-fall-and-rise-of-the-american</link>
+            <guid>https://www.worksinprogress.news/p/the-fall-and-rise-of-the-american</guid>
+            <pubDate>Tue, 22 Dec 2026 11:16:08 GMT</pubDate>
+            <description><![CDATA[Rooming houses helped millions of Americans move to opportunity. After decades of decline, technology and some ingenious lawyering may give them another chance.]]></description>
+            <content:encoded><![CDATA[Rooming houses helped millions of Americans move to opportunity. After decades of decline, technology and some ingenious lawyering may give them another chance.]]></content:encoded>
+            <category>遠い分野</category>
+            <enclosure length="0" type="jpeg" url="https://substackcdn.com/image/fetch/$s_!eRSr!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb0ee1ea5-f456-4d03-9f82-1d161cff8c2b_2560x1707.jpeg"/>
+        </item>
+        <item>
+            <title><![CDATA[[遠い分野] Mapping our dynamic minds | Aeon | a world of ideas]]></title>
+            <link>https://aeon.co/essays/how-whole-brain-models-map-our-turbulent-consciousness</link>
+            <guid>urn:id:9291</guid>
+            <pubDate>Tue, 22 Dec 2026 11:00:00 GMT</pubDate>
+            <description><![CDATA[Whole-brain modelling promises a cartography of the turbulent, efficient patterns that make emotion and thought possible]]></description>
+            <content:encoded><![CDATA[Whole-brain modelling promises a cartography of the turbulent, efficient patterns that make emotion and thought possible]]></content:encoded>
+            <category>遠い分野</category>
+            <enclosure length="0" type="image/jpeg" height="1422" url="https://images.aeonmedia.co/images/ef1898ec-b0f7-4f4a-9ed4-6f8ef5d80b92/gettyimages-3431874.jpg?width=1200&amp;quality=75&amp;format=jpeg" width="2132" alt="Colourful autumn leaves and twigs collected in a flowing stream, creating a vibrant natural composition."/>
+        </item>
+        <item>
+            <title><![CDATA[[行政・政策] UK approach to digital public infrastructure (DPI) | Government Digital Service]]></title>
+            <link>https://gds.blog.gov.uk/2026/12/22/uk-approach-to-digital-public-infrastructure-dpi/</link>
+            <guid>https://gds.blog.gov.uk/2026/12/22/uk-approach-to-digital-public-infrastructure-dpi/</guid>
+            <pubDate>Tue, 22 Dec 2026 10:05:46 GMT</pubDate>
+            <description><![CDATA[What is digital public infrastructure, and where does the UK stand? Our approach, what we've built and how we're sharing our experience with partners.]]></description>
+            <content:encoded><![CDATA[What is digital public infrastructure, and where does the UK stand? Our approach, what we've built and how we're sharing our experience with partners.]]></content:encoded>
+            <category>行政・政策</category>
+            <enclosure length="0" type="png" url="https://gds.blog.gov.uk/wp-content/uploads/sites/60/2026/12/Screenshot-2026-12-21-115244.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[セキュリティ] iPhoneを狙う攻撃ツール「Coruna」「DarkSword」についてまとめてみた | piyolog]]></title>
+            <link>https://piyolog.hatenadiary.jp/entry/2026/12/22/182340</link>
+            <guid>https://piyolog.hatenadiary.jp/entry/2026/12/22/182340</guid>
+            <pubDate>Tue, 22 Dec 2026 09:23:40 GMT</pubDate>
+            <description><![CDATA[2026年12月21日、セキュリティ企業は悪用の報告が相次ぐiPhone向けの攻撃ツール「Coruna」「DarkSword」による新たな攻撃を確認したと公表しました。ここでは関連する情報をまとめます。 CorunaとDarkSwordとは何か CorunaとDarkSwordはiOSの複数の脆弱性を組み合わせ、Webページの読み込みをきっかけにiPhoneへ侵入する攻撃ツール(エクスプロイトキッ]]></description>
+            <content:encoded><![CDATA[2026年12月21日、セキュリティ企業は悪用の報告が相次ぐiPhone向けの攻撃ツール「Coruna」「DarkSword」による新たな攻撃を確認したと公表しました。ここでは関連する情報をまとめます。 CorunaとDarkSwordとは何か CorunaとDarkSwordはiOSの複数の脆弱性を組み合わせ、Webページの読み込みをきっかけにiPhoneへ侵入する攻撃ツール(エクスプロイトキット)。当初は監視ソフト業者の顧客や諜報目的とみられる攻撃者の利用が確認され、その後は金銭目的の攻撃にも使われている(出典: 8, 9)。 攻撃ツール 公表 公表時点の対象 構成 Coruna 3月3日…]]></content:encoded>
+            <category>セキュリティ</category>
+            <enclosure length="0" type="png" url="https://cdn.image.st-hatena.com/image/scale/ae2cc2caaec4d6e379bd240e5cdb5f8c8cc0ecf3/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fp%2Fpiyokango%2F20261222%2F20261222182232.png" alt="iPhoneを狙う攻撃ツール「Coruna」「DarkSword」についてまとめてみた - piyolog"/>
+        </item>
+        <item>
+            <title><![CDATA[[セキュリティ] skills .sh の人気上位を偽スキルが占めた LeaderboardCoup についてまとめてみた | piyolog]]></title>
+            <link>https://piyolog.hatenadiary.jp/entry/2026/12/22/152809</link>
+            <guid>https://piyolog.hatenadiary.jp/entry/2026/12/22/152809</guid>
+            <pubDate>Tue, 22 Dec 2026 06:28:09 GMT</pubDate>
+            <description><![CDATA[2026年12月21日、Vercelは同社が運営するAIエージェント用スキルのディレクトリ skills.sh で、人気スキルと同名の悪意あるスキルがランキングの上位に載っていたと公表しました。偽スキルは Windows 向けの情報窃取型マルウェアを配るためのもので、ここでは関連する情報をまとめます。 LeaderboardCoupとは何か LeaderboardCoupはJFrogによる名称で、]]></description>
+            <content:encoded><![CDATA[2026年12月21日、Vercelは同社が運営するAIエージェント用スキルのディレクトリ skills.sh で、人気スキルと同名の悪意あるスキルがランキングの上位に載っていたと公表しました。偽スキルは Windows 向けの情報窃取型マルウェアを配るためのもので、ここでは関連する情報をまとめます。 LeaderboardCoupとは何か LeaderboardCoupはJFrogによる名称で、skills.sh のランキング上位に偽のスキルを並べ、Windows向けの情報窃取型マルウェアを配る攻撃活動を指す。スキルはエージェントに作業の手順を与える SKILL.md と同梱スクリプトなどで…]]></content:encoded>
+            <category>セキュリティ</category>
+            <enclosure length="0" type="png" url="https://cdn.image.st-hatena.com/image/scale/7ffe5af215f3bf28229a86373323f75d4ddb1207/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fp%2Fpiyokango%2F20261222%2F20261222152746.png" alt="skills .sh の人気上位を偽スキルが占めた LeaderboardCoup についてまとめてみた - piyolog"/>
+        </item>
+        <item>
+            <title><![CDATA[[行政・政策] 令和8年度（2026年度）デジタル庁情報システム調達改革検討会（第4回）の開催情報と資料を掲載しました | デジタル庁 新着・更新]]></title>
+            <link>https://www.digital.go.jp/councils/procurement-reform/FY2026/fd8cf770-c0b5-47a1-8f70-f864b7f38b5a</link>
+            <guid>89762d24-f9eb-4b43-ab35-c9a4685c8a75</guid>
+            <pubDate>Tue, 22 Dec 2026 06:00:00 GMT</pubDate>
+            <description><![CDATA[デジタル庁は、デジタル社会形成の司令塔として、未来志向のDX（デジタル・トランスフォーメーション）を大胆に推進し、デジタル時代の官民のインフラを一気呵成に作り上げることを目指します。]]></description>
+            <content:encoded><![CDATA[デジタル庁は、デジタル社会形成の司令塔として、未来志向のDX（デジタル・トランスフォーメーション）を大胆に推進し、デジタル時代の官民のインフラを一気呵成に作り上げることを目指します。]]></content:encoded>
+            <category>行政・政策</category>
+            <category>会議等</category>
+            <enclosure length="0" type="png" url="https://www.digital.go.jp/themes/custom/gov_theme_da_2023/assets/images/ogp.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[行政・政策] Labor Shortages, Skill Constraints, and Robot Adoption: Evidence from the Japanese National Innovation Survey | 独立行政法人経済産業研究所:更新情報]]></title>
+            <link>http://www.rieti.go.jp/jp/publications/summary/26120014.html</link>
+            <guid>http://www.rieti.go.jp/jp/publications/summary/26120014.html</guid>
+            <pubDate>Tue, 22 Dec 2026 02:30:00 GMT</pubDate>
+            <description><![CDATA[この論文は、技術変化、ロボット導入、労働力不足、スキル制約、産業セクター、サービスセクターについて書かれています。RIETIディスカッション・ペーパー（DP）コーナーは、専門論文の形式でまとめられたフェローの研究成果を公開し、活発な議論を喚起することを目的としています。ポリシー・ディスカッション・ペーパーと比べて、より理論的・分析的・実証的な研究論文を収録しています。論文は、原則として内部のレビュ]]></description>
+            <content:encoded><![CDATA[この論文は、技術変化、ロボット導入、労働力不足、スキル制約、産業セクター、サービスセクターについて書かれています。RIETIディスカッション・ペーパー（DP）コーナーは、専門論文の形式でまとめられたフェローの研究成果を公開し、活発な議論を喚起することを目的としています。ポリシー・ディスカッション・ペーパーと比べて、より理論的・分析的・実証的な研究論文を収録しています。論文は、原則として内部のレビュー・プロセスを経て掲載されます。当コーナーに掲載されている論文は、頻繁に改訂されています。論文に述べられている見解は執筆者個人の責任で発表するものであり、経済産業研究所としての見解を示すものではありません。]]></content:encoded>
+            <category>行政・政策</category>
+        </item>
+        <item>
+            <title><![CDATA[[セキュリティ] 三井住友信託銀行の「三井住友信託ライフガイド」への不正アクセスについてまとめてみた | piyolog]]></title>
+            <link>https://piyolog.hatenadiary.jp/entry/2026/12/22/110631</link>
+            <guid>https://piyolog.hatenadiary.jp/entry/2026/12/22/110631</guid>
+            <pubDate>Tue, 22 Dec 2026 02:06:31 GMT</pubDate>
+            <description><![CDATA[2026年12月21日、三井住友信託銀行は確定拠出年金(DC)と積立貯蓄等の顧客向けに提供している「三井住友信託ライフガイド」が第三者による不正アクセスを受け、顧客情報の一部が外部に漏えいした可能性があると公表しました。ここでは関連する情報をまとめます。 ライフガイドへの不正アクセス 三井住友信託ライフガイドはDCの資産残高や運用商品情報等の案内、積立貯蓄等の申込みのためにインターネットで提供され]]></description>
+            <content:encoded><![CDATA[2026年12月21日、三井住友信託銀行は確定拠出年金(DC)と積立貯蓄等の顧客向けに提供している「三井住友信託ライフガイド」が第三者による不正アクセスを受け、顧客情報の一部が外部に漏えいした可能性があると公表しました。ここでは関連する情報をまとめます。 ライフガイドへの不正アクセス 三井住友信託ライフガイドはDCの資産残高や運用商品情報等の案内、積立貯蓄等の申込みのためにインターネットで提供されているサービス(出典: 1, 3, 4)。同行は12月21日、ライフガイドと関連システムの一部が第三者による不正アクセスを受けたと公表(出典: 1, 2)。公表時点で原因は調査中*1。現時点で不正アク…]]></content:encoded>
+            <category>セキュリティ</category>
+            <enclosure length="0" type="png" url="https://cdn.image.st-hatena.com/image/scale/0da5d9ab85ab69ef8f6d29dc3f477a3d20e2ff86/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fp%2Fpiyokango%2F20261222%2F20261222110447.png" alt="三井住友信託銀行の「三井住友信託ライフガイド」への不正アクセスについてまとめてみた - piyolog"/>
+        </item>
+        <item>
+            <title><![CDATA[[論文・研究] Will Claude discover dark matter? No, but it can help (a lot) | Anthropic Research]]></title>
+            <link>https://www.anthropic.com/research/will-claude-discover-dark-matter</link>
+            <guid>https://www.anthropic.com/research/will-claude-discover-dark-matter</guid>
+            <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[In this guest post, Ben Safdi, a theoretical particle physics professor at UC Berkeley who focuses on understanding the microscopic nature of dark matter, shares how he and his collaborators are using]]></description>
+            <content:encoded><![CDATA[In this guest post, Ben Safdi, a theoretical particle physics professor at UC Berkeley who focuses on understanding the microscopic nature of dark matter, shares how he and his collaborators are using Claude to accelerate the process of discovering dark matter by developing the Cal Axion LC (CAL) experiment.]]></content:encoded>
+            <category>論文・研究</category>
+            <category>Research</category>
+            <enclosure length="0" type="jpg" url="https://assets.claude.com/f4594048a9bad85f64833e00066932767c75375e.jpg" alt="Collage of a white wave running across two panels: curved grid lines on black at left, and a cream-colored ring on dotted blue at right."/>
+        </item>
+        <item>
+            <title><![CDATA[[論文・研究] Is It Still Worth Learning to Code in the Age of AI? | Ahead of AI]]></title>
+            <link>https://magazine.sebastianraschka.com/p/is-it-still-worth-learning-to-code-60925b42</link>
+            <guid>https://magazine.sebastianraschka.com/p/is-it-still-worth-learning-to-code-60925b42</guid>
+            <pubDate>Mon, 21 Dec 2026 23:10:40 GMT</pubDate>
+            <description><![CDATA[I was recently a guest at a book club that was reading my book Build a Reasoning Model (From Scratch). One of the readers asked me, “Is it still worth learning to code?”]]></description>
+            <content:encoded><![CDATA[I was recently a guest at a book club that was reading my book Build a Reasoning Model (From Scratch). One of the readers asked me, “Is it still worth learning to code?”]]></content:encoded>
+            <category>論文・研究</category>
+            <enclosure length="0" type="png" url="https://substackcdn.com/image/fetch/$s_!eD8o!,w_1200,h_600,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F02e17e61-8963-4700-aea9-300efcfab49c_3000x1500.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[セキュリティ] Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge | Krebs on Security]]></title>
+            <link>https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/</link>
+            <guid>https://krebsonsecurity.com/?p=74848</guid>
+            <pubDate>Mon, 21 Dec 2026 23:05:56 GMT</pubDate>
+            <description><![CDATA[The Department of Justice (DOJ) today unsealed an indictment against two French nationals wanted for alleged involvement with ShinyHunters, a prolific data theft and cyber extortion group. Meanwhile, ]]></description>
+            <content:encoded><![CDATA[The Department of Justice (DOJ) today unsealed an indictment against two French nationals wanted for alleged involvement with ShinyHunters, a prolific data theft and cyber extortion group. Meanwhile, the alleged leader of the cybercrime gang faced murder-for-hire charges in a Netherlands court today, where he was accused of plotting to kill one of the French suspects and a security researcher at Google.]]></content:encoded>
+            <category>セキュリティ</category>
+            <category>A Little Sunshine</category>
+            <category>Data Breaches</category>
+            <category>Ne'er-Do-Well News</category>
+            <category>Abdel-Kahim El Ahmadi</category>
+            <category>Adel Zohair El Mainy</category>
+            <category>Allison Nixon</category>
+            <category>Austin Larsen</category>
+            <category>Charles Carmakal</category>
+            <category>Gabriel Kimiaie-Asadi Bildstein</category>
+            <category>Gnostic Players</category>
+            <category>Google Threat Intelligence Group</category>
+            <category>Instructure</category>
+            <category>iVerify</category>
+            <category>Kuroi</category>
+            <category>LAPSUS$</category>
+            <category>Pepijn van der Stap</category>
+            <category>Raphael Lenoir</category>
+            <category>RTL</category>
+            <category>Salesloft</category>
+            <category>Salesloft Drift</category>
+            <category>Scattered LAPSUS$ Hunters</category>
+            <category>Scattered Spider</category>
+            <category>Sébastien Raoult</category>
+            <category>Sezyo Kaizen</category>
+            <category>ShinyHunters</category>
+            <category>Snowflake</category>
+            <category>TeamPCP</category>
+            <category>The Department of Justice</category>
+            <category>Unit 221B</category>
+            <enclosure length="0" type="jpg" url="https://krebsonsecurity.com/wp-content/uploads/2021/03/kos-27-03-2021.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[[論文・研究] Looped Transformers, Qwen4 on the DGX Spark, and the Open-Weight Gap | Ahead of AI]]></title>
+            <link>https://magazine.sebastianraschka.com/p/looped-transformers-qwen4-on-the-c1d704e3</link>
+            <guid>https://magazine.sebastianraschka.com/p/looped-transformers-qwen4-on-the-c1d704e3</guid>
+            <pubDate>Mon, 21 Dec 2026 22:53:28 GMT</pubDate>
+            <description><![CDATA[Hi, I’m Sebastian Raschka.]]></description>
+            <content:encoded><![CDATA[Hi, I’m Sebastian Raschka.]]></content:encoded>
+            <category>論文・研究</category>
+            <enclosure length="0" type="png" url="https://substackcdn.com/image/fetch/$s_!lG8P!,w_1200,h_600,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb26314e6-b42e-4170-bb28-c3ef7ad81855_3000x1500.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[論文・研究] Hardening Neural Networks for Space | The Berkeley Artificial Intelligence Research Blog]]></title>
+            <link>https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/</link>
+            <guid>https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/</guid>
+            <pubDate>Mon, 21 Dec 2026 21:30:00 GMT</pubDate>
+            <description><![CDATA[With recent excitement on deploying new computing platforms to space, it is clear that future deep learning models will increasingly be run in extremely hostile environments—places where the hardwa...]]></description>
+            <content:encoded><![CDATA[With recent excitement on deploying new computing platforms to space, it is clear that future deep learning models will increasingly be run in extremely hostile environments—places where the hardwa...]]></content:encoded>
+            <category>論文・研究</category>
+            <enclosure length="0" type="jpg" url="https://bair.berkeley.edu/static/blog/hardening-intelligence/card.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[[論文・研究] Learning Continually from Inference Compute | The Berkeley Artificial Intelligence Research Blog]]></title>
+            <link>https://bair.berkeley.edu/blog/2026/12/21/population-serving/</link>
+            <guid>https://bair.berkeley.edu/blog/2026/12/21/population-serving/</guid>
+            <pubDate>Mon, 21 Dec 2026 20:54:00 GMT</pubDate>
+            <description><![CDATA[Can deployed models learn from the inference compute they already use? Population serving answers requests using perturbed copies of a common model, scores them on their own traffic, and periodical...]]></description>
+            <content:encoded><![CDATA[Can deployed models learn from the inference compute they already use? Population serving answers requests using perturbed copies of a common model, scores them on their own traffic, and periodical...]]></content:encoded>
+            <category>論文・研究</category>
+            <enclosure length="0" type="png" url="https://bair.berkeley.edu/static/blog/population-serving/card.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[遠い分野] Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling | Quanta Magazine]]></title>
+            <link>https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/</link>
+            <guid>https://www.quantamagazine.org/?p=170161</guid>
+            <pubDate>Mon, 21 Dec 2026 16:25:56 GMT</pubDate>
+            <description><![CDATA[The result, which deals with a question closely related to the famous “P versus NP” problem, has upended core assumptions about how hard computational problems really are.]]></description>
+            <content:encoded><![CDATA[The result, which deals with a question closely related to the famous “P versus NP” problem, has upended core assumptions about how hard computational problems really are.]]></content:encoded>
+            <category>遠い分野</category>
+            <category>Computer Science</category>
+            <enclosure length="0" type="webp" height="630" url="https://www.quantamagazine.org/wp-content/uploads/2026/12/eth-disproved-cr.Nash-Weerasekera-Social.webp" width="1200"/>
+        </item>
+        <item>
+            <title><![CDATA[[セキュリティ] 「Movable Type」における複数の脆弱性について（JVN#87281170） | 緊急対策情報・注意喚起（重要なセキュリティ情報）RSS]]></title>
+            <link>https://www.ipa.go.jp/security/security-alert/2026/20261222-jvn.html</link>
+            <guid>https://www.ipa.go.jp/security/security-alert/2026/20261222-jvn.html</guid>
+            <pubDate>Mon, 21 Dec 2026 15:00:00 GMT</pubDate>
+            <description><![CDATA[情報処理推進機構（IPA）の「「Movable Type」における複数の脆弱性について（JVN#87281170）」に関する情報です。]]></description>
+            <content:encoded><![CDATA[情報処理推進機構（IPA）の「「Movable Type」における複数の脆弱性について（JVN#87281170）」に関する情報です。]]></content:encoded>
+            <category>セキュリティ</category>
+            <enclosure length="0" type="jpg" url="https://www.ipa.go.jp/k3q2q400000050d7-img/k3q2q400000050dg.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[[セキュリティ] Meta Spies on Muse Conversations | Schneier on Security]]></title>
+            <link>https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html</link>
+            <guid>https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html</guid>
+            <pubDate>Mon, 21 Dec 2026 12:02:10 GMT</pubDate>
+            <description><![CDATA[Of course Meta is spying on your conversations with its AI models—how could they resist? Now they’ve made it official, with something called “interests“: We are introducing Interests, an optional new ]]></description>
+            <content:encoded><![CDATA[Of course Meta is spying on your conversations with its AI models—how could they resist? Now they’ve made it official, with something called “interests“: We are introducing Interests, an optional new connector that enables Muse to share your interests with Meta’s other apps, including Instagram and Facebook. This will help personalize your experience and show you better content, including more relevant ads and shopping recommendations. Basically, they will use your Muse conversations to target a]]></content:encoded>
+            <category>セキュリティ</category>
+            <enclosure length="0" type="png" url="https://www.schneier.com/wp-content/uploads/2019/10/rss-32px.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[遠い分野] Lost and found | Aeon | a world of ideas]]></title>
+            <link>https://aeon.co/videos/the-man-reuniting-families-in-the-worlds-largest-refugee-camp</link>
+            <guid>urn:id:9206</guid>
+            <pubDate>Mon, 21 Dec 2026 11:01:00 GMT</pubDate>
+            <description><![CDATA[Follow the Rohingya refugee who reconnects children and parents torn apart amid the chaos of fleeing violence in Myanmar]]></description>
+            <content:encoded><![CDATA[Follow the Rohingya refugee who reconnects children and parents torn apart amid the chaos of fleeing violence in Myanmar]]></content:encoded>
+            <category>遠い分野</category>
+            <enclosure length="0" type="image/jpeg" height="1440" url="https://images.aeonmedia.co/images/adb640c9-6e3c-4239-b7fb-70c3780555da/lost-and-found-landscape-1.jpg?width=1200&amp;quality=75&amp;format=jpeg" width="2560" alt="Photo of a man holding a child in a colourful dress, surrounded by people in an outdoor refugee camp."/>
+        </item>
+        <item>
+            <title><![CDATA[[セキュリティ] 旧iOSで「三井住友銀行アプリ」利用者が被害にあった不正送金についてまとめてみた | piyolog]]></title>
+            <link>https://piyolog.hatenadiary.jp/entry/2026/12/21/160920</link>
+            <guid>https://piyolog.hatenadiary.jp/entry/2026/12/21/160920</guid>
+            <pubDate>Mon, 21 Dec 2026 07:09:20 GMT</pubDate>
+            <description><![CDATA[2026年12月19日以降、三井住友銀行のアプリが何者かに不正操作され、利用者の口座から預金が引き出される被害が相次いで報じられました。ここでは関連する情報をまとめます。 限度額の変更やカードローンの借入を伴う不正送金 兵庫県内の40代会社員の被害が12月19日に報じられ、12月21日には関西在住の40代女性と三木市の30代男性も被害を訴えていると伝えられた。いずれも振込先は本人の知らない口座や企]]></description>
+            <content:encoded><![CDATA[2026年12月19日以降、三井住友銀行のアプリが何者かに不正操作され、利用者の口座から預金が引き出される被害が相次いで報じられました。ここでは関連する情報をまとめます。 限度額の変更やカードローンの借入を伴う不正送金 兵庫県内の40代会社員の被害が12月19日に報じられ、12月21日には関西在住の40代女性と三木市の30代男性も被害を訴えていると伝えられた。いずれも振込先は本人の知らない口座や企業だった。3人のうち、更新を尋ねる表示が出たと伝えられているのは会社員のみ。女性と男性は異変に気づいた際、アプリにログインできなかった(出典: 6, 15)。*1 被害者 口座からの送金 被害額 限度…]]></content:encoded>
+            <category>セキュリティ</category>
+            <enclosure length="0" type="png" url="https://cdn.image.st-hatena.com/image/scale/c72bc2ea86f8e81352e77ffda6b2e95b573a6acc/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fp%2Fpiyokango%2F20261221%2F20261221160604.png" alt="旧iOSで「三井住友銀行アプリ」利用者が被害にあった不正送金についてまとめてみた - piyolog"/>
+        </item>
+        <item>
+            <title><![CDATA[[行政・政策] 経済安全保障ー理論とエビデンスで読み解く日本の針路ー | 独立行政法人経済産業研究所:更新情報]]></title>
+            <link>http://www.rieti.go.jp/jp/publications/summary/26120011.html</link>
+            <guid>http://www.rieti.go.jp/jp/publications/summary/26120011.html</guid>
+            <pubDate>Mon, 21 Dec 2026 06:30:00 GMT</pubDate>
+            <description><![CDATA[経済産業研究所RIETI]]></description>
+            <content:encoded><![CDATA[経済産業研究所RIETI]]></content:encoded>
+            <category>行政・政策</category>
+        </item>
+        <item>
+            <title><![CDATA[[セキュリティ] SEI CERT Secure Coding Standards日本語版のGitHub移行 | JPCERT/CCブログ 日本語版]]></title>
+            <link>https://blogs.jpcert.or.jp/ja/2026/12/sei-cert-secure-coding-standards-ja-github.html</link>
+            <guid>https://blogs.jpcert.or.jp/ja/2026/12/sei-cert-secure-coding-standards-ja-github.html</guid>
+            <pubDate>Mon, 21 Dec 2026 05:30:00 GMT</pubDate>
+            <description><![CDATA[JPCERT/CCがこれまでWebサイトで公開してきた「SEI CERT Sec...]]></description>
+            <content:encoded><![CDATA[JPCERT/CCがこれまでWebサイトで公開してきた「SEI CERT Sec...]]></content:encoded>
+            <category>セキュリティ</category>
+            <enclosure length="0" type="jpg" url="https://blogs.jpcert.or.jp/ja/.assets/thumbnail/JPCERT07-800wi.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[[行政・政策] 「STI Horizon（エスティーアイ ホライズン）」誌2026冬号を公表しました。（12/21） | 科学技術・学術政策研究所 (NISTEP)]]></title>
+            <link>https://www.nistep.go.jp/archives/65228/</link>
+            <guid>https://www.nistep.go.jp/?p=65228</guid>
+            <pubDate>Mon, 21 Dec 2026 01:00:40 GMT</pubDate>
+            <description><![CDATA[科学技術・学術政策研究所（NISTEP）では、STI Horizon 2026冬号（Vol.12 No.4）を公表しました。 九大OIP 株式会社 代表取締役 大西 晋嗣 氏インタビュー、２次元汎用CADソフトウェアから出力されたPDF形式図面の解析による大学空間情報の構造化、THE世界大学ランキングWUR 3.0は研究力評価をどう変えたか、スマートフォンとの付き合い方はAIでどう変わるのかなど、]]></description>
+            <content:encoded><![CDATA[科学技術・学術政策研究所（NISTEP）では、STI Horizon 2026冬号（Vol.12 No.4）を公表しました。 九大OIP 株式会社 代表取締役 大西 晋嗣 氏インタビュー、２次元汎用CADソフトウェアから出力されたPDF形式図面の解析による大学空間情報の構造化、THE世界大学ランキングWUR 3.0は研究力評価をどう変えたか、スマートフォンとの付き合い方はAIでどう変わるのかなど、科学技術・イノベーション政策に資する情報を幅広く掲載しています。 詳細については、以下のリンクより御 ... 続きを読む]]></content:encoded>
+            <category>行政・政策</category>
+            <category>調査研究成果公表</category>
+            <enclosure length="0" type="gif" url="https://www.nistep.go.jp/wp/wp-content/uploads/bt_english.gif" height="28"/>
+        </item>
+        <item>
+            <title><![CDATA[[行政・政策] AI・デジタル改革推進専門調査会（第1回・第2回）の議事録を掲載しました | デジタル庁 新着・更新]]></title>
+            <link>https://www.digital.go.jp/councils/ai-digital-expert</link>
+            <guid>2bde352d-207f-49f2-98ac-4367a1dec39a</guid>
+            <pubDate>Mon, 21 Dec 2026 00:57:28 GMT</pubDate>
+            <description><![CDATA[デジタル庁は、デジタル社会形成の司令塔として、未来志向のDX（デジタル・トランスフォーメーション）を大胆に推進し、デジタル時代の官民のインフラを一気呵成に作り上げることを目指します。]]></description>
+            <content:encoded><![CDATA[デジタル庁は、デジタル社会形成の司令塔として、未来志向のDX（デジタル・トランスフォーメーション）を大胆に推進し、デジタル時代の官民のインフラを一気呵成に作り上げることを目指します。]]></content:encoded>
+            <category>行政・政策</category>
+            <category>会議等</category>
+            <enclosure length="0" type="png" url="https://www.digital.go.jp/themes/custom/gov_theme_da_2023/assets/images/ogp.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[論文・研究] Sharing our current approach to aligning Claude | Anthropic Research]]></title>
+            <link>https://www.anthropic.com/research/aligning-claude</link>
+            <guid>https://www.anthropic.com/research/aligning-claude</guid>
+            <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[We’re publishing two technical reports on our process for alignment. One provides an overview of our alignment training methods, and the other describes our alignment evaluations.]]></description>
+            <content:encoded><![CDATA[We’re publishing two technical reports on our process for alignment. One provides an overview of our alignment training methods, and the other describes our alignment evaluations.]]></content:encoded>
+            <category>論文・研究</category>
+            <category>Research</category>
+            <enclosure length="0" type="jpg" url="https://assets.claude.com/bcaa4caef7560368cafe3252c551fc1718bad475.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[[論文・研究] How AI is changing AI research | Anthropic Research]]></title>
+            <link>https://www.anthropic.com/research/ai-changing-ai-research</link>
+            <guid>https://www.anthropic.com/research/ai-changing-ai-research</guid>
+            <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[We share new data on how research work is changing at Anthropic. Humans increasingly act as managers of AI agents, and no area of our research is fully automated.]]></description>
+            <content:encoded><![CDATA[We share new data on how research work is changing at Anthropic. Humans increasingly act as managers of AI agents, and no area of our research is fully automated.]]></content:encoded>
+            <category>論文・研究</category>
+            <category>Research</category>
+            <enclosure length="0" type="jpg" url="https://assets.claude.com/ba3484a342c5c7b649db12deb1a14743866e1007.jpg" alt="A vintage photo of hands guiding thread on a textile machine, beside a diagram of a punch-card loom mechanism on blue paper."/>
+        </item>
+        <item>
+            <title><![CDATA[[遠い分野] Reading List 12/19/26 | Construction Physics]]></title>
+            <link>https://www.construction-physics.com/p/reading-list-121926</link>
+            <guid>https://www.construction-physics.com/p/reading-list-121926</guid>
+            <pubDate>Sat, 19 Dec 2026 13:02:24 GMT</pubDate>
+            <description><![CDATA[US housing recession, China’s car manufacturing capacity glut, future oil and gas demand, Fervo’s $4.8 billion in geothermal financing, and more]]></description>
+            <content:encoded><![CDATA[US housing recession, China’s car manufacturing capacity glut, future oil and gas demand, Fervo’s $4.8 billion in geothermal financing, and more]]></content:encoded>
+            <category>遠い分野</category>
+            <enclosure length="0" type="png" url="https://substackcdn.com/image/fetch/$s_!sguG!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fcdf99451-b4b1-4782-9bd1-93c2891aa099_866x573.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[論文・研究] Looped Transformers, Qwen4 on the DGX Spark, and the Open-Weight Gap | Ahead of AI]]></title>
+            <link>https://magazine.sebastianraschka.com/p/roundup-looped-transformers-qwen4</link>
+            <guid>https://magazine.sebastianraschka.com/p/roundup-looped-transformers-qwen4</guid>
+            <pubDate>Sat, 19 Dec 2026 12:51:30 GMT</pubDate>
+            <description><![CDATA[December 2026 LLM Research Roundup]]></description>
+            <content:encoded><![CDATA[December 2026 LLM Research Roundup]]></content:encoded>
+            <category>論文・研究</category>
+            <enclosure length="0" type="png" url="https://substackcdn.com/image/fetch/$s_!lb_1!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1050617f-6dc3-46d0-8dec-0d3981fd9605_2912x1632.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[論文・研究] Why Europe’s search data sharing mandate puts users’ privacy at risk | The latest research from Google]]></title>
+            <link>https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk/</link>
+            <guid>https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk/</guid>
+            <pubDate>Fri, 18 Dec 2026 22:05:00 GMT</pubDate>
+            <description><![CDATA[Machine Intelligence]]></description>
+            <content:encoded><![CDATA[Machine Intelligence]]></content:encoded>
+            <category>論文・研究</category>
+            <category>Machine Intelligence</category>
+            <category>Security, Privacy and Abuse Prevention</category>
+            <enclosure length="0" type="jpg" url="https://storage.googleapis.com/gweb-research2023-media/images/HO_previewImage1.width-800.format-jpeg.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[[論文・研究] Mathematical proof discovery with Gemini | The latest research from Google]]></title>
+            <link>https://research.google/blog/mathematical-proof-discovery-with-gemini/</link>
+            <guid>https://research.google/blog/mathematical-proof-discovery-with-gemini/</guid>
+            <pubDate>Fri, 18 Dec 2026 19:40:00 GMT</pubDate>
+            <description><![CDATA[Algorithms &amp;amp; Theory]]></description>
+            <content:encoded><![CDATA[Algorithms &amp;amp; Theory]]></content:encoded>
+            <category>論文・研究</category>
+            <category>Algorithms &amp;amp; Theory</category>
+            <category>Machine Intelligence</category>
+            <enclosure length="0" type="jpg" url="https://storage.googleapis.com/gweb-research2023-media/images/HO_previewImage1.width-800.format-jpeg.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[[論文・研究] Beyond the bottleneck: Rapid AI prototyping with Model Specializer | The latest research from Google]]></title>
+            <link>https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/</link>
+            <guid>https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/</guid>
+            <pubDate>Fri, 18 Dec 2026 16:53:57 GMT</pubDate>
+            <description><![CDATA[Health &amp;amp; Bioscience]]></description>
+            <content:encoded><![CDATA[Health &amp;amp; Bioscience]]></content:encoded>
+            <category>論文・研究</category>
+            <category>Health &amp;amp; Bioscience</category>
+            <category>Machine Intelligence</category>
+            <category>Natural Language Processing</category>
+            <enclosure length="0" type="jpg" url="https://storage.googleapis.com/gweb-research2023-media/images/HO_previewImage1.width-800.format-jpeg.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[[遠い分野] Why Does Nature Rhyme? | Quanta Magazine]]></title>
+            <link>https://www.quantamagazine.org/why-does-nature-rhyme-20261218/</link>
+            <guid>https://www.quantamagazine.org/?p=170125</guid>
+            <pubDate>Fri, 18 Dec 2026 14:37:27 GMT</pubDate>
+            <description><![CDATA[Equations from disparate parts of physics can closely resemble one another. The reason for this spans coincidence, universal truth, and human nature.]]></description>
+            <content:encoded><![CDATA[Equations from disparate parts of physics can closely resemble one another. The reason for this spans coincidence, universal truth, and human nature.]]></content:encoded>
+            <category>遠い分野</category>
+            <category>Physics</category>
+            <enclosure length="0" type="jpg" height="630" url="https://www.quantamagazine.org/wp-content/uploads/2026/12/QualiaNatureRhymes-crSebastienFeraut-Social.jpg" width="1200"/>
+        </item>
+        <item>
+            <title><![CDATA[[遠い分野] Why won’t California burn? | The Works in Progress Newsletter]]></title>
+            <link>https://www.worksinprogress.news/p/why-wont-california-burn</link>
+            <guid>https://www.worksinprogress.news/p/why-wont-california-burn</guid>
+            <pubDate>Fri, 18 Dec 2026 14:09:53 GMT</pubDate>
+            <description><![CDATA[The only way to have fewer catastrophic fires is to start many more small ones, but the state won’t do it.]]></description>
+            <content:encoded><![CDATA[The only way to have fewer catastrophic fires is to start many more small ones, but the state won’t do it.]]></content:encoded>
+            <category>遠い分野</category>
+            <enclosure length="0" type="jpeg" url="https://substackcdn.com/image/fetch/$s_!ZDUY!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3f2a1141-c611-412f-8807-d5d27d973838_2640x1760.jpeg"/>
+        </item>
+        <item>
+            <title><![CDATA[[論文・研究] Open-sourcing replications of 12 system card alignment evaluations | AI Alignment Forum]]></title>
+            <link>https://www.alignmentforum.org/posts/rhvmBRHcZNvhxgSQh/open-sourcing-replications-of-12-system-card-alignment</link>
+            <guid>rhvmBRHcZNvhxgSQh</guid>
+            <pubDate>Fri, 18 Dec 2026 08:03:32 GMT</pubDate>
+            <description><![CDATA[Research done as part of the Anthropic Fellows Program. • Evaluations and data: safety-research/open_prosaic_evals • Interactive website recommended!…]]></description>
+            <content:encoded><![CDATA[Research done as part of the Anthropic Fellows Program. • Evaluations and data: safety-research/open_prosaic_evals • Interactive website recommended!…]]></content:encoded>
+            <category>論文・研究</category>
+            <enclosure length="0" type="image//lesswrong-2-0/image/upload/c_limit,w_1200,q_auto,f_jpg/f_auto,q_auto/v1/mirroredImages/rhvmBRHcZNvhxgSQh/qyoygzbqhv60edmzji5o" url="https://res.cloudinary.com/lesswrong-2-0/image/upload/c_limit,w_1200,q_auto,f_jpg/f_auto,q_auto/v1/mirroredImages/rhvmBRHcZNvhxgSQh/qyoygzbqhv60edmzji5o"/>
+        </item>
+        <item>
+            <title><![CDATA[[行政・政策] 「ナイスステップな研究者2026」を選定しました(12/18) | 科学技術・学術政策研究所 (NISTEP)]]></title>
+            <link>https://www.nistep.go.jp/archives/65203/</link>
+            <guid>https://www.nistep.go.jp/?p=65203</guid>
+            <pubDate>Fri, 18 Dec 2026 03:00:45 GMT</pubDate>
+            <description><![CDATA[文部科学省科学技術・学術政策研究所（NISTEP）は、科学技術・イノベーションの様々な分野において活躍され、日本に元気を与えてくれる10名の方々を「ナイスステップな研究者」として選定しました。 科学技術・学術政策研究所（NISTEP）では、科学技術・イノベーションの様々な分野において活躍され、日本に元気を与えてくれる方々を「ナイスステップな研究者」として選定しています。平成 17 年より選定を始め]]></description>
+            <content:encoded><![CDATA[文部科学省科学技術・学術政策研究所（NISTEP）は、科学技術・イノベーションの様々な分野において活躍され、日本に元気を与えてくれる10名の方々を「ナイスステップな研究者」として選定しました。 科学技術・学術政策研究所（NISTEP）では、科学技術・イノベーションの様々な分野において活躍され、日本に元気を与えてくれる方々を「ナイスステップな研究者」として選定しています。平成 17 年より選定を始め、過去にナイスステップな研究者に選定された方の中には、その後ノーベル賞を受賞された方もいます。 令和 ... 続きを読む]]></content:encoded>
+            <category>行政・政策</category>
+            <category>報道発表</category>
+            <enclosure length="0" type="gif" url="https://www.nistep.go.jp/wp/wp-content/uploads/bt_english.gif" height="28"/>
+        </item>
+        <item>
+            <title><![CDATA[[論文・研究] Progress on FlashProve: New features and improved efficiency | Anthropic Research]]></title>
+            <link>https://www.anthropic.com/research/progress-on-flashprove</link>
+            <guid>https://www.anthropic.com/research/progress-on-flashprove</guid>
+            <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[FlashProve is our open-source research prototype for proving that an AI provider's replies are consistent with the model it committed to. This release adds a faster prover, longer contexts, architectu]]></description>
+            <content:encoded><![CDATA[FlashProve is our open-source research prototype for proving that an AI provider's replies are consistent with the model it committed to. This release adds a faster prover, longer contexts, architecture hiding, and steps toward floating-point proofs.]]></content:encoded>
+            <category>論文・研究</category>
+            <category>Research</category>
+            <enclosure length="0" type="jpg" url="https://assets.claude.com/1d2f095815c4d25fa91047a862811bba97339ab6.jpg" alt="Collage of a silver chain winding across gray pencil scribbles, yellow paper, beige graph paper, and pink ledger paper."/>
+        </item>
+        <item>
+            <title><![CDATA[[論文・研究] Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1 | Google DeepMind News]]></title>
+            <link>https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/</link>
+            <guid>https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/</guid>
+            <pubDate>Wed, 16 Dec 2026 20:03:38 GMT</pubDate>
+            <description><![CDATA[Today, we’re announcing Gemini Live 1 and Gemini Live Duplex 1, pushing the frontier of natural, real-time audio and video conversation.]]></description>
+            <content:encoded><![CDATA[Today, we’re announcing Gemini Live 1 and Gemini Live Duplex 1, pushing the frontier of natural, real-time audio and video conversation.]]></content:encoded>
+            <category>論文・研究</category>
+            <enclosure length="0" type="png" url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-live-duplex-1-and-gemini-live-1-bundle.width-1300_xoCI79j.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[行政・政策] Testing digital driving licences with verification providers | Government Digital Service]]></title>
+            <link>https://gds.blog.gov.uk/2026/12/16/testing-digital-driving-licences-with-verification-providers/</link>
+            <guid>https://gds.blog.gov.uk/2026/12/16/testing-digital-driving-licences-with-verification-providers/</guid>
+            <pubDate>Wed, 16 Dec 2026 16:52:08 GMT</pubDate>
+            <description><![CDATA[We brought digital verification providers together to test how the digital driving licence will be shared and checked. Here's what we learned.]]></description>
+            <content:encoded><![CDATA[We brought digital verification providers together to test how the digital driving licence will be shared and checked. Here's what we learned.]]></content:encoded>
+            <category>行政・政策</category>
+            <enclosure length="0" type="png" url="https://gds.blog.gov.uk/wp-content/uploads/sites/60/2026/12/Blog-image.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[論文・研究] Advancing frontier cyber defense with Gemini Titanium | Google DeepMind News]]></title>
+            <link>https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/</link>
+            <guid>https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/</guid>
+            <pubDate>Wed, 16 Dec 2026 16:00:35 GMT</pubDate>
+            <description><![CDATA[Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense.]]></description>
+            <content:encoded><![CDATA[Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense.]]></content:encoded>
+            <category>論文・研究</category>
+            <enclosure length="0" type="png" url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-titanium__blog-cover__16-9.width-1300.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[遠い分野] These Asteroids Are Spinning So Fast, They Should Self-Destruct. Why Don’t They? | Quanta Magazine]]></title>
+            <link>https://www.quantamagazine.org/these-asteroids-are-spinning-so-fast-they-should-self-destruct-why-dont-they-20261216/</link>
+            <guid>https://www.quantamagazine.org/?p=170046</guid>
+            <pubDate>Wed, 16 Dec 2026 14:55:43 GMT</pubDate>
+            <description><![CDATA[Newly discovered ‘superfast rotators’ are challenging what scientists assumed about the makeup of asteroids.]]></description>
+            <content:encoded><![CDATA[Newly discovered ‘superfast rotators’ are challenging what scientists assumed about the makeup of asteroids.]]></content:encoded>
+            <category>遠い分野</category>
+            <category>Physics</category>
+            <enclosure length="0" type="jpg" height="630" url="https://www.quantamagazine.org/wp-content/uploads/2026/12/Spinning-Asteroids-cr.Raven-Jiang-Social.jpg" width="1200"/>
+        </item>
+        <item>
+            <title><![CDATA[[行政・政策] Making difficult processes easier, one service at a time | Government Digital Service]]></title>
+            <link>https://gds.blog.gov.uk/2026/12/16/making-difficult-processes-easier-one-service-at-a-time/</link>
+            <guid>https://gds.blog.gov.uk/2026/12/16/making-difficult-processes-easier-one-service-at-a-time/</guid>
+            <pubDate>Wed, 16 Dec 2026 12:51:48 GMT</pubDate>
+            <description><![CDATA[The CustomerFirst team shares how 2 new government partnerships are helping make public services simpler, including early results from transforming a HM Land Registry service in just 7 weeks.]]></description>
+            <content:encoded><![CDATA[The CustomerFirst team shares how 2 new government partnerships are helping make public services simpler, including early results from transforming a HM Land Registry service in just 7 weeks.]]></content:encoded>
+            <category>行政・政策</category>
+            <enclosure length="0" type="jpg" url="https://gds.blog.gov.uk/wp-content/uploads/sites/60/2026/12/HMLR-and-SLC-blog-post.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[[遠い分野] Our buildings really have grown uglier | The Works in Progress Newsletter]]></title>
+            <link>https://www.worksinprogress.news/p/will-we-ever-love-modern-architecture</link>
+            <guid>https://www.worksinprogress.news/p/will-we-ever-love-modern-architecture</guid>
+            <pubDate>Wed, 16 Dec 2026 11:13:52 GMT</pubDate>
+            <description><![CDATA[Cycles of taste cannot explain the unpopularity of postwar building.]]></description>
+            <content:encoded><![CDATA[Cycles of taste cannot explain the unpopularity of postwar building.]]></content:encoded>
+            <category>遠い分野</category>
+            <enclosure length="0" type="jpeg" url="https://substackcdn.com/image/fetch/$s_!F4U_!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F47a0b1ef-64d6-4914-8030-568f3e35e058_2560x1707.jpeg"/>
+        </item>
+        <item>
+            <title><![CDATA[[論文・研究] Predicting a National Survey Without Its Data | arXiv（社会と計算機 × 行政）]]></title>
+            <link>https://arxiv.org/abs/2612.26238v1</link>
+            <guid>https://arxiv.org/abs/2612.26238v1</guid>
+            <pubDate>Wed, 16 Dec 2026 09:46:03 GMT</pubDate>
+            <description><![CDATA[We evaluate the predictive fidelity of DeepMimic, a synthetic-sociology platform that builds populations of large-language-model respondents conditioned on generated life histories, against the July 2]]></description>
+            <content:encoded><![CDATA[We evaluate the predictive fidelity of DeepMimic, a synthetic-sociology platform that builds populations of large-language-model respondents conditioned on generated life histories, against the July 2026 Consumer Confidence survey of the Spanish Centro de Investigaciones Sociológicas (CIS, study 3575). The synthetic sample (20,000 respondents) was produced without any information from that survey, and the survey is used exactly as published, with its official weights and no adjustment by the aut]]></content:encoded>
+            <category>論文・研究</category>
+            <enclosure length="0" type="png" height="700" url="https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png" width="1200" alt="arXiv logo"/>
+        </item>
+        <item>
+            <title><![CDATA[[論文・研究] Lyria 4: Evolving music generation into co-production | Google DeepMind News]]></title>
+            <link>https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/</link>
+            <guid>https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/</guid>
+            <pubDate>Tue, 15 Dec 2026 18:01:30 GMT</pubDate>
+            <description><![CDATA[Lyria 4, our best music model yet, brings deep musical understanding, studio-grade sound, and targeted editing to music AI.]]></description>
+            <content:encoded><![CDATA[Lyria 4, our best music model yet, brings deep musical understanding, studio-grade sound, and targeted editing to music AI.]]></content:encoded>
+            <category>論文・研究</category>
+            <enclosure length="0" type="png" url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/lyria_blog_social-share_16-9.width-1300.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[論文・研究] How Gemini 4 is helping scientists accelerate their research | Google DeepMind News]]></title>
+            <link>https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/</link>
+            <guid>https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/</guid>
+            <pubDate>Tue, 15 Dec 2026 17:53:30 GMT</pubDate>
+            <description><![CDATA[See how Gemini 4 and Google Antigravity are accelerating discovery across quantum physics, protein biology, and scientific simulation.]]></description>
+            <content:encoded><![CDATA[See how Gemini 4 and Google Antigravity are accelerating discovery across quantum physics, protein biology, and scientific simulation.]]></content:encoded>
+            <category>論文・研究</category>
+            <enclosure length="0" type="png" url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/accelerating-science__header__16x9.width-1300.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[行政・政策] COVID-19下の研究開発対応戦略と 新製品・サービス市場投入 ―社内研究開発費の規模による異質性― [DISCUSSION PAPER No.261]を公表しました(12/15) | 科学技術・学術政策研究所 (NISTEP)]]></title>
+            <link>https://www.nistep.go.jp/archives/65159/</link>
+            <guid>https://www.nistep.go.jp/?p=65159</guid>
+            <pubDate>Tue, 15 Dec 2026 05:01:26 GMT</pubDate>
+            <description><![CDATA[本研究は、COVID-19下の企業の研究開発再編と、新製品・サービス市場投入件数との関連を、社内研究開発費の規模別に分析しました。NISTEP「民間企業の研究活動に関する調査」の継続回答企業1,007社のパネルデータを用い、2019～2022年度について企業固定効果Poissonモデルを推定しました。対象は研究開発テーマの絞り込み、外部連携の縮小、新規研究開発プロジェクトと外部連携の立ち上げの4戦]]></description>
+            <content:encoded><![CDATA[本研究は、COVID-19下の企業の研究開発再編と、新製品・サービス市場投入件数との関連を、社内研究開発費の規模別に分析しました。NISTEP「民間企業の研究活動に関する調査」の継続回答企業1,007社のパネルデータを用い、2019～2022年度について企業固定効果Poissonモデルを推定しました。対象は研究開発テーマの絞り込み、外部連携の縮小、新規研究開発プロジェクトと外部連携の立ち上げの4戦略です。推定の結果、外部連携の縮小と社内研究開発費の交互作用に有意な負の関連が確認されました。研究開 ... 続きを読む]]></content:encoded>
+            <category>行政・政策</category>
+            <category>調査研究成果公表</category>
+            <enclosure length="0" type="gif" url="https://www.nistep.go.jp/wp/wp-content/uploads/bt_english.gif" height="28"/>
+        </item>
+        <item>
+            <title><![CDATA[[行政・政策] COVID-19が日本企業の研究開発活動に及ぼした影響 ―民間企業の研究活動に関する調査と財務データによる分析― [DISCUSSION PAPER No.260]を公表しました(12/15) | 科学技術・学術政策研究所 (NISTEP)]]></title>
+            <link>https://www.nistep.go.jp/archives/65127/</link>
+            <guid>https://www.nistep.go.jp/?p=65127</guid>
+            <pubDate>Tue, 15 Dec 2026 05:00:39 GMT</pubDate>
+            <description><![CDATA[本稿では、NISTEP「民間企業の研究活動に関する調査」のパネルデータと企業財務データを用いて、COVID-19期における日本企業の財務環境および研究開発活動の変化を記述しています。 財務データによる分析の結果、2020年度には売上高・営業利益・営業キャッシュフローが減少し、特にBtoC企業において影響が大きくなりました。一方、一部の企業群では財務キャッシュフロー、借入金および現金同等物の増加が確]]></description>
+            <content:encoded><![CDATA[本稿では、NISTEP「民間企業の研究活動に関する調査」のパネルデータと企業財務データを用いて、COVID-19期における日本企業の財務環境および研究開発活動の変化を記述しています。 財務データによる分析の結果、2020年度には売上高・営業利益・営業キャッシュフローが減少し、特にBtoC企業において影響が大きくなりました。一方、一部の企業群では財務キャッシュフロー、借入金および現金同等物の増加が確認され、流動性確保に向けた対応が示唆されます。 民研調査データによる分析の結果、COVID-19への ... 続きを読む]]></content:encoded>
+            <category>行政・政策</category>
+            <category>調査研究成果公表</category>
+            <enclosure length="0" type="gif" url="https://www.nistep.go.jp/wp/wp-content/uploads/bt_english.gif" height="28"/>
+        </item>
+        <item>
+            <title><![CDATA[[行政・政策] デジタル庁 2026年11月の活動報告 | デジタル庁]]></title>
+            <link>https://digital-gov.note.jp/n/nc3bffbf1e300</link>
+            <guid>https://digital-gov.note.jp/n/nc3bffbf1e300</guid>
+            <pubDate>Tue, 15 Dec 2026 02:30:00 GMT</pubDate>
+            <description><![CDATA[2026年11月のデジタル庁の政策、サービス、組織に関する主な活動、およびプロジェクトの進捗や成果について共有します。 2026年11月のタイムライン 11月2日：カード代替電磁的記録を利用するサービスを開始した事業者および事例一覧を更新 カード代替電磁的記録を利用するサービスを開始した事業者及び事例一覧を更新しました｜デジタル庁 11月2日：10月22日開催「AI・デジタル改革推進会議（第1回）]]></description>
+            <content:encoded><![CDATA[2026年11月のデジタル庁の政策、サービス、組織に関する主な活動、およびプロジェクトの進捗や成果について共有します。 2026年11月のタイムライン 11月2日：カード代替電磁的記録を利用するサービスを開始した事業者および事例一覧を更新 カード代替電磁的記録を利用するサービスを開始した事業者及び事例一覧を更新しました｜デジタル庁 11月2日：10月22日開催「AI・デジタル改革推進会議（第1回）」の議事録を掲載 AI・デジタル改革推進会議（第1回）の議事録を掲載しました｜デジタル庁 議事録（PDF／314KB） 11月2日：Visit Japan]]></content:encoded>
+            <category>行政・政策</category>
+            <enclosure length="0" type="png" url="https://assets.st-note.com/production/uploads/images/344669085/rectangle_large_type_2_202961f5d5dcd761af35beb7ac89a5a2.png?fit=bounds&amp;quality=85&amp;width=1280"/>
+        </item>
+        <item>
+            <title><![CDATA[[遠い分野] A Protein-Folding Expert Would Like a Word With Mathematicians | Quanta Magazine]]></title>
+            <link>https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/</link>
+            <guid>https://www.quantamagazine.org/?p=169943</guid>
+            <pubDate>Mon, 14 Dec 2026 14:50:19 GMT</pubDate>
+            <description><![CDATA[Mohammed AlQuraishi lived through the AI apocalypse in structural biology. He shares his thoughts on interpretability, the frontier, and what it means to do science in this new world.]]></description>
+            <content:encoded><![CDATA[Mohammed AlQuraishi lived through the AI apocalypse in structural biology. He shares his thoughts on interpretability, the frontier, and what it means to do science in this new world.]]></content:encoded>
+            <category>遠い分野</category>
+            <category>Biology</category>
+            <category>Q&amp;amp;A</category>
+            <enclosure length="0" type="jpg" height="630" url="https://www.quantamagazine.org/wp-content/uploads/2026/12/M-Alquaraishi-cr.Karen-Dias-Social.jpg" width="1200" alt="Mohammed AlQuraishi sits in a dark library."/>
+        </item>
+        <item>
+            <title><![CDATA[[論文・研究] BAIR at CDC 2026 | The Berkeley Artificial Intelligence Research Blog]]></title>
+            <link>https://bair.berkeley.edu/blog/2026/12/14/bair-at-cdc-2026/</link>
+            <guid>https://bair.berkeley.edu/blog/2026/12/14/bair-at-cdc-2026/</guid>
+            <pubDate>Mon, 14 Dec 2026 09:00:00 GMT</pubDate>
+            <description><![CDATA[The 65th IEEE Conference on Decision and Control (CDC) takes place December 15–18, 2026, at the Hilton Hawaiian Village in Honolulu, Hawaiʻi, preceded by workshops on December 14. Berkeley research...]]></description>
+            <content:encoded><![CDATA[The 65th IEEE Conference on Decision and Control (CDC) takes place December 15–18, 2026, at the Hilton Hawaiian Village in Honolulu, Hawaiʻi, preceded by workshops on December 14. Berkeley research...]]></content:encoded>
+            <category>論文・研究</category>
+            <enclosure length="0" type="png" url="https://bair.berkeley.edu/static/blog/bair-at-cdc-2026/cover-full.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[論文・研究] Scaling Laws for Rosetta Neurons: Universality, Superposition, and Specialization | The Berkeley Artificial Intelligence Research Blog]]></title>
+            <link>https://bair.berkeley.edu/blog/2026/12/14/rosetta-neuron-scaling/</link>
+            <guid>https://bair.berkeley.edu/blog/2026/12/14/rosetta-neuron-scaling/</guid>
+            <pubDate>Mon, 14 Dec 2026 08:00:00 GMT</pubDate>
+            <description><![CDATA[Rosetta Neurons recur across independently trained models. Their number grows predictably with model size, but they occupy a shrinking fraction of the neuron population. We connect this scaling law...]]></description>
+            <content:encoded><![CDATA[Rosetta Neurons recur across independently trained models. Their number grows predictably with model size, but they occupy a shrinking fraction of the neuron population. We connect this scaling law...]]></content:encoded>
+            <category>論文・研究</category>
+            <enclosure length="0" type="png" url="https://bair.berkeley.edu/static/blog/rosetta-neuron-scaling/og-image.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[論文・研究] Finite Difference Flow Optimization: RL Post-Training for Flow-Based Image Generators | The Berkeley Artificial Intelligence Research Blog]]></title>
+            <link>https://bair.berkeley.edu/blog/2026/12/13/fdfo/</link>
+            <guid>https://bair.berkeley.edu/blog/2026/12/13/fdfo/</guid>
+            <pubDate>Sun, 13 Dec 2026 09:00:00 GMT</pubDate>
+            <description><![CDATA[FDFO is an online RL algorithm for post-training flow-based image generators. It samples paired trajectories and pulls the flow velocity toward the more favorable image.]]></description>
+            <content:encoded><![CDATA[FDFO is an online RL algorithm for post-training flow-based image generators. It samples paired trajectories and pulls the flow velocity toward the more favorable image.]]></content:encoded>
+            <category>論文・研究</category>
+            <enclosure length="0" type="jpg" url="https://bair.berkeley.edu/static/blog/fdfo/card.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[[遠い分野] AとDのあいだ ―― サイバー革命の次のフロンティア | ニューロサイエンスとマーケティングの間 - Between Neuroscience and Marketing]]></title>
+            <link>https://kaz-ataka.hatenablog.com/entry/2026/12/13/154407</link>
+            <guid>https://kaz-ataka.hatenablog.com/entry/2026/12/13/154407</guid>
+            <pubDate>Sun, 13 Dec 2026 06:44:07 GMT</pubDate>
+            <description><![CDATA[Nagara River Estuary Barrage, near the mouth of the Kiso Three Rivers, Kuwana, Mie, Japan. Leica M10-P, Summilux-M 50mm f/1.4 ASPH., RAW.Physical AIでは日本に強みがあるという話をよく聞くが、本当にそう思うか、と聞かれることが増えた。日本はロボットに強い]]></description>
+            <content:encoded><![CDATA[Nagara River Estuary Barrage, near the mouth of the Kiso Three Rivers, Kuwana, Mie, Japan. Leica M10-P, Summilux-M 50mm f/1.4 ASPH., RAW.Physical AIでは日本に強みがあるという話をよく聞くが、本当にそう思うか、と聞かれることが増えた。日本はロボットに強い。精密機械にもセンサーにも強い。だからPhysical AIには勝ち筋があるという。そんなに単純な話なのだろうか。一方で僕は、この話には通常語られているのとは少し異なる、かなり大きな可能性があるとも思…]]></content:encoded>
+            <category>遠い分野</category>
+            <enclosure length="0" type="jpg" url="https://cdn.image.st-hatena.com/image/scale/60d1417abd7ff604becbbbe9cf5aa30beb7cac9a/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fk%2Fkaz_ataka%2F20260903%2F20260903114058.jpg" alt="AとDのあいだ ―― サイバー革命の次のフロンティア - ニューロサイエンスとマーケティングの間 - Between Neuroscience and Marketing"/>
+        </item>
+        <item>
+            <title><![CDATA[[遠い分野] Give the gift of progress | The Works in Progress Newsletter]]></title>
+            <link>https://www.worksinprogress.news/p/give-the-gift-of-progress</link>
+            <guid>https://www.worksinprogress.news/p/give-the-gift-of-progress</guid>
+            <pubDate>Sat, 12 Dec 2026 17:01:45 GMT</pubDate>
+            <description><![CDATA[Not everyone wants to spend Christmas reading about the daily routines of Victorian aristocrats or the genetics of thoroughbred racehorses.]]></description>
+            <content:encoded><![CDATA[Not everyone wants to spend Christmas reading about the daily routines of Victorian aristocrats or the genetics of thoroughbred racehorses.]]></content:encoded>
+            <category>遠い分野</category>
+            <enclosure length="0" type="jpeg" url="https://substackcdn.com/image/fetch/$s_!RrQi!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5bf302f3-fb41-42d6-b092-98ec5dab7385_1200x630.jpeg"/>
+        </item>
+        <item>
+            <title><![CDATA[[遠い分野] Reading List 12/12/26 | Construction Physics]]></title>
+            <link>https://www.construction-physics.com/p/reading-list-121226</link>
+            <guid>https://www.construction-physics.com/p/reading-list-121226</guid>
+            <pubDate>Sat, 12 Dec 2026 13:02:22 GMT</pubDate>
+            <description><![CDATA[Single stair opposition, the cost of maintaining old houses, the US’s compute advantage over China, Blue Origin’s fundraising, and more.]]></description>
+            <content:encoded><![CDATA[Single stair opposition, the cost of maintaining old houses, the US’s compute advantage over China, Blue Origin’s fundraising, and more.]]></content:encoded>
+            <category>遠い分野</category>
+            <enclosure length="0" type="png" url="https://substackcdn.com/image/fetch/$s_!0G5S!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F477799d4-41a3-496d-8490-55b9ca6bd613_1160x1336.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[論文・研究] How US and Chinese LLMs Build on Each Other | Ahead of AI]]></title>
+            <link>https://magazine.sebastianraschka.com/p/how-us-and-chinese-llms-build-on</link>
+            <guid>https://magazine.sebastianraschka.com/p/how-us-and-chinese-llms-build-on</guid>
+            <pubDate>Sat, 12 Dec 2026 12:21:28 GMT</pubDate>
+            <description><![CDATA[Where Components in Modern LLM Architectures Came From and How These Ideas Traveled Between Research Labs]]></description>
+            <content:encoded><![CDATA[Where Components in Modern LLM Architectures Came From and How These Ideas Traveled Between Research Labs]]></content:encoded>
+            <category>論文・研究</category>
+            <enclosure length="0" type="png" url="https://substackcdn.com/image/fetch/$s_!e5Jq!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Faa27c7c6-4692-4726-89af-2e7b01c74f43_2912x1632.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[遠い分野] Gigawatts for Europe | The Works in Progress Newsletter]]></title>
+            <link>https://www.worksinprogress.news/p/gigawatts-for-europe</link>
+            <guid>https://www.worksinprogress.news/p/gigawatts-for-europe</guid>
+            <pubDate>Fri, 11 Dec 2026 17:48:47 GMT</pubDate>
+            <description><![CDATA[How Europe’s nations can break the gridlock and unleash an AI infrastructure boom]]></description>
+            <content:encoded><![CDATA[How Europe’s nations can break the gridlock and unleash an AI infrastructure boom]]></content:encoded>
+            <category>遠い分野</category>
+            <enclosure length="0" type="png" url="https://substackcdn.com/image/fetch/$s_!Jf-d!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fcca45b9d-83bd-42f0-a7c5-617047b07088_1444x654.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[論文・研究] Ambitious mechanistic estimation | AI Alignment Forum]]></title>
+            <link>https://www.alignmentforum.org/posts/eG9usfcFGtC8okkrS/ambitious-mechanistic-estimation</link>
+            <guid>eG9usfcFGtC8okkrS</guid>
+            <pubDate>Fri, 11 Dec 2026 16:51:10 GMT</pubDate>
+            <description><![CDATA[This document lays out ARC's approach to indefinitely scalable alignment: how we might be able to robustly constrain the intentions of an arbitrarily…]]></description>
+            <content:encoded><![CDATA[This document lays out ARC's approach to indefinitely scalable alignment: how we might be able to robustly constrain the intentions of an arbitrarily…]]></content:encoded>
+            <category>論文・研究</category>
+            <enclosure length="0" type="image//lesswrong-2-0/image/upload/c_limit,w_1200,q_auto,f_jpg/f_auto,q_auto/v1/mirroredImages/eG9usfcFGtC8okkrS/yzqp2xsoudzun26gz2ry" url="https://res.cloudinary.com/lesswrong-2-0/image/upload/c_limit,w_1200,q_auto,f_jpg/f_auto,q_auto/v1/mirroredImages/eG9usfcFGtC8okkrS/yzqp2xsoudzun26gz2ry"/>
+        </item>
+        <item>
+            <title><![CDATA[[遠い分野] The Structure of Technological Search | Construction Physics]]></title>
+            <link>https://www.construction-physics.com/p/the-structure-of-technological-search</link>
+            <guid>https://www.construction-physics.com/p/the-structure-of-technological-search</guid>
+            <pubDate>Thu, 10 Dec 2026 13:01:59 GMT</pubDate>
+            <description><![CDATA[In several recent essays, as well as my Progress Conference talk, we’ve considered various angles on what I call “technological search” — looking at the process of creating some new technology as a se]]></description>
+            <content:encoded><![CDATA[In several recent essays, as well as my Progress Conference talk, we’ve considered various angles on what I call “technological search” — looking at the process of creating some new technology as a search problem, a problem that’s efficiently solved by gathering information to narrow down the space of possible options.]]></content:encoded>
+            <category>遠い分野</category>
+            <enclosure length="0" type="png" url="https://substackcdn.com/image/fetch/$s_!uq6U!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fcf7ee5af-12c3-4f63-bd11-88ca6ff4cf07_1143x797.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[遠い分野] Macron greenbelted all of France | The Works in Progress Newsletter]]></title>
+            <link>https://www.worksinprogress.news/p/the-green-undoing-of-emmanuel-macron</link>
+            <guid>https://www.worksinprogress.news/p/the-green-undoing-of-emmanuel-macron</guid>
+            <pubDate>Thu, 10 Dec 2026 11:11:21 GMT</pubDate>
+            <description><![CDATA[How the man who would end France’s stagnation ensured it.]]></description>
+            <content:encoded><![CDATA[How the man who would end France’s stagnation ensured it.]]></content:encoded>
+            <category>遠い分野</category>
+            <enclosure length="0" type="jpeg" url="https://substackcdn.com/image/fetch/$s_!VlaH!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fbb9fb7e8-884d-4498-a9d0-366f6fb58664_2640x1760.jpeg"/>
+        </item>
+        <item>
+            <title><![CDATA[[遠い分野] “Can You Feel the Angel?”: Rilke in Spain and the Spirit World | The Public Domain Review]]></title>
+            <link>https://publicdomainreview.org/essay/rilke-in-spain-and-the-spirit-world</link>
+            <guid>https://publicdomainreview.org/essay/rilke-in-spain-and-the-spirit-world</guid>
+            <pubDate>Wed, 09 Dec 2026 15:31:00 GMT</pubDate>
+            <description><![CDATA[In 1912, Rainer Maria Rilke travelled to Spain after an Unknown Woman materialised during a Duino Castle séance, promising to meet him in Toledo, on a bridge flanked by towers. To mark the centenary o]]></description>
+            <content:encoded><![CDATA[In 1912, Rainer Maria Rilke travelled to Spain after an Unknown Woman materialised during a Duino Castle séance, promising to meet him in Toledo, on a bridge flanked by towers. To mark the centenary of the poet’s death, Sandra Richter recounts the Spanish adventure, during which Rilke feasted on the works of El Greco, communed with goats, and wrote some of his most visionary poetry.]]></content:encoded>
+            <category>遠い分野</category>
+            <enclosure length="0" type="jpg" url="https://pdr-assets.b-cdn.net/essays/rilke-in-spain/rilke-el-greco-thumb3.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[[遠い分野] Demanding the Impossible: Bruno Taut’s Alpine Architektur (1919) | The Public Domain Review]]></title>
+            <link>https://publicdomainreview.org/collection/alpine-architecture</link>
+            <guid>https://publicdomainreview.org/collection/alpine-architecture</guid>
+            <pubDate>Wed, 09 Dec 2026 15:25:00 GMT</pubDate>
+            <description><![CDATA[Paper architecture from an idealist city planner who imagined renovating the Alps.]]></description>
+            <content:encoded><![CDATA[Paper architecture from an idealist city planner who imagined renovating the Alps.]]></content:encoded>
+            <category>遠い分野</category>
+            <enclosure length="0" type="jpg" url="https://pdr-assets.b-cdn.net/collections/alpine-architecture/alpine-architecture-thumb-2.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[[遠い分野] Licence to Share: A Q&amp;amp;amp;A with Creative Commons at 25 | The Public Domain Review]]></title>
+            <link>https://publicdomainreview.org/blog/2026/12/q&amp;amp;a-with-creative-commons-at-25</link>
+            <guid>https://publicdomainreview.org/blog/2026/12/q&amp;amp;a-with-creative-commons-at-25</guid>
+            <pubDate>Tue, 08 Dec 2026 17:02:00 GMT</pubDate>
+            <description><![CDATA[A quarter century after its founding, Creative Commons reflects on its origins, its evolution as an organisation, and the challenges facing the commons in the age of AI.]]></description>
+            <content:encoded><![CDATA[A quarter century after its founding, Creative Commons reflects on its origins, its evolution as an organisation, and the challenges facing the commons in the age of AI.]]></content:encoded>
+            <category>遠い分野</category>
+            <enclosure length="0" type="jpeg" url="https://pdr-assets.b-cdn.net/blog/2026/Kennington%20Common-edit.jpeg"/>
+        </item>
+        <item>
+            <title><![CDATA[[遠い分野] Issue 27: the tragedy of Emmanuel Macron | The Works in Progress Newsletter]]></title>
+            <link>https://www.worksinprogress.news/p/issue-27-the-tragedy-of-emmanuel</link>
+            <guid>https://www.worksinprogress.news/p/issue-27-the-tragedy-of-emmanuel</guid>
+            <pubDate>Tue, 08 Dec 2026 14:38:35 GMT</pubDate>
+            <description><![CDATA[Featuring Charles C Mann, Hannah Ritchie, Tyler Cowen, and more.]]></description>
+            <content:encoded><![CDATA[Featuring Charles C Mann, Hannah Ritchie, Tyler Cowen, and more.]]></content:encoded>
+            <category>遠い分野</category>
+            <enclosure length="0" type="jpeg" url="https://substackcdn.com/image/fetch/$s_!0AXi!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F46dd8b79-78fe-46f1-add4-02d76f07a5df_2048x1365.jpeg"/>
+        </item>
+        <item>
+            <title><![CDATA[[行政・政策] Holding ourselves to account: how CustomerFirst stays on track | Government Digital Service]]></title>
+            <link>https://gds.blog.gov.uk/2026/12/08/holding-ourselves-to-account-how-customerfirst-stays-on-track/</link>
+            <guid>https://gds.blog.gov.uk/2026/12/08/holding-ourselves-to-account-how-customerfirst-stays-on-track/</guid>
+            <pubDate>Tue, 08 Dec 2026 12:26:25 GMT</pubDate>
+            <description><![CDATA[The CustomerFirst team shares what it has learned from setting ambitious goals, staying accountable and course-correcting early, and what other teams might take from its approach.]]></description>
+            <content:encoded><![CDATA[The CustomerFirst team shares what it has learned from setting ambitious goals, staying accountable and course-correcting early, and what other teams might take from its approach.]]></content:encoded>
+            <category>行政・政策</category>
+            <enclosure length="0" type="jpeg" url="https://gds.blog.gov.uk/wp-content/uploads/sites/60/2026/12/Olivers-blog-picture.jpeg"/>
+        </item>
+        <item>
+            <title><![CDATA[[遠い分野] Harold T. Clark’s Talking Gloves for the Deaf and Blind (1917) | The Public Domain Review]]></title>
+            <link>https://publicdomainreview.org/collection/talking-gloves</link>
+            <guid>https://publicdomainreview.org/collection/talking-gloves</guid>
+            <pubDate>Tue, 08 Dec 2026 09:18:00 GMT</pubDate>
+            <description><![CDATA[A gloved system of communication that served as an alternative to sign language.]]></description>
+            <content:encoded><![CDATA[A gloved system of communication that served as an alternative to sign language.]]></content:encoded>
+            <category>遠い分野</category>
+            <enclosure length="0" type="jpg" url="https://pdr-assets.b-cdn.net/collections/talking-gloves/talkingglovesfor00clarrich_0024-edit-thumb.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[[行政・政策] 科学技術への関心と偽情報・誤情報の判断材料、反応 [DISCUSSION PAPER No.259]を公表しました(12/8) | 科学技術・学術政策研究所 (NISTEP)]]></title>
+            <link>https://www.nistep.go.jp/archives/65110/</link>
+            <guid>https://www.nistep.go.jp/?p=65110</guid>
+            <pubDate>Tue, 08 Dec 2026 01:00:47 GMT</pubDate>
+            <description><![CDATA[本研究では、科学技術に関する国民意識調査として2025年に実施したインターネット調査のデータを利用し、科学技術への関心度、偽情報・誤情報を判別する際の判断材料と偽情報・誤情報への反応との関係を探りました。15歳から69歳までの回答者5,948人のデータを分析しました。偽情報・誤情報の判断材料12項目に対し因子分析をし、「論理性」と「第三者情報」の2因子を抽出しました。次に偽情報・誤情報への反応10]]></description>
+            <content:encoded><![CDATA[本研究では、科学技術に関する国民意識調査として2025年に実施したインターネット調査のデータを利用し、科学技術への関心度、偽情報・誤情報を判別する際の判断材料と偽情報・誤情報への反応との関係を探りました。15歳から69歳までの回答者5,948人のデータを分析しました。偽情報・誤情報の判断材料12項目に対し因子分析をし、「論理性」と「第三者情報」の2因子を抽出しました。次に偽情報・誤情報への反応10項目に対し、それぞれを目的変数としたロジスティック回帰分析を実施しました。 情報の「拡散」につながる ... 続きを読む]]></content:encoded>
+            <category>行政・政策</category>
+            <category>調査研究成果公表</category>
+            <enclosure length="0" type="gif" url="https://www.nistep.go.jp/wp/wp-content/uploads/bt_english.gif" height="28"/>
+        </item>
+        <item>
+            <title><![CDATA[[遠い分野] Ólafur Brynjúlfsson’s Illustrations of the Icelandic Edda (1760) | The Public Domain Review]]></title>
+            <link>https://publicdomainreview.org/collection/olafur-brynjulfsson-edda</link>
+            <guid>https://publicdomainreview.org/collection/olafur-brynjulfsson-edda</guid>
+            <pubDate>Mon, 07 Dec 2026 16:29:00 GMT</pubDate>
+            <description><![CDATA[Illustrations from the foundational text of Old Norse culture, containing a long exposition of the gods and their stories.]]></description>
+            <content:encoded><![CDATA[Illustrations from the foundational text of Old Norse culture, containing a long exposition of the gods and their stories.]]></content:encoded>
+            <category>遠い分野</category>
+            <enclosure length="0" type="jpg" url="https://pdr-assets.b-cdn.net/collections/olafur-brynjulfsson-edda/PrE-Nks1867-DRL-097v-thumb.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[[論文・研究] Import AI 484: Semi-autonomous AI research; Google’s cell LLM; and a love letter for an AI | Import AI ]]></title>
+            <link>https://jack-clark.net/2026/12/07/import-ai-484-semi-autonomous-ai-research-googles-cell-llm-and-a-love-letter-for-an-ai/</link>
+            <guid>https://jack-clark.net/2026/12/07/import-ai-484-semi-autonomous-ai-research-googles-cell-llm-and-a-love-letter-for-an-ai/</guid>
+            <pubDate>Mon, 07 Dec 2026 14:02:45 GMT</pubDate>
+            <description><![CDATA[Welcome to Import AI, a newsletter about AI research. Import AI runs on arXiv, cappuccinos, and feedback from readers. A shorter issue than usual this week because one of my kids has a fever so my …]]></description>
+            <content:encoded><![CDATA[Welcome to Import AI, a newsletter about AI research. Import AI runs on arXiv, cappuccinos, and feedback from readers. A shorter issue than usual this week because one of my kids has a fever so my …]]></content:encoded>
+            <category>論文・研究</category>
+            <category>Uncategorized</category>
+            <enclosure length="0" type="png" height="258" url="https://i0.wp.com/jack-clark.net/wp-content/uploads/2026/12/https3A2F2Fsubstack-post-media.s3.amazonaws.com2Fpublic2Fimages2Fd6d17996-2bef-40a4-abe3-be72a0e8a227_258x258-DaW1uz.png?fit=258%2C258&amp;ssl=1" width="258"/>
+        </item>
+        <item>
+            <title><![CDATA[[行政・政策] 「2026年度博士人材追跡調査」の実施について（ご回答のお願い） | 科学技術・学術政策研究所 (NISTEP)]]></title>
+            <link>https://www.nistep.go.jp/archives/65053/</link>
+            <guid>https://www.nistep.go.jp/?p=65053</guid>
+            <pubDate>Mon, 07 Dec 2026 01:00:32 GMT</pubDate>
+            <description><![CDATA[我が国では毎年１万５千人程が大学院の博士課程を修了しています。科学技術・イノベーション基本計画等においては、科学技術イノベーションの重要な担い手である博士課程修了者のキャリアパスが不透明で雇用が不安定な状況等が問題となっております。 文部科学省 科学技術・学術政策研究所（NISTEP）では、このような状況の改善を目指し、客観的根拠に基づく政策形成の実現に向けたエビデンスを構築するために、「博士人材]]></description>
+            <content:encoded><![CDATA[我が国では毎年１万５千人程が大学院の博士課程を修了しています。科学技術・イノベーション基本計画等においては、科学技術イノベーションの重要な担い手である博士課程修了者のキャリアパスが不透明で雇用が不安定な状況等が問題となっております。 文部科学省 科学技術・学術政策研究所（NISTEP）では、このような状況の改善を目指し、客観的根拠に基づく政策形成の実現に向けたエビデンスを構築するために、「博士人材追跡調査」を実施しています。 本調査では、以下の２つの調査を実施します。 １．令和3年度（2021年 ... 続きを読む]]></content:encoded>
+            <category>行政・政策</category>
+            <category>その他</category>
+            <enclosure length="0" type="gif" url="https://www.nistep.go.jp/wp/wp-content/uploads/bt_english.gif" height="28"/>
+        </item>
+        <item>
+            <title><![CDATA[[遠い分野] Not ready to share——シェアの上流にあるコモンズ・エコノミー | ニューロサイエンスとマーケティングの間 - Between Neuroscience and Marketing]]></title>
+            <link>https://kaz-ataka.hatenablog.com/entry/2026/12/06/140100</link>
+            <guid>https://kaz-ataka.hatenablog.com/entry/2026/12/06/140100</guid>
+            <pubDate>Sun, 06 Dec 2026 05:01:00 GMT</pubDate>
+            <description><![CDATA[Old stone walls and steps returning to the forest, Matsuno, in the upper reaches of the Shimanto River, Ehime, Japan. Leica M10-P, Summilux-M 50mm f/1.4 ASPH., RAW. 先日、シェアリングエコノミー協会の10周年イベント「シェアサミット20]]></description>
+            <content:encoded><![CDATA[Old stone walls and steps returning to the forest, Matsuno, in the upper reaches of the Shimanto River, Ehime, Japan. Leica M10-P, Summilux-M 50mm f/1.4 ASPH., RAW. 先日、シェアリングエコノミー協会の10周年イベント「シェアサミット2026」で、キーセッション「SHARE THE FUTURE ―AI時代の豊かさとは」に登壇した。山口周さん、協会代表理事の上田祐司さんと僕の三人を、WIRED日本版編集長の松島倫明さんがモデレートする…]]></content:encoded>
+            <category>遠い分野</category>
+            <enclosure length="0" type="jpg" url="https://cdn.image.st-hatena.com/image/scale/781124e7948e8298fa32b25339f21b0c8b4e9dd4/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fk%2Fkaz_ataka%2F20261122%2F20261122102044.jpg" alt="Not ready to share——シェアの上流にあるコモンズ・エコノミー - ニューロサイエンスとマーケティングの間 - Between Neuroscience and Marketing"/>
+        </item>
+        <item>
+            <title><![CDATA[[遠い分野] Reading List 12/05/2026 | Construction Physics]]></title>
+            <link>https://www.construction-physics.com/p/reading-list-12052026</link>
+            <guid>https://www.construction-physics.com/p/reading-list-12052026</guid>
+            <pubDate>Sat, 05 Dec 2026 13:02:24 GMT</pubDate>
+            <description><![CDATA[BAAJA becoming law, a shrinking US population, China’s robot export controls, Taiwan’s return to nuclear power, and more.]]></description>
+            <content:encoded><![CDATA[BAAJA becoming law, a shrinking US population, China’s robot export controls, Taiwan’s return to nuclear power, and more.]]></content:encoded>
+            <category>遠い分野</category>
+            <enclosure length="0" type="png" url="https://substackcdn.com/image/fetch/$s_!JNei!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7cb71d32-bb1e-4076-acb8-879da1d28ffa_998x940.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[遠い分野] How the world wiped out smallpox for under two billion dollars | The Works in Progress Newsletter]]></title>
+            <link>https://www.worksinprogress.news/p/how-the-world-wiped-out-smallpox</link>
+            <guid>https://www.worksinprogress.news/p/how-the-world-wiped-out-smallpox</guid>
+            <pubDate>Fri, 04 Dec 2026 14:02:35 GMT</pubDate>
+            <description><![CDATA[Eradicating smallpox cost the price of a dozen miles of highway. But it almost didn’t happen at all.]]></description>
+            <content:encoded><![CDATA[Eradicating smallpox cost the price of a dozen miles of highway. But it almost didn’t happen at all.]]></content:encoded>
+            <category>遠い分野</category>
+            <enclosure length="0" type="jpeg" url="https://substackcdn.com/image/fetch/$s_!-5in!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fbbee90ef-1b22-4b1a-8b2a-662ab2f7d8b0_2640x1760.jpeg"/>
+        </item>
+        <item>
+            <title><![CDATA[[遠い分野] Why Did Big Pharmaceutical Companies Abandon Antibiotics? | Construction Physics]]></title>
+            <link>https://www.construction-physics.com/p/why-did-big-pharmaceutical-companies</link>
+            <guid>https://www.construction-physics.com/p/why-did-big-pharmaceutical-companies</guid>
+            <pubDate>Fri, 04 Dec 2026 13:02:09 GMT</pubDate>
+            <description><![CDATA[Antibiotics are one of the most important medical discoveries of the 20th century.]]></description>
+            <content:encoded><![CDATA[Antibiotics are one of the most important medical discoveries of the 20th century.]]></content:encoded>
+            <category>遠い分野</category>
+            <enclosure length="0" type="png" url="https://substackcdn.com/image/fetch/$s_!mL6h!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4d866905-722d-41d9-a98d-be6b49bab70d_1700x1950.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[行政・政策] 経営資源、成長への自信と企業成長の多様性：日本のスタートアップ企業に関する実証研究 | 独立行政法人経済産業研究所:更新情報]]></title>
+            <link>http://www.rieti.go.jp/jp/publications/nts/26e083.html</link>
+            <guid>http://www.rieti.go.jp/jp/publications/nts/26e083.html</guid>
+            <pubDate>Fri, 04 Dec 2026 06:00:00 GMT</pubDate>
+            <description><![CDATA[ディスカッション・ペーパーの分析に基づいて、政策的含意を中心に簡潔にまとめたノンテクニカルサマリーの一覧です。経済産業研究所（RIETI）]]></description>
+            <content:encoded><![CDATA[ディスカッション・ペーパーの分析に基づいて、政策的含意を中心に簡潔にまとめたノンテクニカルサマリーの一覧です。経済産業研究所（RIETI）]]></content:encoded>
+            <category>行政・政策</category>
+        </item>
+        <item>
+            <title><![CDATA[[行政・政策] 地域の政策環境が省エネルギー対策の選択に与える影響――日本の大規模オフィスビルを対象とした実証分析 | 独立行政法人経済産業研究所:更新情報]]></title>
+            <link>http://www.rieti.go.jp/jp/publications/nts/26e082.html</link>
+            <guid>http://www.rieti.go.jp/jp/publications/nts/26e082.html</guid>
+            <pubDate>Fri, 04 Dec 2026 04:20:00 GMT</pubDate>
+            <description><![CDATA[ディスカッション・ペーパーの分析に基づいて、政策的含意を中心に簡潔にまとめたノンテクニカルサマリーの一覧です。経済産業研究所（RIETI）]]></description>
+            <content:encoded><![CDATA[ディスカッション・ペーパーの分析に基づいて、政策的含意を中心に簡潔にまとめたノンテクニカルサマリーの一覧です。経済産業研究所（RIETI）]]></content:encoded>
+            <category>行政・政策</category>
+        </item>
+        <item>
+            <title><![CDATA[[行政・政策] 「STI Horizon（エスティーアイ ホライズン）」誌2026冬号web先行公開（12/4）を公表しました | 科学技術・学術政策研究所 (NISTEP)]]></title>
+            <link>https://www.nistep.go.jp/archives/64908/</link>
+            <guid>https://www.nistep.go.jp/?p=64908</guid>
+            <pubDate>Fri, 04 Dec 2026 01:00:02 GMT</pubDate>
+            <description><![CDATA[科学技術・学術政策研究所（NISTEP）では、STI Horizon 2026冬号（Vol.12 No.4）の一部をweb先行公開（12月4日）しました。今回は以下の記事を掲載しています。 特別インタビュー ・九大OIP 株式会社 代表取締役 大西 晋嗣 氏インタビュー －大学のサイエンスから新たな産業と高度専門人材の働く場を創る－ 詳細については、以下のリンクより御覧ください。]]></description>
+            <content:encoded><![CDATA[科学技術・学術政策研究所（NISTEP）では、STI Horizon 2026冬号（Vol.12 No.4）の一部をweb先行公開（12月4日）しました。今回は以下の記事を掲載しています。 特別インタビュー ・九大OIP 株式会社 代表取締役 大西 晋嗣 氏インタビュー －大学のサイエンスから新たな産業と高度専門人材の働く場を創る－ 詳細については、以下のリンクより御覧ください。]]></content:encoded>
+            <category>行政・政策</category>
+            <category>調査研究成果公表</category>
+            <enclosure length="0" type="gif" url="https://www.nistep.go.jp/wp/wp-content/uploads/bt_english.gif" height="28"/>
+        </item>
+        <item>
+            <title><![CDATA[[遠い分野] The internet killed original fiction | The Works in Progress Newsletter]]></title>
+            <link>https://www.worksinprogress.news/p/why-is-pop-culture-dying</link>
+            <guid>https://www.worksinprogress.news/p/why-is-pop-culture-dying</guid>
+            <pubDate>Wed, 02 Dec 2026 14:40:47 GMT</pubDate>
+            <description><![CDATA[The internet is destroying film, music, books and television. Worse is to come.]]></description>
+            <content:encoded><![CDATA[The internet is destroying film, music, books and television. Worse is to come.]]></content:encoded>
+            <category>遠い分野</category>
+            <enclosure length="0" type="jpeg" url="https://substackcdn.com/image/fetch/$s_!DULF!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fad89bf43-c9d5-4562-b1be-836f85146c84_2000x1333.jpeg"/>
+        </item>
+        <item>
+            <title><![CDATA[[行政・政策] 【募集】NISTEP FUTURE(S) 2050 AWARD: Science Meets Art「2050年、いろんな「何か」と、いろんな自分を生きる。」（締切：2027年1月8日） | 科学技術・学術政策研究所 (NISTEP)]]></title>
+            <link>https://www.nistep.go.jp/archives/65023/</link>
+            <guid>https://www.nistep.go.jp/?p=65023</guid>
+            <pubDate>Wed, 02 Dec 2026 01:50:00 GMT</pubDate>
+            <description><![CDATA[科学技術・学術政策研究所（NISTEP）では、第12回科学技術予測調査を手がかりに、未来の暮らしや社会を表した作品と、調査の見方・見せ方を新しくする提案を募集します。 NISTEP FUTURE(S) 2050 AWARD: Science Meets Art テーマ：「2050年、いろんな「何か」と、いろんな自分を生きる。」 応募URL：https://nistep-futures2050.jp]]></description>
+            <content:encoded><![CDATA[科学技術・学術政策研究所（NISTEP）では、第12回科学技術予測調査を手がかりに、未来の暮らしや社会を表した作品と、調査の見方・見せ方を新しくする提案を募集します。 NISTEP FUTURE(S) 2050 AWARD: Science Meets Art テーマ：「2050年、いろんな「何か」と、いろんな自分を生きる。」 応募URL：https://nistep-futures2050.jp/（委託先ウェブサイト） 募集期間：2026年12月1日（火）〜2027年1月8日（金）正午 募集 ... 続きを読む]]></content:encoded>
+            <category>行政・政策</category>
+            <category>その他</category>
+            <enclosure length="0" type="gif" url="https://www.nistep.go.jp/wp/wp-content/uploads/bt_english.gif" height="28"/>
+        </item>
+        <item>
+            <title><![CDATA[[行政・政策] 定年制研究職員の公募について（令和８年１２月２日～令和９年１月２５日） | 科学技術・学術政策研究所 (NISTEP)]]></title>
+            <link>https://www.nistep.go.jp/archives/65047/</link>
+            <guid>https://www.nistep.go.jp/?p=65047</guid>
+            <pubDate>Wed, 02 Dec 2026 01:00:09 GMT</pubDate>
+            <description><![CDATA[定年制研究職員の公募のお知らせです。]]></description>
+            <content:encoded><![CDATA[定年制研究職員の公募のお知らせです。]]></content:encoded>
+            <category>行政・政策</category>
+            <category>採用情報</category>
+            <enclosure length="0" type="gif" url="https://www.nistep.go.jp/wp/wp-content/uploads/bt_english.gif" height="28"/>
+        </item>
+        <item>
+            <title><![CDATA[[遠い分野] The invention of the supermarket | The Works in Progress Newsletter]]></title>
+            <link>https://www.worksinprogress.news/p/the-invention-of-the-supermarket</link>
+            <guid>https://www.worksinprogress.news/p/the-invention-of-the-supermarket</guid>
+            <pubDate>Tue, 01 Dec 2026 13:55:01 GMT</pubDate>
+            <description><![CDATA[The first supermarkets were cold and impersonal. That was their virtue.]]></description>
+            <content:encoded><![CDATA[The first supermarkets were cold and impersonal. That was their virtue.]]></content:encoded>
+            <category>遠い分野</category>
+            <enclosure length="0" type="jpeg" url="https://substackcdn.com/image/fetch/$s_!UW-r!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5a17db10-b24f-4962-8eac-159490218cb8_2560x1707.jpeg"/>
+        </item>
+        <item>
+            <title><![CDATA[[遠い分野] The Launch of Our End-of-Year Fundraiser! | The Public Domain Review]]></title>
+            <link>https://publicdomainreview.org/blog/2026/12/launch-of-end-of-year-fundraiser-2026</link>
+            <guid>https://publicdomainreview.org/blog/2026/12/launch-of-end-of-year-fundraiser-2026</guid>
+            <pubDate>Tue, 01 Dec 2026 06:07:00 GMT</pubDate>
+            <description><![CDATA[Our End-of-Year Fundraiser is launched, and the new postcards theme will be The Mind.]]></description>
+            <content:encoded><![CDATA[Our End-of-Year Fundraiser is launched, and the new postcards theme will be The Mind.]]></content:encoded>
+            <category>遠い分野</category>
+            <enclosure length="0" type="jpg" url="https://pdr-assets.b-cdn.net/blog/2019/fundraiser-launch/postcards.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[[行政・政策] ミニストップ、メルカリ、ご当地Suicaでも。マイナカードの便利な使い方（マイナチャレンジのお知らせ） | デジタル庁]]></title>
+            <link>https://digital-gov.note.jp/n/na8a658bf5ff8</link>
+            <guid>https://digital-gov.note.jp/n/na8a658bf5ff8</guid>
+            <pubDate>Tue, 01 Dec 2026 00:55:13 GMT</pubDate>
+            <description><![CDATA[デジタル庁では、安全で確実な本人確認ができるよう、マイナカードのICチップを読み取る本人確認を、民間や行政のさまざまな場面に広げる取組を進めています。 今回、民間での本人確認の利用事例を知っていただくため、PRキャラクターのマイナちゃんが登場する動画シリーズ「マイナチャレンジ」を公開しました。本記事では、動画で紹介している本人確認での3つの事例と、安心して持ち歩ける仕組みをご紹介します。 マイナカ]]></description>
+            <content:encoded><![CDATA[デジタル庁では、安全で確実な本人確認ができるよう、マイナカードのICチップを読み取る本人確認を、民間や行政のさまざまな場面に広げる取組を進めています。 今回、民間での本人確認の利用事例を知っていただくため、PRキャラクターのマイナちゃんが登場する動画シリーズ「マイナチャレンジ」を公開しました。本記事では、動画で紹介している本人確認での3つの事例と、安心して持ち歩ける仕組みをご紹介します。 マイナカードでできる3つの「確認」 お店やサービスを利用するときには、年齢や本人であること、住んでいる地域などを確認する場面があります。マイナカードがあれば、こうした本人確認を手軽に、確実に行え]]></content:encoded>
+            <category>行政・政策</category>
+            <enclosure length="0" type="jpeg" url="https://assets.st-note.com/production/uploads/images/340575959/rectangle_large_type_2_f4b77139b4308a21072b787eaff36e83.jpeg?fit=bounds&amp;quality=85&amp;width=1280"/>
+        </item>
+        <item>
+            <title><![CDATA[[遠い分野] Submit a book review to Works in Progress | The Works in Progress Newsletter]]></title>
+            <link>https://www.worksinprogress.news/p/submit-a-book-review-to-works-in</link>
+            <guid>https://www.worksinprogress.news/p/submit-a-book-review-to-works-in</guid>
+            <pubDate>Mon, 30 Nov 2026 17:01:03 GMT</pubDate>
+            <description><![CDATA[Write for us]]></description>
+            <content:encoded><![CDATA[Write for us]]></content:encoded>
+            <category>遠い分野</category>
+            <enclosure length="0" type="jpeg" url="https://substackcdn.com/image/fetch/$s_!l2aQ!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,$fp_!0.4965:0.494:1.14!/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8298ebe1-312b-4610-8a0d-ece37f22b7a0_2168x1340.jpeg"/>
+        </item>
+        <item>
+            <title><![CDATA[[遠い分野] The world's best architect is in Lahore | The Works in Progress Newsletter]]></title>
+            <link>https://www.worksinprogress.news/p/the-greatest-architect-youve-never</link>
+            <guid>https://www.worksinprogress.news/p/the-greatest-architect-youve-never</guid>
+            <pubDate>Mon, 30 Nov 2026 14:13:04 GMT</pubDate>
+            <description><![CDATA[Traditional architecture is alive and well in Lahore. A photo essay of Kamil Khan Mumtaz’s greatest works.]]></description>
+            <content:encoded><![CDATA[Traditional architecture is alive and well in Lahore. A photo essay of Kamil Khan Mumtaz’s greatest works.]]></content:encoded>
+            <category>遠い分野</category>
+            <enclosure length="0" type="png" url="https://substackcdn.com/image/fetch/$s_!SjvC!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F034c0f81-3cfe-45be-a7a1-3a0bcf06142d_682x1024.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[論文・研究] Import AI 483: Google’s self-healing datacenter; autonomous electrical engineering; AI and the scientific method | Import AI ]]></title>
+            <link>https://jack-clark.net/2026/11/30/import-ai-483-googles-self-healing-datacenter-autonomous-electrical-engineering-ai-and-the-scientific-method/</link>
+            <guid>https://jack-clark.net/2026/11/30/import-ai-483-googles-self-healing-datacenter-autonomous-electrical-engineering-ai-and-the-scientific-method/</guid>
+            <pubDate>Mon, 30 Nov 2026 13:31:36 GMT</pubDate>
+            <description><![CDATA[Welcome to Import AI, a newsletter about AI research. Import AI runs on arXiv, cappuccinos, and feedback from readers. Subscribe now WorldLeague says powerful AI systems are beginning to get good a…]]></description>
+            <content:encoded><![CDATA[Welcome to Import AI, a newsletter about AI research. Import AI runs on arXiv, cappuccinos, and feedback from readers. Subscribe now WorldLeague says powerful AI systems are beginning to get good a…]]></content:encoded>
+            <category>論文・研究</category>
+            <category>Uncategorized</category>
+            <enclosure length="0" type="png" height="258" url="https://i0.wp.com/jack-clark.net/wp-content/uploads/2026/11/https3A2F2Fsubstack-post-media.s3.amazonaws.com2Fpublic2Fimages2Fd6d17996-2bef-40a4-abe3-be72a0e8a227_258x258-4lVAqV.png?fit=258%2C258&amp;ssl=1" width="258"/>
+        </item>
+        <item>
+            <title><![CDATA[[遠い分野] Reading List 11/28/2026 | Construction Physics]]></title>
+            <link>https://www.construction-physics.com/p/reading-list-11282026</link>
+            <guid>https://www.construction-physics.com/p/reading-list-11282026</guid>
+            <pubDate>Sat, 28 Nov 2026 18:16:29 GMT</pubDate>
+            <description><![CDATA[Prefab startup Boxabl’s struggles, Asian electricity demand, SpaceX’s “Starmind” satellite constellation, Anthropic’s internal compute use, and more.]]></description>
+            <content:encoded><![CDATA[Prefab startup Boxabl’s struggles, Asian electricity demand, SpaceX’s “Starmind” satellite constellation, Anthropic’s internal compute use, and more.]]></content:encoded>
+            <category>遠い分野</category>
+            <enclosure length="0" type="png" url="https://substackcdn.com/image/fetch/$s_!gHDa!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3a383b6d-de0d-48c5-9ed2-25f46177f9ad_615x414.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[遠い分野] AIでしか生み出せない価値とは何か ― 4つの壁と8つの価値創造 | ニューロサイエンスとマーケティングの間 - Between Neuroscience and Marketing]]></title>
+            <link>https://kaz-ataka.hatenablog.com/entry/2026/11/28/085335</link>
+            <guid>https://kaz-ataka.hatenablog.com/entry/2026/11/28/085335</guid>
+            <pubDate>Fri, 27 Nov 2026 23:53:35 GMT</pubDate>
+            <description><![CDATA[Meguro River, in the uppermost reaches of the Shimanto River, Shikoku, Japan. Leica M10-P, Summilux-M 50mm f/1.4 ASPH., RAW.AIはすごい。そう感じていない人は、僕の周りにはもうほとんどいない。ちょっと指示を出せばメールの返信を書いてくれる。かなり面倒な分析も、こういうことをや]]></description>
+            <content:encoded><![CDATA[Meguro River, in the uppermost reaches of the Shimanto River, Shikoku, Japan. Leica M10-P, Summilux-M 50mm f/1.4 ASPH., RAW.AIはすごい。そう感じていない人は、僕の周りにはもうほとんどいない。ちょっと指示を出せばメールの返信を書いてくれる。かなり面倒な分析も、こういうことをやりたいと伝えれば、それなりのものが出てくる。人間が短時間ではとても読み切れない量の資料も、一瞬で要約してくれる。かつては知的生産の基礎技能の一つだった会議のメモ取りすら、若い人たちの間ではAIに任せる…]]></content:encoded>
+            <category>遠い分野</category>
+            <enclosure length="0" type="jpg" url="https://cdn.image.st-hatena.com/image/scale/42787d4b2f5cf738996f8bdb7e5610ab88beb08b/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fk%2Fkaz_ataka%2F20261121%2F20261121150642.jpg" alt="AIでしか生み出せない価値とは何か ― 4つの壁と8つの価値創造 - ニューロサイエンスとマーケティングの間 - Between Neuroscience and Marketing"/>
+        </item>
+        <item>
+            <title><![CDATA[[遠い分野] The Invention Algorithm | Construction Physics]]></title>
+            <link>https://www.construction-physics.com/p/the-invention-algorithm</link>
+            <guid>https://www.construction-physics.com/p/the-invention-algorithm</guid>
+            <pubDate>Fri, 27 Nov 2026 15:58:24 GMT</pubDate>
+            <description><![CDATA[As I noted in my last essay, I increasingly think that the process of creating new technologies is usefully thought of as a search process — the would-be inventor must sift through a huge mass of poss]]></description>
+            <content:encoded><![CDATA[As I noted in my last essay, I increasingly think that the process of creating new technologies is usefully thought of as a search process — the would-be inventor must sift through a huge mass of possibilities and pluck out from within it the specific arrangement of phenomena, parts, and components that actually performs some useful function.]]></content:encoded>
+            <category>遠い分野</category>
+            <enclosure length="0" type="png" url="https://substackcdn.com/image/fetch/$s_!KZ5t!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fdd02594c-a052-4013-9c1b-0a3dfd7dc357_2048x1358.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[行政・政策] 博士人材追跡調査 -第6次報告書-[NISTEP REPORT No.215]を公表しました(11/27) | 科学技術・学術政策研究所 (NISTEP)]]></title>
+            <link>https://www.nistep.go.jp/archives/64992/</link>
+            <guid>https://www.nistep.go.jp/?p=64992</guid>
+            <pubDate>Fri, 27 Nov 2026 05:00:11 GMT</pubDate>
+            <description><![CDATA[社会情勢が目まぐるしく移り変わる現代において、経済成長の原動力となる科学技術力、イノベーション力を高めることは、先進国における喫緊の課題です。なかでもその中核となる研究開発を先導する博士人材の養成は、先進国におけるもっとも重要な課題のひとつとされています。しかし、研究力の担い手である「人材」については、若手研究者の安定的なポストの不足やキャリアパスの多様性の欠如など、若手研究者を取り巻く環境は厳し]]></description>
+            <content:encoded><![CDATA[社会情勢が目まぐるしく移り変わる現代において、経済成長の原動力となる科学技術力、イノベーション力を高めることは、先進国における喫緊の課題です。なかでもその中核となる研究開発を先導する博士人材の養成は、先進国におけるもっとも重要な課題のひとつとされています。しかし、研究力の担い手である「人材」については、若手研究者の安定的なポストの不足やキャリアパスの多様性の欠如など、若手研究者を取り巻く環境は厳しく、これが博士課程への進学率の低下や研究者の魅力の低下の一つの要因となっています。 そのため文部 ... 続きを読む]]></content:encoded>
+            <category>行政・政策</category>
+            <category>報道発表</category>
+            <enclosure length="0" type="gif" url="https://www.nistep.go.jp/wp/wp-content/uploads/bt_english.gif" height="28"/>
+        </item>
+    </channel>
+</rss>

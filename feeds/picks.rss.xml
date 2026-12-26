@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom">
+    <channel>
+        <title>RSS (今日)</title>
+        <link>https://higa4yama3.github.io/tech-blog-rss-feed/feeds/picks.atom.xml</link>
+        <description>毎日、棚ごとに1本ずつ。新しい記事のなかった棚は空けています</description>
+        <lastBuildDate>Sat, 26 Dec 2026 20:02:45 GMT</lastBuildDate>
+        <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
+        <generator>higa4yama3/tech-blog-rss-feed</generator>
+        <language>ja</language>
+        <image>
+            <title>RSS (今日)</title>
+            <url>https://higa4yama3.github.io/tech-blog-rss-feed/images/icon.png</url>
+            <link>https://higa4yama3.github.io/tech-blog-rss-feed/feeds/picks.atom.xml</link>
+        </image>
+        <copyright>higa4yama3/tech-blog-rss-feed</copyright>
+        <atom:link href="https://higa4yama3.github.io/tech-blog-rss-feed/feeds/picks.rss.xml" rel="self" type="application/rss+xml"/>
+        <item>
+            <title><![CDATA[[セキュリティ] AIエージェント型の攻撃フレームワークを指す用語「AOF」についてまとめてみた | piyolog]]></title>
+            <link>https://piyolog.hatenadiary.jp/entry/2026/12/27/020600</link>
+            <guid>https://piyolog.hatenadiary.jp/entry/2026/12/27/020600</guid>
+            <pubDate>Sat, 26 Dec 2026 17:06:00 GMT</pubDate>
+            <description><![CDATA[手口の分析 · AI の攻撃面
+2026年10月31日、GoogleはAIエージェントを使う攻撃のフレームワークを扱う記事の題名に「Agentic Offensive Frameworks」の語を使いました。略語の「AOF」とともに公的機関や企業の文書でも使われていますが、意図や指す対象は組織によって異なります。ここでは関連する情報をまとめます。 AOFとは何か AOF(Agentic Offen]]></description>
+            <content:encoded><![CDATA[手口の分析 · AI の攻撃面
+2026年10月31日、GoogleはAIエージェントを使う攻撃のフレームワークを扱う記事の題名に「Agentic Offensive Frameworks」の語を使いました。略語の「AOF」とともに公的機関や企業の文書でも使われていますが、意図や指す対象は組織によって異なります。ここでは関連する情報をまとめます。 AOFとは何か AOF(Agentic Offensive Framework)はLLMで動くAIエージェントを使い、偵察や脆弱性の悪用といった攻撃側の活動の段階を自動化するフレームワークを指して使われる呼び名。定義は各組織がそれぞれの言葉で示している(出典: 5, 37, 38)…]]></content:encoded>
+            <category>セキュリティ</category>
+            <enclosure length="0" type="png" url="https://cdn.image.st-hatena.com/image/scale/88c35f26cf3c8320d6024c6882c2ea552cd96f78/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fp%2Fpiyokango%2F20261227%2F20261227020259.png" alt="AIエージェント型の攻撃フレームワークを指す用語「AOF」についてまとめてみた - piyolog"/>
+        </item>
+        <item>
+            <title><![CDATA[[論文・研究] Auth2State: Benchmarking Personalized Privacy in LLM Agent Memory | arXiv（セキュリティ × LLM・エージェント）]]></title>
+            <link>https://arxiv.org/abs/2612.40465v1</link>
+            <guid>https://arxiv.org/abs/2612.40465v1</guid>
+            <pubDate>Thu, 24 Dec 2026 07:16:44 GMT</pubDate>
+            <description><![CDATA[作って確かめた
+Memory benchmarks for LLM agents test whether an assistant can remember what a user said, but rarely whether it may, and for how long. This authorization is personal and changes over time: use]]></description>
+            <content:encoded><![CDATA[作って確かめた
+Memory benchmarks for LLM agents test whether an assistant can remember what a user said, but rarely whether it may, and for how long. This authorization is personal and changes over time: users stop categories, delete facts and narrow consent, and time-limited memories expire. We introduce Auth2State (60 synthetic personas, 491 facts, 72 lifecycle events), which derives for every fact and day the memory state each user's evolving authorization permits, and audits the model's decisions, ]]></content:encoded>
+            <category>論文・研究</category>
+            <enclosure length="0" type="png" height="700" url="https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png" width="1200" alt="arXiv logo"/>
+        </item>
+        <item>
+            <title><![CDATA[[行政・政策] マイナンバーカードの普及と利活用に関するダッシュボードを更新しました | デジタル庁 新着・更新]]></title>
+            <link>https://www.digital.go.jp/resources/govdashboard/mynumber_card_penetration_usage</link>
+            <guid>c98058a5-663b-49de-893c-d27f17cb2ec4</guid>
+            <pubDate>Fri, 25 Dec 2026 06:00:00 GMT</pubDate>
+            <description><![CDATA[実証・データ
+デジタル庁は、デジタル社会形成の司令塔として、未来志向のDX（デジタル・トランスフォーメーション）を大胆に推進し、デジタル時代の官民のインフラを一気呵成に作り上げることを目指します。]]></description>
+            <content:encoded><![CDATA[実証・データ
+デジタル庁は、デジタル社会形成の司令塔として、未来志向のDX（デジタル・トランスフォーメーション）を大胆に推進し、デジタル時代の官民のインフラを一気呵成に作り上げることを目指します。]]></content:encoded>
+            <category>行政・政策</category>
+            <category>資料</category>
+            <enclosure length="0" type="png" url="https://www.digital.go.jp/themes/custom/gov_theme_da_2023/assets/images/ogp.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[遠い分野] Top Construction Physics Posts of 2026, and Suggest a Post Idea | Construction Physics]]></title>
+            <link>https://www.construction-physics.com/p/top-construction-physics-posts-of</link>
+            <guid>https://www.construction-physics.com/p/top-construction-physics-posts-of</guid>
+            <pubDate>Sat, 26 Dec 2026 13:37:13 GMT</pubDate>
+            <description><![CDATA[Construction Physics is taking a brief holiday break from the normal reading list this week.]]></description>
+            <content:encoded><![CDATA[Construction Physics is taking a brief holiday break from the normal reading list this week.]]></content:encoded>
+            <category>遠い分野</category>
+            <enclosure length="0" type="image/jpg%3Fv%3D175918144%26version%3D9" url="https://substackcdn.com/image/fetch/$s_!nRXT!,f_auto,q_auto:best,fl_progressive:steep/https%3A%2F%2Fconstructionphysics.substack.com%2Ftwitter%2Fsubscribe-card.jpg%3Fv%3D175918144%26version%3D9"/>
+        </item>
+        <item>
+            <title><![CDATA[[遠い分野] 750-Year-Old Key Lime Found in Ancient Cave | Nautilus]]></title>
+            <link>https://nautil.us/750-year-old-key-lime-found-in-ancient-cave-1287874/</link>
+            <guid>https://nautil.us/?p=1287874</guid>
+            <pubDate>Sat, 26 Dec 2026 13:00:00 GMT</pubDate>
+            <description><![CDATA[Key limes aren’t from the Florida Keys]]></description>
+            <content:encoded><![CDATA[Key limes aren’t from the Florida Keys]]></content:encoded>
+            <category>遠い分野</category>
+            <category>History</category>
+            <enclosure length="0" type="jpg" height="900" url="https://lede-admin.nautil.us/wp-content/uploads/sites/70/2026/12/old-lime-thumb.jpg" width="1600"/>
+        </item>
+    </channel>
+</rss>

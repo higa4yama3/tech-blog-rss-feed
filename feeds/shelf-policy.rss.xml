@@ -1,0 +1,327 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom">
+    <channel>
+        <title>RSS (行政・政策)</title>
+        <link>https://higa4yama3.github.io/tech-blog-rss-feed/feeds/shelf-policy.atom.xml</link>
+        <description>デジタル庁をはじめ、省庁の報告書や意見募集、検討会の資料。1か月は効きます</description>
+        <lastBuildDate>Sat, 26 Dec 2026 20:02:45 GMT</lastBuildDate>
+        <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
+        <generator>higa4yama3/tech-blog-rss-feed</generator>
+        <language>ja</language>
+        <image>
+            <title>RSS (行政・政策)</title>
+            <url>https://higa4yama3.github.io/tech-blog-rss-feed/images/icon.png</url>
+            <link>https://higa4yama3.github.io/tech-blog-rss-feed/feeds/shelf-policy.atom.xml</link>
+        </image>
+        <copyright>higa4yama3/tech-blog-rss-feed</copyright>
+        <atom:link href="https://higa4yama3.github.io/tech-blog-rss-feed/feeds/shelf-policy.rss.xml" rel="self" type="application/rss+xml"/>
+        <item>
+            <title><![CDATA[マイナンバーカードの普及と利活用に関するダッシュボードを更新しました | デジタル庁 新着・更新]]></title>
+            <link>https://www.digital.go.jp/resources/govdashboard/mynumber_card_penetration_usage</link>
+            <guid>c98058a5-663b-49de-893c-d27f17cb2ec4</guid>
+            <pubDate>Fri, 25 Dec 2026 06:00:00 GMT</pubDate>
+            <description><![CDATA[実証・データ
+デジタル庁は、デジタル社会形成の司令塔として、未来志向のDX（デジタル・トランスフォーメーション）を大胆に推進し、デジタル時代の官民のインフラを一気呵成に作り上げることを目指します。]]></description>
+            <content:encoded><![CDATA[実証・データ
+デジタル庁は、デジタル社会形成の司令塔として、未来志向のDX（デジタル・トランスフォーメーション）を大胆に推進し、デジタル時代の官民のインフラを一気呵成に作り上げることを目指します。]]></content:encoded>
+            <category>行政・政策</category>
+            <category>資料</category>
+            <enclosure length="0" type="png" url="https://www.digital.go.jp/themes/custom/gov_theme_da_2023/assets/images/ogp.png"/>
+        </item>
+        <item>
+            <title><![CDATA[企画競争：令和8年度マイナンバーカードを活用したエンタメチケット不正転売対策の業界標準化実証実験（プレイガイド横断での複数購入防止、生体認証入場、社会実装モデルの検証）を掲載しました | デジタル庁 新着・更新]]></title>
+            <link>https://www.digital.go.jp/procurement</link>
+            <guid>aaad5c5c-9dcc-43c9-bba3-d5793aebe6a5</guid>
+            <pubDate>Thu, 24 Dec 2026 06:00:00 GMT</pubDate>
+            <description><![CDATA[実証・データ
+デジタル庁の入札公告情報、公募情報等]]></description>
+            <content:encoded><![CDATA[実証・データ
+デジタル庁の入札公告情報、公募情報等]]></content:encoded>
+            <category>行政・政策</category>
+            <category>調達情報</category>
+            <enclosure length="0" type="png" url="https://www.digital.go.jp/themes/custom/gov_theme_da_2023/assets/images/ogp.png"/>
+        </item>
+        <item>
+            <title><![CDATA[第7回先進的AI利活用アドバイザリーボードの開催情報や会議資料を掲載しました | デジタル庁 新着・更新]]></title>
+            <link>https://www.digital.go.jp/councils/ai-advisory-board/583047cd-baad-4e0d-811c-06f6c8f8f71b</link>
+            <guid>464bfa53-7ecd-4342-a0e5-0a9114e9f507</guid>
+            <pubDate>Fri, 25 Dec 2026 06:03:50 GMT</pubDate>
+            <description><![CDATA[検討の過程
+デジタル庁は、デジタル社会形成の司令塔として、未来志向のDX（デジタル・トランスフォーメーション）を大胆に推進し、デジタル時代の官民のインフラを一気呵成に作り上げることを目指します。]]></description>
+            <content:encoded><![CDATA[検討の過程
+デジタル庁は、デジタル社会形成の司令塔として、未来志向のDX（デジタル・トランスフォーメーション）を大胆に推進し、デジタル時代の官民のインフラを一気呵成に作り上げることを目指します。]]></content:encoded>
+            <category>行政・政策</category>
+            <category>会議等</category>
+            <enclosure length="0" type="png" url="https://www.digital.go.jp/themes/custom/gov_theme_da_2023/assets/images/ogp.png"/>
+        </item>
+        <item>
+            <title><![CDATA[政府情報システムにおけるプライバシー・バイ・デザインに関する検討会 の開催情報を掲載しました | デジタル庁 新着・更新]]></title>
+            <link>https://www.digital.go.jp/councils/privacy_by_design</link>
+            <guid>4221167a-2547-49ee-8ad7-652d960be02d</guid>
+            <pubDate>Fri, 25 Dec 2026 06:00:00 GMT</pubDate>
+            <description><![CDATA[検討の過程
+デジタル庁は、デジタル社会形成の司令塔として、未来志向のDX（デジタル・トランスフォーメーション）を大胆に推進し、デジタル時代の官民のインフラを一気呵成に作り上げることを目指します。]]></description>
+            <content:encoded><![CDATA[検討の過程
+デジタル庁は、デジタル社会形成の司令塔として、未来志向のDX（デジタル・トランスフォーメーション）を大胆に推進し、デジタル時代の官民のインフラを一気呵成に作り上げることを目指します。]]></content:encoded>
+            <category>行政・政策</category>
+            <category>会議等</category>
+            <enclosure length="0" type="png" url="https://www.digital.go.jp/themes/custom/gov_theme_da_2023/assets/images/ogp.png"/>
+        </item>
+        <item>
+            <title><![CDATA[AI時代における自動運転車の社会的ルールの在り方検討サブワーキンググループ（第7回）の議事録を掲載しました | デジタル庁 新着・更新]]></title>
+            <link>https://www.digital.go.jp/councils/mobility-subworking-group/381811c5-6db7-4cca-82d9-58b059286d5e</link>
+            <guid>6145cdb5-2fb3-41fc-9206-08719f2e1eea</guid>
+            <pubDate>Thu, 24 Dec 2026 06:00:00 GMT</pubDate>
+            <description><![CDATA[検討の過程
+デジタル庁は、デジタル社会形成の司令塔として、未来志向のDX（デジタル・トランスフォーメーション）を大胆に推進し、デジタル時代の官民のインフラを一気呵成に作り上げることを目指します。]]></description>
+            <content:encoded><![CDATA[検討の過程
+デジタル庁は、デジタル社会形成の司令塔として、未来志向のDX（デジタル・トランスフォーメーション）を大胆に推進し、デジタル時代の官民のインフラを一気呵成に作り上げることを目指します。]]></content:encoded>
+            <category>行政・政策</category>
+            <category>会議等</category>
+            <enclosure length="0" type="png" url="https://www.digital.go.jp/themes/custom/gov_theme_da_2023/assets/images/ogp.png"/>
+        </item>
+        <item>
+            <title><![CDATA[経済安全保障ー理論とエビデンスで読み解く日本の針路ー | 独立行政法人経済産業研究所:更新情報]]></title>
+            <link>http://www.rieti.go.jp/jp/publications/summary/26120011.html</link>
+            <guid>http://www.rieti.go.jp/jp/publications/summary/26120011.html</guid>
+            <pubDate>Mon, 21 Dec 2026 06:30:00 GMT</pubDate>
+            <description><![CDATA[仕組みを掘る · 実証・データ
+経済産業研究所RIETI]]></description>
+            <content:encoded><![CDATA[仕組みを掘る · 実証・データ
+経済産業研究所RIETI]]></content:encoded>
+            <category>行政・政策</category>
+        </item>
+        <item>
+            <title><![CDATA[ガバメントクラウドとガバメントAI 源内で、AIの外側に引く6つの論理的境界 | デジタル庁]]></title>
+            <link>https://digital-gov.note.jp/n/nc3308cbf2d28</link>
+            <guid>https://digital-gov.note.jp/n/nc3308cbf2d28</guid>
+            <pubDate>Thu, 24 Dec 2026 07:06:29 GMT</pubDate>
+            <description><![CDATA[2026年11月18日から19日に開催された「CloudNative Days Winter 2026」に、デジタル庁はダイヤモンドスポンサーとして協賛しました。本イベントはクラウドネイティブムーブメントを牽引することを目的としたテックカンファレンスで、オンライン・現地あわせて1,141名が参加しました。 発表の概要 Day2（11月19日）には、デジタル庁 Chief Cloud Officer]]></description>
+            <content:encoded><![CDATA[2026年11月18日から19日に開催された「CloudNative Days Winter 2026」に、デジタル庁はダイヤモンドスポンサーとして協賛しました。本イベントはクラウドネイティブムーブメントを牽引することを目的としたテックカンファレンスで、オンライン・現地あわせて1,141名が参加しました。 発表の概要 Day2（11月19日）には、デジタル庁 Chief Cloud Officer 山本 教仁が「AIの外側に論理的境界を引く」と題して登壇し、ガバメントクラウドとガバメントAI 源内で、データの統制とAIの自律性をどう両立しているかを紹介しました。 ※この記事は、]]></content:encoded>
+            <category>行政・政策</category>
+            <enclosure length="0" type="png" url="https://assets.st-note.com/production/uploads/images/351459065/rectangle_large_type_2_1bb797063825a09320018ef93111d906.png?fit=bounds&amp;quality=85&amp;width=1280"/>
+        </item>
+        <item>
+            <title><![CDATA[マイナンバーカードの属性証明がブラウザで使える：DC API対応の実装・活用事例・申請手順 | デジタル庁]]></title>
+            <link>https://digital-gov.note.jp/n/nb7a1cd236c58</link>
+            <guid>https://digital-gov.note.jp/n/nb7a1cd236c58</guid>
+            <pubDate>Thu, 24 Dec 2026 04:33:52 GMT</pubDate>
+            <description><![CDATA[このたび、「スマートフォンのマイナンバーカード」のうちカード代替電磁的記録（属性証明機能）を非対面（オンライン）、かつ「クロスデバイス」で提示できるようになりました。 これまでも、カード代替電磁的記録を非対面で活用いただく場合には、モバイル端末のウォレット、具体的にはAppleウォレット（iPhone）やGoogle ウォレット（Android）に格納されたカード代替電磁的記録について、事業者が作]]></description>
+            <content:encoded><![CDATA[このたび、「スマートフォンのマイナンバーカード」のうちカード代替電磁的記録（属性証明機能）を非対面（オンライン）、かつ「クロスデバイス」で提示できるようになりました。 これまでも、カード代替電磁的記録を非対面で活用いただく場合には、モバイル端末のウォレット、具体的にはAppleウォレット（iPhone）やGoogle ウォレット（Android）に格納されたカード代替電磁的記録について、事業者が作成するネイティブアプリで属性情報の提示を受ける方法（In-App）と、モバイル端末のWebブラウザを介して事業者が運営するWebアプリケーションで属性情報の提示を受ける方法（In-Brows]]></content:encoded>
+            <category>行政・政策</category>
+            <enclosure length="0" type="png" url="https://assets.st-note.com/production/uploads/images/350048489/rectangle_large_type_2_095dfae56f5badd1125cfc6502cc84e0.png?fit=bounds&amp;quality=85&amp;width=1280"/>
+        </item>
+        <item>
+            <title><![CDATA[Labor Shortages, Skill Constraints, and Robot Adoption: Evidence from the Japanese National Innovation Survey | 独立行政法人経済産業研究所:更新情報]]></title>
+            <link>http://www.rieti.go.jp/jp/publications/summary/26120014.html</link>
+            <guid>http://www.rieti.go.jp/jp/publications/summary/26120014.html</guid>
+            <pubDate>Tue, 22 Dec 2026 02:30:00 GMT</pubDate>
+            <description><![CDATA[実証・データ
+この論文は、技術変化、ロボット導入、労働力不足、スキル制約、産業セクター、サービスセクターについて書かれています。RIETIディスカッション・ペーパー（DP）コーナーは、専門論文の形式でまとめられたフェローの研究成果を公開し、活発な議論を喚起することを目的としています。ポリシー・ディスカッション・ペーパーと比べて、より理論的・分析的・実証的な研究論文を収録しています。論文は、原則とし]]></description>
+            <content:encoded><![CDATA[実証・データ
+この論文は、技術変化、ロボット導入、労働力不足、スキル制約、産業セクター、サービスセクターについて書かれています。RIETIディスカッション・ペーパー（DP）コーナーは、専門論文の形式でまとめられたフェローの研究成果を公開し、活発な議論を喚起することを目的としています。ポリシー・ディスカッション・ペーパーと比べて、より理論的・分析的・実証的な研究論文を収録しています。論文は、原則として内部のレビュー・プロセスを経て掲載されます。当コーナーに掲載されている論文は、頻繁に改訂されています。論文に述べられている見解は執筆者個人の責任で発表するものであり、経済産業研究所としての見解を示すものではありません。]]></content:encoded>
+            <category>行政・政策</category>
+        </item>
+        <item>
+            <title><![CDATA[経営資源、成長への自信と企業成長の多様性：日本のスタートアップ企業に関する実証研究 | 独立行政法人経済産業研究所:更新情報]]></title>
+            <link>http://www.rieti.go.jp/jp/publications/nts/26e083.html</link>
+            <guid>http://www.rieti.go.jp/jp/publications/nts/26e083.html</guid>
+            <pubDate>Fri, 04 Dec 2026 06:00:00 GMT</pubDate>
+            <description><![CDATA[実証・データ
+ディスカッション・ペーパーの分析に基づいて、政策的含意を中心に簡潔にまとめたノンテクニカルサマリーの一覧です。経済産業研究所（RIETI）]]></description>
+            <content:encoded><![CDATA[実証・データ
+ディスカッション・ペーパーの分析に基づいて、政策的含意を中心に簡潔にまとめたノンテクニカルサマリーの一覧です。経済産業研究所（RIETI）]]></content:encoded>
+            <category>行政・政策</category>
+        </item>
+        <item>
+            <title><![CDATA[地域の政策環境が省エネルギー対策の選択に与える影響――日本の大規模オフィスビルを対象とした実証分析 | 独立行政法人経済産業研究所:更新情報]]></title>
+            <link>http://www.rieti.go.jp/jp/publications/nts/26e082.html</link>
+            <guid>http://www.rieti.go.jp/jp/publications/nts/26e082.html</guid>
+            <pubDate>Fri, 04 Dec 2026 04:20:00 GMT</pubDate>
+            <description><![CDATA[実証・データ
+ディスカッション・ペーパーの分析に基づいて、政策的含意を中心に簡潔にまとめたノンテクニカルサマリーの一覧です。経済産業研究所（RIETI）]]></description>
+            <content:encoded><![CDATA[実証・データ
+ディスカッション・ペーパーの分析に基づいて、政策的含意を中心に簡潔にまとめたノンテクニカルサマリーの一覧です。経済産業研究所（RIETI）]]></content:encoded>
+            <category>行政・政策</category>
+        </item>
+        <item>
+            <title><![CDATA[デジタル庁 2026年11月の活動報告 | デジタル庁]]></title>
+            <link>https://digital-gov.note.jp/n/nc3bffbf1e300</link>
+            <guid>https://digital-gov.note.jp/n/nc3bffbf1e300</guid>
+            <pubDate>Tue, 15 Dec 2026 02:30:00 GMT</pubDate>
+            <description><![CDATA[2026年11月のデジタル庁の政策、サービス、組織に関する主な活動、およびプロジェクトの進捗や成果について共有します。 2026年11月のタイムライン 11月2日：カード代替電磁的記録を利用するサービスを開始した事業者および事例一覧を更新 カード代替電磁的記録を利用するサービスを開始した事業者及び事例一覧を更新しました｜デジタル庁 11月2日：10月22日開催「AI・デジタル改革推進会議（第1回）]]></description>
+            <content:encoded><![CDATA[2026年11月のデジタル庁の政策、サービス、組織に関する主な活動、およびプロジェクトの進捗や成果について共有します。 2026年11月のタイムライン 11月2日：カード代替電磁的記録を利用するサービスを開始した事業者および事例一覧を更新 カード代替電磁的記録を利用するサービスを開始した事業者及び事例一覧を更新しました｜デジタル庁 11月2日：10月22日開催「AI・デジタル改革推進会議（第1回）」の議事録を掲載 AI・デジタル改革推進会議（第1回）の議事録を掲載しました｜デジタル庁 議事録（PDF／314KB） 11月2日：Visit Japan]]></content:encoded>
+            <category>行政・政策</category>
+            <enclosure length="0" type="png" url="https://assets.st-note.com/production/uploads/images/344669085/rectangle_large_type_2_202961f5d5dcd761af35beb7ac89a5a2.png?fit=bounds&amp;quality=85&amp;width=1280"/>
+        </item>
+        <item>
+            <title><![CDATA[特定分野の観光を産業として育てる仕組み：韓国の治癒観光産業育成法からの示唆 | 独立行政法人経済産業研究所:更新情報]]></title>
+            <link>http://www.rieti.go.jp/jp/columns/a01_0826.html</link>
+            <guid>http://www.rieti.go.jp/jp/columns/a01_0826.html</guid>
+            <pubDate>Fri, 25 Dec 2026 05:29:27 GMT</pubDate>
+            <description><![CDATA[仕組みを掘る
+「特定分野の観光を産業として育てる仕組み：韓国の治癒観光産業育成法からの示唆」は関口陽一フェローのコラムです。]]></description>
+            <content:encoded><![CDATA[仕組みを掘る
+「特定分野の観光を産業として育てる仕組み：韓国の治癒観光産業育成法からの示唆」は関口陽一フェローのコラムです。]]></content:encoded>
+            <category>行政・政策</category>
+            <enclosure length="0" type="jpg" url="https://www.rieti.go.jp/users/sekiguchi-yoichi/photo_fb.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[NISTEP注目科学技術2026データセット[NISTEP RESEARCH MATERIAL No. 003]を公表しました(12/25) | 科学技術・学術政策研究所 (NISTEP)]]></title>
+            <link>https://www.nistep.go.jp/archives/65272/</link>
+            <guid>https://www.nistep.go.jp/?p=65272</guid>
+            <pubDate>Fri, 25 Dec 2026 05:00:47 GMT</pubDate>
+            <description><![CDATA[科学技術・学術政策研究所（NISTEP）では、専門家が注目する科学技術等に関する調査を継続的に実施し、科学技術の変化の兆しや着眼点の変化の把握に取り組んでいます。 4回目となる2026年調査は、2026年3月26日から5月29日の間で、NISTEPが運用する専門家ネットワークを対象に実施し、1,107人から計2,727件の回答を得ました。その内訳は、注目科学技術1,212件、兆し科学技術697件に]]></description>
+            <content:encoded><![CDATA[科学技術・学術政策研究所（NISTEP）では、専門家が注目する科学技術等に関する調査を継続的に実施し、科学技術の変化の兆しや着眼点の変化の把握に取り組んでいます。 4回目となる2026年調査は、2026年3月26日から5月29日の間で、NISTEPが運用する専門家ネットワークを対象に実施し、1,107人から計2,727件の回答を得ました。その内訳は、注目科学技術1,212件、兆し科学技術697件に加えて、今回新たに調査対象とした社会変化の兆し818件です。 データセットには、各注目科学技術 ... 続きを読む]]></content:encoded>
+            <category>行政・政策</category>
+            <category>調査研究成果公表</category>
+            <enclosure length="0" type="gif" url="https://www.nistep.go.jp/wp/wp-content/uploads/bt_english.gif" height="28"/>
+        </item>
+        <item>
+            <title><![CDATA[UK approach to digital public infrastructure (DPI) | Government Digital Service]]></title>
+            <link>https://gds.blog.gov.uk/2026/12/22/uk-approach-to-digital-public-infrastructure-dpi/</link>
+            <guid>https://gds.blog.gov.uk/2026/12/22/uk-approach-to-digital-public-infrastructure-dpi/</guid>
+            <pubDate>Tue, 22 Dec 2026 10:05:46 GMT</pubDate>
+            <description><![CDATA[What is digital public infrastructure, and where does the UK stand? Our approach, what we've built and how we're sharing our experience with partners.]]></description>
+            <content:encoded><![CDATA[What is digital public infrastructure, and where does the UK stand? Our approach, what we've built and how we're sharing our experience with partners.]]></content:encoded>
+            <category>行政・政策</category>
+            <enclosure length="0" type="png" url="https://gds.blog.gov.uk/wp-content/uploads/sites/60/2026/12/Screenshot-2026-12-21-115244.png"/>
+        </item>
+        <item>
+            <title><![CDATA[Testing digital driving licences with verification providers | Government Digital Service]]></title>
+            <link>https://gds.blog.gov.uk/2026/12/16/testing-digital-driving-licences-with-verification-providers/</link>
+            <guid>https://gds.blog.gov.uk/2026/12/16/testing-digital-driving-licences-with-verification-providers/</guid>
+            <pubDate>Wed, 16 Dec 2026 16:52:08 GMT</pubDate>
+            <description><![CDATA[We brought digital verification providers together to test how the digital driving licence will be shared and checked. Here's what we learned.]]></description>
+            <content:encoded><![CDATA[We brought digital verification providers together to test how the digital driving licence will be shared and checked. Here's what we learned.]]></content:encoded>
+            <category>行政・政策</category>
+            <enclosure length="0" type="png" url="https://gds.blog.gov.uk/wp-content/uploads/sites/60/2026/12/Blog-image.png"/>
+        </item>
+        <item>
+            <title><![CDATA[COVID-19が日本企業の研究開発活動に及ぼした影響 ―民間企業の研究活動に関する調査と財務データによる分析― [DISCUSSION PAPER No.260]を公表しました(12/15) | 科学技術・学術政策研究所 (NISTEP)]]></title>
+            <link>https://www.nistep.go.jp/archives/65127/</link>
+            <guid>https://www.nistep.go.jp/?p=65127</guid>
+            <pubDate>Tue, 15 Dec 2026 05:00:39 GMT</pubDate>
+            <description><![CDATA[本稿では、NISTEP「民間企業の研究活動に関する調査」のパネルデータと企業財務データを用いて、COVID-19期における日本企業の財務環境および研究開発活動の変化を記述しています。 財務データによる分析の結果、2020年度には売上高・営業利益・営業キャッシュフローが減少し、特にBtoC企業において影響が大きくなりました。一方、一部の企業群では財務キャッシュフロー、借入金および現金同等物の増加が確]]></description>
+            <content:encoded><![CDATA[本稿では、NISTEP「民間企業の研究活動に関する調査」のパネルデータと企業財務データを用いて、COVID-19期における日本企業の財務環境および研究開発活動の変化を記述しています。 財務データによる分析の結果、2020年度には売上高・営業利益・営業キャッシュフローが減少し、特にBtoC企業において影響が大きくなりました。一方、一部の企業群では財務キャッシュフロー、借入金および現金同等物の増加が確認され、流動性確保に向けた対応が示唆されます。 民研調査データによる分析の結果、COVID-19への ... 続きを読む]]></content:encoded>
+            <category>行政・政策</category>
+            <category>調査研究成果公表</category>
+            <enclosure length="0" type="gif" url="https://www.nistep.go.jp/wp/wp-content/uploads/bt_english.gif" height="28"/>
+        </item>
+        <item>
+            <title><![CDATA[博士人材追跡調査 -第6次報告書-[NISTEP REPORT No.215]を公表しました(11/27) | 科学技術・学術政策研究所 (NISTEP)]]></title>
+            <link>https://www.nistep.go.jp/archives/64992/</link>
+            <guid>https://www.nistep.go.jp/?p=64992</guid>
+            <pubDate>Fri, 27 Nov 2026 05:00:11 GMT</pubDate>
+            <description><![CDATA[報告書・指針
+社会情勢が目まぐるしく移り変わる現代において、経済成長の原動力となる科学技術力、イノベーション力を高めることは、先進国における喫緊の課題です。なかでもその中核となる研究開発を先導する博士人材の養成は、先進国におけるもっとも重要な課題のひとつとされています。しかし、研究力の担い手である「人材」については、若手研究者の安定的なポストの不足やキャリアパスの多様性の欠如など、若手研究者を取り]]></description>
+            <content:encoded><![CDATA[報告書・指針
+社会情勢が目まぐるしく移り変わる現代において、経済成長の原動力となる科学技術力、イノベーション力を高めることは、先進国における喫緊の課題です。なかでもその中核となる研究開発を先導する博士人材の養成は、先進国におけるもっとも重要な課題のひとつとされています。しかし、研究力の担い手である「人材」については、若手研究者の安定的なポストの不足やキャリアパスの多様性の欠如など、若手研究者を取り巻く環境は厳しく、これが博士課程への進学率の低下や研究者の魅力の低下の一つの要因となっています。 そのため文部 ... 続きを読む]]></content:encoded>
+            <category>行政・政策</category>
+            <category>報道発表</category>
+            <enclosure length="0" type="gif" url="https://www.nistep.go.jp/wp/wp-content/uploads/bt_english.gif" height="28"/>
+        </item>
+        <item>
+            <title><![CDATA[��77��Ɨ��s���@�l�]�����x�ψ���]������@�c���T�v | ������ �z�[���y�[�W�V�����]]></title>
+            <link>https://www.soumu.go.jp/main_sosiki/singi/dokuritugyousei/02gyokan01_04000551.html</link>
+            <guid>https://www.soumu.go.jp/main_sosiki/singi/dokuritugyousei/02gyokan01_04000551.html</guid>
+            <pubDate>Thu, 24 Dec 2026 20:00:00 GMT</pubDate>
+            <description><![CDATA[��77��Ɨ��s���@�l�]�����x�ψ���]������@�c���T�v]]></description>
+            <content:encoded><![CDATA[��77��Ɨ��s���@�l�]�����x�ψ���]������@�c���T�v]]></content:encoded>
+            <category>行政・政策</category>
+            <enclosure length="0" type="jpg" url="https://www.soumu.go.jp/main_content/000372150.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[��59��Ɨ��s���@�l�]�����x�ψ���@�c���T�v | ������ �z�[���y�[�W�V�����]]></title>
+            <link>https://www.soumu.go.jp/main_sosiki/singi/dokuritugyousei/02gyokan01_04000550.html</link>
+            <guid>https://www.soumu.go.jp/main_sosiki/singi/dokuritugyousei/02gyokan01_04000550.html</guid>
+            <pubDate>Thu, 24 Dec 2026 20:00:00 GMT</pubDate>
+            <description><![CDATA[��59��Ɨ��s���@�l�]�����x�ψ���@�c���T�v]]></description>
+            <content:encoded><![CDATA[��59��Ɨ��s���@�l�]�����x�ψ���@�c���T�v]]></content:encoded>
+            <category>行政・政策</category>
+            <enclosure length="0" type="jpg" url="https://www.soumu.go.jp/main_content/000372150.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[���䑍����b�t�c��L�҉�̊T�v | ������ �z�[���y�[�W�V�����]]></title>
+            <link>https://www.soumu.go.jp/menu_news/kaiken/01koho01_02001605.html</link>
+            <guid>https://www.soumu.go.jp/menu_news/kaiken/01koho01_02001605.html</guid>
+            <pubDate>Thu, 24 Dec 2026 20:00:00 GMT</pubDate>
+            <description><![CDATA[���䑍����b�t�c��L�҉�̊T�v]]></description>
+            <content:encoded><![CDATA[���䑍����b�t�c��L�҉�̊T�v]]></content:encoded>
+            <category>行政・政策</category>
+            <enclosure length="0" type="jpg" url="https://www.soumu.go.jp/main_content/000372150.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[�}�C�i�|�[�^���̈ꕔ�@�\��~�ɔ����e��葱���ւ̉e���ɂ��� | ������ �z�[���y�[�W�V�����]]></title>
+            <link>https://www.soumu.go.jp/menu_kyotsuu/important/kinkyu02_000691.html</link>
+            <guid>https://www.soumu.go.jp/menu_kyotsuu/important/kinkyu02_000691.html</guid>
+            <pubDate>Thu, 24 Dec 2026 20:00:00 GMT</pubDate>
+            <description><![CDATA[デジタル庁が運営する「マイナポータル」において、不正アクセスが検知されたため、現在、一部機能が停止されています。 総務省が所管する手続きへの影響については、各制度・手続きのページをご確認ください。  マイナポータルによる転出・転入手続について]]></description>
+            <content:encoded><![CDATA[デジタル庁が運営する「マイナポータル」において、不正アクセスが検知されたため、現在、一部機能が停止されています。 総務省が所管する手続きへの影響については、各制度・手続きのページをご確認ください。  マイナポータルによる転出・転入手続について]]></content:encoded>
+            <category>行政・政策</category>
+            <enclosure length="0" type="jpg" url="https://www.soumu.go.jp/main_content/000372150.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[�ߘa8�N�x�␳�\�Z�i��2���j�ɔ����Ή��� | ������ �z�[���y�[�W�V�����]]></title>
+            <link>https://www.soumu.go.jp/menu_news/s-news/01zaisei02_02000432.html</link>
+            <guid>https://www.soumu.go.jp/menu_news/s-news/01zaisei02_02000432.html</guid>
+            <pubDate>Thu, 24 Dec 2026 20:00:00 GMT</pubDate>
+            <description><![CDATA[�ߘa8�N�x�␳�\�Z�i��2���j�ɔ����Ή���]]></description>
+            <content:encoded><![CDATA[�ߘa8�N�x�␳�\�Z�i��2���j�ɔ����Ή���]]></content:encoded>
+            <category>行政・政策</category>
+            <enclosure length="0" type="jpg" url="https://www.soumu.go.jp/main_content/000372150.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[日本版バイ・ドール条項適用出願と一般出願の権利化・発明価値の比較分析 ― 2015～2019年の国内特許出願を対象として ― [DISCUSSION PAPER No.262]を公表しました(12/23) | 科学技術・学術政策研究所 (NISTEP)]]></title>
+            <link>https://www.nistep.go.jp/archives/65191/</link>
+            <guid>https://www.nistep.go.jp/?p=65191</guid>
+            <pubDate>Wed, 23 Dec 2026 05:00:18 GMT</pubDate>
+            <description><![CDATA[本稿では、2015～2019年を分析対象期間とし、日本国内の特許出願のうち、日本版バイ・ドール条項が適用された出願（JBD群）12,266件と、一般出願（一般群）61,114件を比較しました。一般群については、分析年、出願経路（国内直接出願またはPCT経由国内移行出願）および国際特許分類（IPC）のサブクラスを層化条件として、JBD群に対応する一般出願を無作為に抽出しました。その上で、権利化指標お]]></description>
+            <content:encoded><![CDATA[本稿では、2015～2019年を分析対象期間とし、日本国内の特許出願のうち、日本版バイ・ドール条項が適用された出願（JBD群）12,266件と、一般出願（一般群）61,114件を比較しました。一般群については、分析年、出願経路（国内直接出願またはPCT経由国内移行出願）および国際特許分類（IPC）のサブクラスを層化条件として、JBD群に対応する一般出願を無作為に抽出しました。その上で、権利化指標および特許情報から把握できる発明価値の代理指標について、両群の差を統計的に検証しました。 その結果、J ... 続きを読む]]></content:encoded>
+            <category>行政・政策</category>
+            <category>調査研究成果公表</category>
+            <enclosure length="0" type="gif" url="https://www.nistep.go.jp/wp/wp-content/uploads/bt_english.gif" height="28"/>
+        </item>
+        <item>
+            <title><![CDATA[「STI Horizon（エスティーアイ ホライズン）」誌2026冬号を公表しました。（12/21） | 科学技術・学術政策研究所 (NISTEP)]]></title>
+            <link>https://www.nistep.go.jp/archives/65228/</link>
+            <guid>https://www.nistep.go.jp/?p=65228</guid>
+            <pubDate>Mon, 21 Dec 2026 01:00:40 GMT</pubDate>
+            <description><![CDATA[科学技術・学術政策研究所（NISTEP）では、STI Horizon 2026冬号（Vol.12 No.4）を公表しました。 九大OIP 株式会社 代表取締役 大西 晋嗣 氏インタビュー、２次元汎用CADソフトウェアから出力されたPDF形式図面の解析による大学空間情報の構造化、THE世界大学ランキングWUR 3.0は研究力評価をどう変えたか、スマートフォンとの付き合い方はAIでどう変わるのかなど、]]></description>
+            <content:encoded><![CDATA[科学技術・学術政策研究所（NISTEP）では、STI Horizon 2026冬号（Vol.12 No.4）を公表しました。 九大OIP 株式会社 代表取締役 大西 晋嗣 氏インタビュー、２次元汎用CADソフトウェアから出力されたPDF形式図面の解析による大学空間情報の構造化、THE世界大学ランキングWUR 3.0は研究力評価をどう変えたか、スマートフォンとの付き合い方はAIでどう変わるのかなど、科学技術・イノベーション政策に資する情報を幅広く掲載しています。 詳細については、以下のリンクより御 ... 続きを読む]]></content:encoded>
+            <category>行政・政策</category>
+            <category>調査研究成果公表</category>
+            <enclosure length="0" type="gif" url="https://www.nistep.go.jp/wp/wp-content/uploads/bt_english.gif" height="28"/>
+        </item>
+        <item>
+            <title><![CDATA[Making difficult processes easier, one service at a time | Government Digital Service]]></title>
+            <link>https://gds.blog.gov.uk/2026/12/16/making-difficult-processes-easier-one-service-at-a-time/</link>
+            <guid>https://gds.blog.gov.uk/2026/12/16/making-difficult-processes-easier-one-service-at-a-time/</guid>
+            <pubDate>Wed, 16 Dec 2026 12:51:48 GMT</pubDate>
+            <description><![CDATA[The CustomerFirst team shares how 2 new government partnerships are helping make public services simpler, including early results from transforming a HM Land Registry service in just 7 weeks.]]></description>
+            <content:encoded><![CDATA[The CustomerFirst team shares how 2 new government partnerships are helping make public services simpler, including early results from transforming a HM Land Registry service in just 7 weeks.]]></content:encoded>
+            <category>行政・政策</category>
+            <enclosure length="0" type="jpg" url="https://gds.blog.gov.uk/wp-content/uploads/sites/60/2026/12/HMLR-and-SLC-blog-post.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[ミニストップ、メルカリ、ご当地Suicaでも。マイナカードの便利な使い方（マイナチャレンジのお知らせ） | デジタル庁]]></title>
+            <link>https://digital-gov.note.jp/n/na8a658bf5ff8</link>
+            <guid>https://digital-gov.note.jp/n/na8a658bf5ff8</guid>
+            <pubDate>Tue, 01 Dec 2026 00:55:13 GMT</pubDate>
+            <description><![CDATA[デジタル庁では、安全で確実な本人確認ができるよう、マイナカードのICチップを読み取る本人確認を、民間や行政のさまざまな場面に広げる取組を進めています。 今回、民間での本人確認の利用事例を知っていただくため、PRキャラクターのマイナちゃんが登場する動画シリーズ「マイナチャレンジ」を公開しました。本記事では、動画で紹介している本人確認での3つの事例と、安心して持ち歩ける仕組みをご紹介します。 マイナカ]]></description>
+            <content:encoded><![CDATA[デジタル庁では、安全で確実な本人確認ができるよう、マイナカードのICチップを読み取る本人確認を、民間や行政のさまざまな場面に広げる取組を進めています。 今回、民間での本人確認の利用事例を知っていただくため、PRキャラクターのマイナちゃんが登場する動画シリーズ「マイナチャレンジ」を公開しました。本記事では、動画で紹介している本人確認での3つの事例と、安心して持ち歩ける仕組みをご紹介します。 マイナカードでできる3つの「確認」 お店やサービスを利用するときには、年齢や本人であること、住んでいる地域などを確認する場面があります。マイナカードがあれば、こうした本人確認を手軽に、確実に行え]]></content:encoded>
+            <category>行政・政策</category>
+            <enclosure length="0" type="jpeg" url="https://assets.st-note.com/production/uploads/images/340575959/rectangle_large_type_2_f4b77139b4308a21072b787eaff36e83.jpeg?fit=bounds&amp;quality=85&amp;width=1280"/>
+        </item>
+        <item>
+            <title><![CDATA[Holding ourselves to account: how CustomerFirst stays on track | Government Digital Service]]></title>
+            <link>https://gds.blog.gov.uk/2026/12/08/holding-ourselves-to-account-how-customerfirst-stays-on-track/</link>
+            <guid>https://gds.blog.gov.uk/2026/12/08/holding-ourselves-to-account-how-customerfirst-stays-on-track/</guid>
+            <pubDate>Tue, 08 Dec 2026 12:26:25 GMT</pubDate>
+            <description><![CDATA[The CustomerFirst team shares what it has learned from setting ambitious goals, staying accountable and course-correcting early, and what other teams might take from its approach.]]></description>
+            <content:encoded><![CDATA[The CustomerFirst team shares what it has learned from setting ambitious goals, staying accountable and course-correcting early, and what other teams might take from its approach.]]></content:encoded>
+            <category>行政・政策</category>
+            <enclosure length="0" type="jpeg" url="https://gds.blog.gov.uk/wp-content/uploads/sites/60/2026/12/Olivers-blog-picture.jpeg"/>
+        </item>
+    </channel>
+</rss>

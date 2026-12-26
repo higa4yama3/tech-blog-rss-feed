@@ -1,0 +1,723 @@
+{
+    "version": "https://jsonfeed.org/version/1",
+    "title": "RSS (セキュリティ)",
+    "home_page_url": "https://higa4yama3.github.io/tech-blog-rss-feed/feeds/shelf-security.atom.xml",
+    "feed_url": "https://higa4yama3.github.io/tech-blog-rss-feed/feeds/shelf-security.json",
+    "description": "注意喚起と、手口を追った記事。半日もすれば古くなるので、今日のうちに",
+    "icon": "https://higa4yama3.github.io/tech-blog-rss-feed/images/icon.png",
+    "items": [
+        {
+            "id": "https://piyolog.hatenadiary.jp/entry/2026/12/27/020600",
+            "content_html": "手口の分析 · AI の攻撃面\n2026年10月31日、GoogleはAIエージェントを使う攻撃のフレームワークを扱う記事の題名に「Agentic Offensive Frameworks」の語を使いました。略語の「AOF」とともに公的機関や企業の文書でも使われていますが、意図や指す対象は組織によって異なります。ここでは関連する情報をまとめます。 AOFとは何か AOF(Agentic Offensive Framework)はLLMで動くAIエージェントを使い、偵察や脆弱性の悪用といった攻撃側の活動の段階を自動化するフレームワークを指して使われる呼び名。定義は各組織がそれぞれの言葉で示している(出典: 5, 37, 38)…",
+            "url": "https://piyolog.hatenadiary.jp/entry/2026/12/27/020600",
+            "title": "AIエージェント型の攻撃フレームワークを指す用語「AOF」についてまとめてみた | piyolog",
+            "summary": "手口の分析 · AI の攻撃面\n2026年10月31日、GoogleはAIエージェントを使う攻撃のフレームワークを扱う記事の題名に「Agentic Offensive Frameworks」の語を使いました。略語の「AOF」とともに公的機関や企業の文書でも使われていますが、意図や指す対象は組織によって異なります。ここでは関連する情報をまとめます。 AOFとは何か AOF(Agentic Offen",
+            "image": {
+                "url": "https://cdn.image.st-hatena.com/image/scale/88c35f26cf3c8320d6024c6882c2ea552cd96f78/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fp%2Fpiyokango%2F20261227%2F20261227020259.png",
+                "alt": "AIエージェント型の攻撃フレームワークを指す用語「AOF」についてまとめてみた - piyolog",
+                "type": "png"
+            },
+            "date_modified": "2026-12-26T17:06:00.000Z",
+            "date_published": "2026-12-26T17:06:00.000Z",
+            "tags": [
+                "セキュリティ"
+            ],
+            "_custom": {
+                "hatenaCount": 0,
+                "originalTitle": "AIエージェント型の攻撃フレームワークを指す用語「AOF」についてまとめてみた",
+                "blogTitle": "piyolog",
+                "blogLink": "https://piyolog.hatenadiary.jp/",
+                "blogLinkMd5Hash": "eff6530d5b1e50c03551aa38ef478f65",
+                "favicon": "https://piyolog.hatenadiary.jp/icon/favicon",
+                "genericImage": false,
+                "distinctSummary": true,
+                "pickReason": "手口の分析 · AI の攻撃面",
+                "shelf": "security",
+                "shelfLabel": "セキュリティ",
+                "sourceLabel": "piyolog",
+                "score": 2.952,
+                "signals": [
+                    "手口の分析",
+                    "AI の攻撃面"
+                ],
+                "penalties": []
+            }
+        },
+        {
+            "id": "https://piyolog.hatenadiary.jp/entry/2026/12/27/011149",
+            "content_html": "手口の分析\n2026年12月24日、ベネッセは一部の会員サイトで不正なアクセスを検知したとして個人向けと学校向けの全てのデジタルサービスを停止すると公表しました。ここでは関連する情報をまとめます。 個人向けと学校向けの全デジタルサービス停止 ベネッセコーポレーションは12月24日、一部会員サイトで不正なアクセスを検知し、安全確認のため個人向けと学校向けの全てのデジタルサービスを停止すると公表。詳細は調査中としている*1 (出典: 1)。停止の開始時刻や再開の見込みはサービスごとに異なる。学校向けにC4thなどを提供するEDUCOMも一部のサービスを停止した。主な状況は次のとおり(出典: 1, 2, 3, …",
+            "url": "https://piyolog.hatenadiary.jp/entry/2026/12/27/011149",
+            "title": "ベネッセの会員サイトへの不正アクセスについてまとめてみた | piyolog",
+            "summary": "手口の分析\n2026年12月24日、ベネッセは一部の会員サイトで不正なアクセスを検知したとして個人向けと学校向けの全てのデジタルサービスを停止すると公表しました。ここでは関連する情報をまとめます。 個人向けと学校向けの全デジタルサービス停止 ベネッセコーポレーションは12月24日、一部会員サイトで不正なアクセスを検知し、安全確認のため個人向けと学校向けの全てのデジタルサービスを停止すると公表。詳細",
+            "image": {
+                "url": "https://cdn.image.st-hatena.com/image/scale/b91f3b0e1974f4255c87ab6941c5243fd9927615/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fp%2Fpiyokango%2F20261227%2F20261227011224.png",
+                "alt": "ベネッセの会員サイトへの不正アクセスについてまとめてみた - piyolog",
+                "type": "png"
+            },
+            "date_modified": "2026-12-26T16:11:49.000Z",
+            "date_published": "2026-12-26T16:11:49.000Z",
+            "tags": [
+                "セキュリティ"
+            ],
+            "_custom": {
+                "hatenaCount": 0,
+                "originalTitle": "ベネッセの会員サイトへの不正アクセスについてまとめてみた",
+                "blogTitle": "piyolog",
+                "blogLink": "https://piyolog.hatenadiary.jp/",
+                "blogLinkMd5Hash": "eff6530d5b1e50c03551aa38ef478f65",
+                "favicon": "https://piyolog.hatenadiary.jp/icon/favicon",
+                "genericImage": false,
+                "distinctSummary": true,
+                "pickReason": "手口の分析",
+                "shelf": "security",
+                "shelfLabel": "セキュリティ",
+                "sourceLabel": "piyolog",
+                "score": 2.002,
+                "signals": [
+                    "手口の分析"
+                ],
+                "penalties": []
+            }
+        },
+        {
+            "id": "https://piyolog.hatenadiary.jp/entry/2026/12/27/010343",
+            "content_html": "手口の分析\n2026年12月25日、外交に関わる国会関係者やジャーナリストらを標的にした、北朝鮮の攻撃グループKimsukyとみられるサイバー攻撃が相次いでいると報じられました。ここでは関連する情報をまとめます。 2026年に日本を狙った攻撃の観測 2026年は上半期以降に日本を狙った攻撃の観測が公表、報道されている(出典: 1, 5, 8, 9)。国会関係者らを狙う攻撃は12月も続いているとされる(出典: 8, 9)。国会関係者らを狙う攻撃では関係者を名乗るメールで信用させ、文書に見せかけたファイルを開かせるとされる(出典: 8, 9)。ENKI、JPCERT/CC、Geniansが分析した攻撃ではLN…",
+            "url": "https://piyolog.hatenadiary.jp/entry/2026/12/27/010343",
+            "title": "2026年に日本を狙ったKimsukyとみられる攻撃についてまとめてみた | piyolog",
+            "summary": "手口の分析\n2026年12月25日、外交に関わる国会関係者やジャーナリストらを標的にした、北朝鮮の攻撃グループKimsukyとみられるサイバー攻撃が相次いでいると報じられました。ここでは関連する情報をまとめます。 2026年に日本を狙った攻撃の観測 2026年は上半期以降に日本を狙った攻撃の観測が公表、報道されている(出典: 1, 5, 8, 9)。国会関係者らを狙う攻撃は12月も続いているとされ",
+            "image": {
+                "url": "https://cdn.image.st-hatena.com/image/scale/2b1df4de6260219a1c34f50ceb0a6d0831fab9cf/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fp%2Fpiyokango%2F20261227%2F20261227005312.png",
+                "alt": "2026年に日本を狙ったKimsukyとみられる攻撃についてまとめてみた - piyolog",
+                "type": "png"
+            },
+            "date_modified": "2026-12-26T16:03:43.000Z",
+            "date_published": "2026-12-26T16:03:43.000Z",
+            "tags": [
+                "セキュリティ"
+            ],
+            "_custom": {
+                "hatenaCount": 0,
+                "originalTitle": "2026年に日本を狙ったKimsukyとみられる攻撃についてまとめてみた",
+                "blogTitle": "piyolog",
+                "blogLink": "https://piyolog.hatenadiary.jp/",
+                "blogLinkMd5Hash": "eff6530d5b1e50c03551aa38ef478f65",
+                "favicon": "https://piyolog.hatenadiary.jp/icon/favicon",
+                "genericImage": false,
+                "distinctSummary": true,
+                "pickReason": "手口の分析",
+                "shelf": "security",
+                "shelfLabel": "セキュリティ",
+                "sourceLabel": "piyolog",
+                "score": 1.986,
+                "signals": [
+                    "手口の分析"
+                ],
+                "penalties": []
+            }
+        },
+        {
+            "id": "https://piyolog.hatenadiary.jp/entry/2026/12/25/173726",
+            "content_html": "手口の分析\n2026年9月以降、不正アクセスを受けた組織が復旧や対策の後、あるいは対応の途中で改めて被害を公表する事例が相次いでいます。ここでは関連する情報をまとめます。 対策後や対応中にも被害を公表した組織 対象は2026年9月以降に公表された事案で、復旧や対策の後、または対応の途中で改めて不正アクセスが起きたか検知された事例から21組織を取り上げる。*1 当事者が一連の事案と説明するものや不審なアクセスの検知にとどまるものも含むため、21組織のすべてが2回の侵入を受けたものではない。21組織の最初の事案とその後の事案は次のとおり。 組織 最初の事案 その後の事案 2件の関係の説明 参考情報 デンマーク…",
+            "url": "https://piyolog.hatenadiary.jp/entry/2026/12/25/173726",
+            "title": "復旧や対策の後に再び攻撃にあったインシデント事例についてまとめてみた | piyolog",
+            "summary": "手口の分析\n2026年9月以降、不正アクセスを受けた組織が復旧や対策の後、あるいは対応の途中で改めて被害を公表する事例が相次いでいます。ここでは関連する情報をまとめます。 対策後や対応中にも被害を公表した組織 対象は2026年9月以降に公表された事案で、復旧や対策の後、または対応の途中で改めて不正アクセスが起きたか検知された事例から21組織を取り上げる。*1 当事者が一連の事案と説明するものや不審",
+            "image": {
+                "url": "https://cdn.image.st-hatena.com/image/scale/241dbeb024caf1cddd7bb4d9b704c2ca720fb6ec/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fp%2Fpiyokango%2F20261225%2F20261225172455.png",
+                "alt": "復旧や対策の後に再び攻撃にあったインシデント事例についてまとめてみた - piyolog",
+                "type": "png"
+            },
+            "date_modified": "2026-12-25T08:37:26.000Z",
+            "date_published": "2026-12-25T08:37:26.000Z",
+            "tags": [
+                "セキュリティ"
+            ],
+            "_custom": {
+                "hatenaCount": 30,
+                "originalTitle": "復旧や対策の後に再び攻撃にあったインシデント事例についてまとめてみた",
+                "blogTitle": "piyolog",
+                "blogLink": "https://piyolog.hatenadiary.jp/",
+                "blogLinkMd5Hash": "eff6530d5b1e50c03551aa38ef478f65",
+                "favicon": "https://piyolog.hatenadiary.jp/icon/favicon",
+                "genericImage": false,
+                "distinctSummary": true,
+                "pickReason": "手口の分析",
+                "shelf": "security",
+                "shelfLabel": "セキュリティ",
+                "sourceLabel": "piyolog",
+                "score": 0.323,
+                "signals": [
+                    "手口の分析"
+                ],
+                "penalties": []
+            }
+        },
+        {
+            "id": "https://piyolog.hatenadiary.jp/entry/2026/12/25/154345",
+            "content_html": "手口の分析\n2026年10月8日、AIペネトレーションテストツール「ARTEX」の開発者は悪用を受けて非公開にすると表明しましたが、GitHub上にはその後も多数の複製と派生版が残っています。複製にはバックドア入りのDockerイメージを参照するものがあり、派生版では脆弱性の公表も続いています。ここでは関連する情報をまとめます。 閉鎖後も増えたフォーク piyolog.hatenadiary.jp本家のリポジトリAutumn-27/ARTEXは12月24日時点で閲覧できず、10月8日の声明は開発者のプロフィールに掲載されている(出典: 1, 3)。FBIは11月13日の文書で、コミュニティのフォーク、現地…",
+            "url": "https://piyolog.hatenadiary.jp/entry/2026/12/25/154345",
+            "title": "GitHub上に残る「ARTEX」の複製と派生版についてまとめてみた | piyolog",
+            "summary": "手口の分析\n2026年10月8日、AIペネトレーションテストツール「ARTEX」の開発者は悪用を受けて非公開にすると表明しましたが、GitHub上にはその後も多数の複製と派生版が残っています。複製にはバックドア入りのDockerイメージを参照するものがあり、派生版では脆弱性の公表も続いています。ここでは関連する情報をまとめます。 閉鎖後も増えたフォーク piyolog.hatenadiary.jp",
+            "image": {
+                "url": "https://cdn.image.st-hatena.com/image/scale/712f2b27e671880f678934589ec5e9b65cbe0715/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fp%2Fpiyokango%2F20261225%2F20261225151538.png",
+                "alt": "GitHub上に残る「ARTEX」の複製と派生版についてまとめてみた - piyolog",
+                "type": "png"
+            },
+            "date_modified": "2026-12-25T06:43:45.000Z",
+            "date_published": "2026-12-25T06:43:45.000Z",
+            "tags": [
+                "セキュリティ"
+            ],
+            "_custom": {
+                "hatenaCount": 37,
+                "originalTitle": "GitHub上に残る「ARTEX」の複製と派生版についてまとめてみた",
+                "blogTitle": "piyolog",
+                "blogLink": "https://piyolog.hatenadiary.jp/",
+                "blogLinkMd5Hash": "eff6530d5b1e50c03551aa38ef478f65",
+                "favicon": "https://piyolog.hatenadiary.jp/icon/favicon",
+                "genericImage": false,
+                "distinctSummary": true,
+                "pickReason": "手口の分析",
+                "shelf": "security",
+                "shelfLabel": "セキュリティ",
+                "sourceLabel": "piyolog",
+                "score": 0.29,
+                "signals": [
+                    "手口の分析"
+                ],
+                "penalties": []
+            }
+        },
+        {
+            "id": "https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-el-nino-bringing-more-jumbo-squid-to-california.html",
+            "content_html": "Scientists are warning that this season’s El Nino will result in more jumbo squid off the Calfornia coast.",
+            "url": "https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-el-nino-bringing-more-jumbo-squid-to-california.html",
+            "title": "Friday Squid Blogging: El Nino Bringing More Jumbo Squid to California | Schneier on Security",
+            "summary": "Scientists are warning that this season’s El Nino will result in more jumbo squid off the Calfornia coast.",
+            "image": {
+                "url": "https://www.schneier.com/wp-content/uploads/2019/10/rss-32px.png",
+                "type": "png"
+            },
+            "date_modified": "2026-12-25T22:01:41.000Z",
+            "date_published": "2026-12-25T22:01:41.000Z",
+            "tags": [
+                "セキュリティ"
+            ],
+            "_custom": {
+                "hatenaCount": 0,
+                "originalTitle": "Friday Squid Blogging: El Nino Bringing More Jumbo Squid to California",
+                "blogTitle": "Schneier on Security",
+                "blogLink": "https://www.schneier.com/",
+                "blogLinkMd5Hash": "df5451acb1e064f47e303308b2fff2f9",
+                "favicon": "https://www.schneier.com/wp-content/uploads/2020/06/cropped-favicon-1-32x32.png",
+                "genericImage": true,
+                "distinctSummary": true,
+                "pickReason": "",
+                "shelf": "security",
+                "shelfLabel": "セキュリティ",
+                "sourceLabel": "Schneier on Security",
+                "score": 0.056,
+                "signals": [],
+                "penalties": [
+                    "定例の更新"
+                ]
+            }
+        },
+        {
+            "id": "https://www.schneier.com/blog/archives/2026/12/anthropics-222-cryptography-research-results.html",
+            "content_html": "Without fanfare or explanation, Anthropic created a Github repository with 222 cryptography research papers. Initial perusals aren’t very positive: Takeaway: AI-assisted theorem proving is genuinely useful for formalizing well-scoped mathematics, and some of the pure-math and complexity notes in this repository check out cleanly. What breaks down here is the gap between volume-driven headlines and engineering reality. In the theoretical notes, “public-key encryption from symmetric cryptography” ",
+            "url": "https://www.schneier.com/blog/archives/2026/12/anthropics-222-cryptography-research-results.html",
+            "title": "Anthropic’s 222 Cryptography Research Results | Schneier on Security",
+            "summary": "Without fanfare or explanation, Anthropic created a Github repository with 222 cryptography research papers. Initial perusals aren’t very positive: Takeaway: AI-assisted theorem proving is genuinely u",
+            "image": {
+                "url": "https://www.schneier.com/wp-content/uploads/2019/10/rss-32px.png",
+                "type": "png"
+            },
+            "date_modified": "2026-12-24T12:07:46.000Z",
+            "date_published": "2026-12-24T12:07:46.000Z",
+            "tags": [
+                "セキュリティ"
+            ],
+            "_custom": {
+                "hatenaCount": 0,
+                "originalTitle": "Anthropic’s 222 Cryptography Research Results",
+                "blogTitle": "Schneier on Security",
+                "blogLink": "https://www.schneier.com/",
+                "blogLinkMd5Hash": "df5451acb1e064f47e303308b2fff2f9",
+                "favicon": "https://www.schneier.com/wp-content/uploads/2020/06/cropped-favicon-1-32x32.png",
+                "genericImage": true,
+                "distinctSummary": true,
+                "pickReason": "",
+                "shelf": "security",
+                "shelfLabel": "セキュリティ",
+                "sourceLabel": "Schneier on Security",
+                "score": 0.04,
+                "signals": [],
+                "penalties": []
+            }
+        },
+        {
+            "id": "https://www.jpcert.or.jp/at/2026/at260042.html",
+            "content_html": "",
+            "url": "https://www.jpcert.or.jp/at/2026/at260042.html",
+            "title": "注意喚起: Movable Typeにおける複数の脆弱性（CVE-2026-139968、CVE-2026-144980、CVE-2026-150519、CVE-2026-154040）に関する注意喚起  (更新) | JPCERT/CC RSS Feed",
+            "image": {
+                "url": "https://www.jpcert.or.jp/common/image/ogp_image.jpg",
+                "type": "jpg"
+            },
+            "date_modified": "2026-12-24T07:40:00.000Z",
+            "date_published": "2026-12-24T07:40:00.000Z",
+            "tags": [
+                "セキュリティ"
+            ],
+            "_custom": {
+                "hatenaCount": 2,
+                "originalTitle": "注意喚起: Movable Typeにおける複数の脆弱性（CVE-2026-139968、CVE-2026-144980、CVE-2026-150519、CVE-2026-154040）に関する注意喚起  (更新)",
+                "blogTitle": "JPCERT/CC RSS Feed",
+                "blogLink": "https://www.jpcert.or.jp/",
+                "blogLinkMd5Hash": "682b1f1336d1bd4e60fccaea391f9afe",
+                "genericImage": true,
+                "distinctSummary": false,
+                "pickReason": "",
+                "shelf": "security",
+                "shelfLabel": "セキュリティ",
+                "sourceLabel": "JPCERT/CC",
+                "score": 0.031,
+                "signals": [],
+                "penalties": []
+            }
+        },
+        {
+            "id": "https://www.jpcert.or.jp/wr/2026/wr261223.html#23",
+            "content_html": "悪用を確認 · AI の攻撃面\nJPCERT/CCが「AIエージェントを用いた .NET Frameworkの脆弱性（CVE-2026-142748）の悪用事例」を公開",
+            "url": "https://www.jpcert.or.jp/wr/2026/wr261223.html#23",
+            "title": "Weekly Report: JPCERT/CCが「AIエージェントを用いた .NET Frameworkの脆弱性（CVE-2026-142748）の悪用事例」を公開 | JPCERT/CC RSS Feed",
+            "summary": "悪用を確認 · AI の攻撃面\nJPCERT/CCが「AIエージェントを用いた .NET Frameworkの脆弱性（CVE-2026-142748）の悪用事例」を公開",
+            "image": {
+                "url": "https://www.jpcert.or.jp/common/image/ogp_image.jpg",
+                "type": "jpg"
+            },
+            "date_modified": "2026-12-23T00:10:00.000Z",
+            "date_published": "2026-12-23T00:10:00.000Z",
+            "tags": [
+                "セキュリティ"
+            ],
+            "_custom": {
+                "hatenaCount": 0,
+                "originalTitle": "Weekly Report: JPCERT/CCが「AIエージェントを用いた .NET Frameworkの脆弱性（CVE-2026-142748）の悪用事例」を公開",
+                "blogTitle": "JPCERT/CC RSS Feed",
+                "blogLink": "https://www.jpcert.or.jp/",
+                "blogLinkMd5Hash": "682b1f1336d1bd4e60fccaea391f9afe",
+                "genericImage": true,
+                "distinctSummary": false,
+                "pickReason": "悪用を確認 · AI の攻撃面",
+                "shelf": "security",
+                "shelfLabel": "セキュリティ",
+                "sourceLabel": "JPCERT/CC",
+                "score": 0.017,
+                "signals": [
+                    "悪用を確認",
+                    "AI の攻撃面"
+                ],
+                "penalties": []
+            }
+        },
+        {
+            "id": "https://www.schneier.com/blog/archives/2026/12/anthropics-offer-to-fund-biology-research.html",
+            "content_html": "This essay was written with Barath Raghavan, and originally appeared in The Guardian. AI is coming for biology. Last week, Anthropic announced new possible breakthroughs in biology research, ones that might have been under our noses all along. By trawling through decades of research papers, genomic databases and other public sources, their AI models found hints of surprising new biological concepts, mechanisms and technologies to go with them. These are hypotheses: things that Claude is suggesti",
+            "url": "https://www.schneier.com/blog/archives/2026/12/anthropics-offer-to-fund-biology-research.html",
+            "title": "Anthropic’s Offer to Fund Biology Research | Schneier on Security",
+            "summary": "This essay was written with Barath Raghavan, and originally appeared in The Guardian. AI is coming for biology. Last week, Anthropic announced new possible breakthroughs in biology research, ones that",
+            "image": {
+                "url": "https://www.schneier.com/wp-content/uploads/2019/10/rss-32px.png",
+                "type": "png"
+            },
+            "date_modified": "2026-12-23T12:01:00.000Z",
+            "date_published": "2026-12-23T12:01:00.000Z",
+            "tags": [
+                "セキュリティ"
+            ],
+            "_custom": {
+                "hatenaCount": 0,
+                "originalTitle": "Anthropic’s Offer to Fund Biology Research",
+                "blogTitle": "Schneier on Security",
+                "blogLink": "https://www.schneier.com/",
+                "blogLinkMd5Hash": "df5451acb1e064f47e303308b2fff2f9",
+                "favicon": "https://www.schneier.com/wp-content/uploads/2020/06/cropped-favicon-1-32x32.png",
+                "genericImage": true,
+                "distinctSummary": true,
+                "pickReason": "",
+                "shelf": "security",
+                "shelfLabel": "セキュリティ",
+                "sourceLabel": "Schneier on Security",
+                "score": 0.01,
+                "signals": [],
+                "penalties": []
+            }
+        },
+        {
+            "id": "https://blog.trailofbits.com/2026/12/23/its-10-p.m.-do-you-know-what-your-crypto-is-doing/",
+            "content_html": "Today we’re releasing Cryptogrep, a static analysis tool that finds and inventories cryptographic use across an entire codebase.",
+            "url": "https://blog.trailofbits.com/2026/12/23/its-10-p.m.-do-you-know-what-your-crypto-is-doing/",
+            "title": "Build a cryptographic inventory with Cryptogrep | The Trail of Bits Blog",
+            "summary": "Today we’re releasing Cryptogrep, a static analysis tool that finds and inventories cryptographic use across an entire codebase.",
+            "image": {
+                "url": "https://blog.trailofbits.com/2026/12/23/its-10-p.m.-do-you-know-what-your-crypto-is-doing/10pmcrypto_socialbanner.png",
+                "type": "png"
+            },
+            "date_modified": "2026-12-23T12:00:00.000Z",
+            "date_published": "2026-12-23T12:00:00.000Z",
+            "tags": [
+                "セキュリティ"
+            ],
+            "_custom": {
+                "hatenaCount": 0,
+                "originalTitle": "Build a cryptographic inventory with Cryptogrep",
+                "blogTitle": "The Trail of Bits Blog",
+                "blogLink": "https://blog.trailofbits.com/",
+                "blogLinkMd5Hash": "b463d18cfcd810050e9451bcb5de397a",
+                "favicon": "https://blog.trailofbits.com/favicon.png",
+                "genericImage": false,
+                "distinctSummary": true,
+                "pickReason": "",
+                "shelf": "security",
+                "shelfLabel": "セキュリティ",
+                "sourceLabel": "Trail of Bits",
+                "score": 0.01,
+                "signals": [],
+                "penalties": []
+            }
+        },
+        {
+            "id": "https://www.jpcert.or.jp/wr/2026/wr261223.html#3",
+            "content_html": "AI の攻撃面\nServiceNow AI Platformに複数の脆弱性",
+            "url": "https://www.jpcert.or.jp/wr/2026/wr261223.html#3",
+            "title": "Weekly Report: ServiceNow AI Platformに複数の脆弱性 | JPCERT/CC RSS Feed",
+            "summary": "AI の攻撃面\nServiceNow AI Platformに複数の脆弱性",
+            "image": {
+                "url": "https://www.jpcert.or.jp/common/image/ogp_image.jpg",
+                "type": "jpg"
+            },
+            "date_modified": "2026-12-23T00:10:00.000Z",
+            "date_published": "2026-12-23T00:10:00.000Z",
+            "tags": [
+                "セキュリティ"
+            ],
+            "_custom": {
+                "hatenaCount": 0,
+                "originalTitle": "Weekly Report: ServiceNow AI Platformに複数の脆弱性",
+                "blogTitle": "JPCERT/CC RSS Feed",
+                "blogLink": "https://www.jpcert.or.jp/",
+                "blogLinkMd5Hash": "682b1f1336d1bd4e60fccaea391f9afe",
+                "genericImage": true,
+                "distinctSummary": false,
+                "pickReason": "AI の攻撃面",
+                "shelf": "security",
+                "shelfLabel": "セキュリティ",
+                "sourceLabel": "JPCERT/CC",
+                "score": 0.01,
+                "signals": [
+                    "AI の攻撃面"
+                ],
+                "penalties": []
+            }
+        },
+        {
+            "id": "https://www.jpcert.or.jp/wr/2026/wr261223.html#1",
+            "content_html": "Google Chromeに複数の脆弱性",
+            "url": "https://www.jpcert.or.jp/wr/2026/wr261223.html#1",
+            "title": "Weekly Report: Google Chromeに複数の脆弱性 | JPCERT/CC RSS Feed",
+            "summary": "Google Chromeに複数の脆弱性",
+            "image": {
+                "url": "https://www.jpcert.or.jp/common/image/ogp_image.jpg",
+                "type": "jpg"
+            },
+            "date_modified": "2026-12-23T00:10:00.000Z",
+            "date_published": "2026-12-23T00:10:00.000Z",
+            "tags": [
+                "セキュリティ"
+            ],
+            "_custom": {
+                "hatenaCount": 0,
+                "originalTitle": "Weekly Report: Google Chromeに複数の脆弱性",
+                "blogTitle": "JPCERT/CC RSS Feed",
+                "blogLink": "https://www.jpcert.or.jp/",
+                "blogLinkMd5Hash": "682b1f1336d1bd4e60fccaea391f9afe",
+                "genericImage": true,
+                "distinctSummary": false,
+                "pickReason": "",
+                "shelf": "security",
+                "shelfLabel": "セキュリティ",
+                "sourceLabel": "JPCERT/CC",
+                "score": 0.005,
+                "signals": [],
+                "penalties": []
+            }
+        },
+        {
+            "id": "https://www.jpcert.or.jp/wr/2026/wr261223.html#2",
+            "content_html": "複数のSonicWall製品に脆弱性",
+            "url": "https://www.jpcert.or.jp/wr/2026/wr261223.html#2",
+            "title": "Weekly Report: 複数のSonicWall製品に脆弱性 | JPCERT/CC RSS Feed",
+            "summary": "複数のSonicWall製品に脆弱性",
+            "image": {
+                "url": "https://www.jpcert.or.jp/common/image/ogp_image.jpg",
+                "type": "jpg"
+            },
+            "date_modified": "2026-12-23T00:10:00.000Z",
+            "date_published": "2026-12-23T00:10:00.000Z",
+            "tags": [
+                "セキュリティ"
+            ],
+            "_custom": {
+                "hatenaCount": 0,
+                "originalTitle": "Weekly Report: 複数のSonicWall製品に脆弱性",
+                "blogTitle": "JPCERT/CC RSS Feed",
+                "blogLink": "https://www.jpcert.or.jp/",
+                "blogLinkMd5Hash": "682b1f1336d1bd4e60fccaea391f9afe",
+                "genericImage": true,
+                "distinctSummary": false,
+                "pickReason": "",
+                "shelf": "security",
+                "shelfLabel": "セキュリティ",
+                "sourceLabel": "JPCERT/CC",
+                "score": 0.005,
+                "signals": [],
+                "penalties": []
+            }
+        },
+        {
+            "id": "xss-golfing-with-ai",
+            "content_html": "AI の攻撃面\nIn this post, I'll show you how I used AI to find new ways to call functions with arguments but without parentheses, then golfed the results down hole by hole. We'll start with a 127 character vector",
+            "url": "https://portswigger.net/research/xss-golfing-with-ai",
+            "title": "XSS golfing with AI | PortSwigger Research",
+            "summary": "AI の攻撃面\nIn this post, I'll show you how I used AI to find new ways to call functions with arguments but without parentheses, then golfed the results down hole by hole. We'll start with a 127 character",
+            "image": {
+                "url": "https://portswigger.net/cms/images/16/d4/68ab-twittercard-xss-golf-twitter.png",
+                "type": "png"
+            },
+            "date_modified": "2026-12-22T13:55:03.000Z",
+            "date_published": "2026-12-22T13:55:03.000Z",
+            "tags": [
+                "セキュリティ"
+            ],
+            "_custom": {
+                "hatenaCount": 0,
+                "originalTitle": "XSS golfing with AI",
+                "blogTitle": "PortSwigger Research",
+                "blogLink": "https://portswigger.net/research",
+                "blogLinkMd5Hash": "1f27a8219a8a7b49b6f1128ac5279fda",
+                "favicon": "https://portswigger.net/content/images/logos/favicon.ico",
+                "genericImage": false,
+                "distinctSummary": true,
+                "pickReason": "AI の攻撃面",
+                "shelf": "security",
+                "shelfLabel": "セキュリティ",
+                "sourceLabel": "PortSwigger Research",
+                "score": 0.005,
+                "signals": [
+                    "AI の攻撃面"
+                ],
+                "penalties": []
+            }
+        },
+        {
+            "id": "https://blog.trailofbits.com/2026/12/22/escaping-the-lean-web-editors-sandbox/",
+            "content_html": "We found a sandbox escape bug in Lean’s web editor that allows one user’s session to read messages created in another user’s session, breaking the editor’s intended isolation.",
+            "url": "https://blog.trailofbits.com/2026/12/22/escaping-the-lean-web-editors-sandbox/",
+            "title": "Escaping the Lean web editor's sandbox | The Trail of Bits Blog",
+            "summary": "We found a sandbox escape bug in Lean’s web editor that allows one user’s session to read messages created in another user’s session, breaking the editor’s intended isolation.",
+            "image": {
+                "url": "https://blog.trailofbits.com/2026/12/22/escaping-the-lean-web-editors-sandbox/leansandboxescape_socialbanner.png",
+                "type": "png"
+            },
+            "date_modified": "2026-12-22T12:00:00.000Z",
+            "date_published": "2026-12-22T12:00:00.000Z",
+            "tags": [
+                "セキュリティ"
+            ],
+            "_custom": {
+                "hatenaCount": 0,
+                "originalTitle": "Escaping the Lean web editor's sandbox",
+                "blogTitle": "The Trail of Bits Blog",
+                "blogLink": "https://blog.trailofbits.com/",
+                "blogLinkMd5Hash": "b463d18cfcd810050e9451bcb5de397a",
+                "favicon": "https://blog.trailofbits.com/favicon.png",
+                "genericImage": false,
+                "distinctSummary": true,
+                "pickReason": "",
+                "shelf": "security",
+                "shelfLabel": "セキュリティ",
+                "sourceLabel": "Trail of Bits",
+                "score": 0.002,
+                "signals": [],
+                "penalties": []
+            }
+        },
+        {
+            "id": "https://krebsonsecurity.com/?p=74848",
+            "content_html": "The Department of Justice (DOJ) today unsealed an indictment against two French nationals wanted for alleged involvement with ShinyHunters, a prolific data theft and cyber extortion group. Meanwhile, the alleged leader of the cybercrime gang faced murder-for-hire charges in a Netherlands court today, where he was accused of plotting to kill one of the French suspects and a security researcher at Google.",
+            "url": "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/",
+            "title": "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge | Krebs on Security",
+            "summary": "The Department of Justice (DOJ) today unsealed an indictment against two French nationals wanted for alleged involvement with ShinyHunters, a prolific data theft and cyber extortion group. Meanwhile, ",
+            "image": {
+                "url": "https://krebsonsecurity.com/wp-content/uploads/2021/03/kos-27-03-2021.jpg",
+                "type": "jpg"
+            },
+            "date_modified": "2026-12-21T23:05:56.000Z",
+            "date_published": "2026-12-21T23:05:56.000Z",
+            "author": {
+                "name": "BrianKrebs"
+            },
+            "tags": [
+                "セキュリティ",
+                "A Little Sunshine",
+                "Data Breaches",
+                "Ne'er-Do-Well News",
+                "Abdel-Kahim El Ahmadi",
+                "Adel Zohair El Mainy",
+                "Allison Nixon",
+                "Austin Larsen",
+                "Charles Carmakal",
+                "Gabriel Kimiaie-Asadi Bildstein",
+                "Gnostic Players",
+                "Google Threat Intelligence Group",
+                "Instructure",
+                "iVerify",
+                "Kuroi",
+                "LAPSUS$",
+                "Pepijn van der Stap",
+                "Raphael Lenoir",
+                "RTL",
+                "Salesloft",
+                "Salesloft Drift",
+                "Scattered LAPSUS$ Hunters",
+                "Scattered Spider",
+                "Sébastien Raoult",
+                "Sezyo Kaizen",
+                "ShinyHunters",
+                "Snowflake",
+                "TeamPCP",
+                "The Department of Justice",
+                "Unit 221B"
+            ],
+            "_custom": {
+                "hatenaCount": 0,
+                "originalTitle": "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge",
+                "blogTitle": "Krebs on Security",
+                "blogLink": "https://krebsonsecurity.com",
+                "blogLinkMd5Hash": "0087b1e887569e18d0ddfd306f3b65dc",
+                "genericImage": false,
+                "distinctSummary": true,
+                "pickReason": "",
+                "shelf": "security",
+                "shelfLabel": "セキュリティ",
+                "sourceLabel": "Krebs on Security",
+                "score": 0.001,
+                "signals": [],
+                "penalties": []
+            }
+        },
+        {
+            "id": "https://www.ipa.go.jp/security/security-alert/2026/20261222-jvn.html",
+            "content_html": "情報処理推進機構（IPA）の「「Movable Type」における複数の脆弱性について（JVN#87281170）」に関する情報です。",
+            "url": "https://www.ipa.go.jp/security/security-alert/2026/20261222-jvn.html",
+            "title": "「Movable Type」における複数の脆弱性について（JVN#87281170） | 緊急対策情報・注意喚起（重要なセキュリティ情報）RSS",
+            "summary": "情報処理推進機構（IPA）の「「Movable Type」における複数の脆弱性について（JVN#87281170）」に関する情報です。",
+            "image": {
+                "url": "https://www.ipa.go.jp/k3q2q400000050d7-img/k3q2q400000050dg.jpg",
+                "type": "jpg"
+            },
+            "date_modified": "2026-12-21T15:00:00.000Z",
+            "date_published": "2026-12-21T15:00:00.000Z",
+            "author": {
+                "name": "情報処理推進機構（IPA）"
+            },
+            "tags": [
+                "セキュリティ"
+            ],
+            "_custom": {
+                "hatenaCount": 1,
+                "originalTitle": "「Movable Type」における複数の脆弱性について（JVN#87281170）",
+                "blogTitle": "緊急対策情報・注意喚起（重要なセキュリティ情報）RSS",
+                "blogLink": "https://www.ipa.go.jp/security/index.html",
+                "blogLinkMd5Hash": "637456bb435e998a0529558b80c0d9b8",
+                "favicon": "https://www.ipa.go.jp/icon-192x192.png",
+                "genericImage": false,
+                "distinctSummary": false,
+                "pickReason": "",
+                "shelf": "security",
+                "shelfLabel": "セキュリティ",
+                "sourceLabel": "IPA 重要なセキュリティ情報",
+                "score": 0.001,
+                "signals": [],
+                "penalties": []
+            }
+        },
+        {
+            "id": "https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html",
+            "content_html": "Of course Meta is spying on your conversations with its AI models—how could they resist? Now they’ve made it official, with something called “interests“: We are introducing Interests, an optional new connector that enables Muse to share your interests with Meta’s other apps, including Instagram and Facebook. This will help personalize your experience and show you better content, including more relevant ads and shopping recommendations. Basically, they will use your Muse conversations to target a",
+            "url": "https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html",
+            "title": "Meta Spies on Muse Conversations | Schneier on Security",
+            "summary": "Of course Meta is spying on your conversations with its AI models—how could they resist? Now they’ve made it official, with something called “interests“: We are introducing Interests, an optional new ",
+            "image": {
+                "url": "https://www.schneier.com/wp-content/uploads/2019/10/rss-32px.png",
+                "type": "png"
+            },
+            "date_modified": "2026-12-21T12:02:10.000Z",
+            "date_published": "2026-12-21T12:02:10.000Z",
+            "tags": [
+                "セキュリティ"
+            ],
+            "_custom": {
+                "hatenaCount": 0,
+                "originalTitle": "Meta Spies on Muse Conversations",
+                "blogTitle": "Schneier on Security",
+                "blogLink": "https://www.schneier.com/",
+                "blogLinkMd5Hash": "df5451acb1e064f47e303308b2fff2f9",
+                "favicon": "https://www.schneier.com/wp-content/uploads/2020/06/cropped-favicon-1-32x32.png",
+                "genericImage": true,
+                "distinctSummary": true,
+                "pickReason": "",
+                "shelf": "security",
+                "shelfLabel": "セキュリティ",
+                "sourceLabel": "Schneier on Security",
+                "score": 0.001,
+                "signals": [],
+                "penalties": []
+            }
+        },
+        {
+            "id": "https://blogs.jpcert.or.jp/ja/2026/12/sei-cert-secure-coding-standards-ja-github.html",
+            "content_html": "JPCERT/CCがこれまでWebサイトで公開してきた「SEI CERT Sec...",
+            "url": "https://blogs.jpcert.or.jp/ja/2026/12/sei-cert-secure-coding-standards-ja-github.html",
+            "title": "SEI CERT Secure Coding Standards日本語版のGitHub移行 | JPCERT/CCブログ 日本語版",
+            "summary": "JPCERT/CCがこれまでWebサイトで公開してきた「SEI CERT Sec...",
+            "image": {
+                "url": "https://blogs.jpcert.or.jp/ja/.assets/thumbnail/JPCERT07-800wi.jpg",
+                "type": "jpg"
+            },
+            "date_modified": "2026-12-21T05:30:00.000Z",
+            "date_published": "2026-12-21T05:30:00.000Z",
+            "tags": [
+                "セキュリティ"
+            ],
+            "_custom": {
+                "hatenaCount": 2,
+                "originalTitle": "SEI CERT Secure Coding Standards日本語版のGitHub移行",
+                "blogTitle": "JPCERT/CCブログ 日本語版",
+                "blogLink": "https://blogs.jpcert.or.jp/ja/",
+                "blogLinkMd5Hash": "6271b15b865402d6402558e7999ce066",
+                "favicon": "https://blogs.jpcert.or.jp/ja/common/images/favicon.ico",
+                "genericImage": false,
+                "distinctSummary": true,
+                "pickReason": "",
+                "shelf": "security",
+                "shelfLabel": "セキュリティ",
+                "sourceLabel": "JPCERT/CC Eyes",
+                "score": 0,
+                "signals": [],
+                "penalties": []
+            }
+        }
+    ]
+}

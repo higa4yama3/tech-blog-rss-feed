@@ -1,0 +1,1076 @@
+{
+    "version": "https://jsonfeed.org/version/1",
+    "title": "RSS (論文・研究)",
+    "home_page_url": "https://higa4yama3.github.io/tech-blog-rss-feed/feeds/shelf-papers.atom.xml",
+    "feed_url": "https://higa4yama3.github.io/tech-blog-rss-feed/feeds/shelf-papers.json",
+    "description": "新しい論文と、研究者が自分の言葉で書いた解説。2週間は並べておきます",
+    "icon": "https://higa4yama3.github.io/tech-blog-rss-feed/images/icon.png",
+    "items": [
+        {
+            "id": "https://arxiv.org/abs/2612.40465v1",
+            "content_html": "作って確かめた\nMemory benchmarks for LLM agents test whether an assistant can remember what a user said, but rarely whether it may, and for how long. This authorization is personal and changes over time: users stop categories, delete facts and narrow consent, and time-limited memories expire. We introduce Auth2State (60 synthetic personas, 491 facts, 72 lifecycle events), which derives for every fact and day the memory state each user's evolving authorization permits, and audits the model's decisions, ",
+            "url": "https://arxiv.org/abs/2612.40465v1",
+            "title": "Auth2State: Benchmarking Personalized Privacy in LLM Agent Memory | arXiv（セキュリティ × LLM・エージェント）",
+            "summary": "作って確かめた\nMemory benchmarks for LLM agents test whether an assistant can remember what a user said, but rarely whether it may, and for how long. This authorization is personal and changes over time: use",
+            "image": {
+                "height": "700",
+                "url": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+                "width": "1200",
+                "alt": "arXiv logo",
+                "type": "png"
+            },
+            "date_modified": "2026-12-24T07:16:44.000Z",
+            "date_published": "2026-12-24T07:16:44.000Z",
+            "tags": [
+                "論文・研究"
+            ],
+            "_custom": {
+                "hatenaCount": 0,
+                "originalTitle": "Auth2State: Benchmarking Personalized Privacy in LLM Agent Memory",
+                "blogTitle": "arXiv（セキュリティ × LLM・エージェント）",
+                "blogLink": "https://arxiv.org/list/cs.CR/recent",
+                "blogLinkMd5Hash": "9e2317f2331d44c44f22a55ae065d92e",
+                "favicon": "https://arxiv.org/static/browse/0.3.4/images/icons/favicon-32x32.png",
+                "genericImage": true,
+                "distinctSummary": true,
+                "pickReason": "作って確かめた",
+                "shelf": "papers",
+                "shelfLabel": "論文・研究",
+                "sourceLabel": "arXiv: AI の攻撃面",
+                "score": 2.294,
+                "signals": [
+                    "作って確かめた"
+                ],
+                "penalties": []
+            }
+        },
+        {
+            "id": "https://arxiv.org/abs/2612.40271v1",
+            "content_html": "総説・サーベイ\nDeep Reinforcement Learning (DRL) plays a crucial role in Artificial Intelligence (AI) and has made remarkable advances in solving sequential decision-making problems. Robustness is essential for DRL agents in defending against environmental or adversarial noise that causes misleading signals. Certified robustness represents a more powerful method, as it offers a theoretical guarantee that ensures reliability across all possible perturbations within a predefined bound, while empirical me",
+            "url": "https://arxiv.org/abs/2612.40271v1",
+            "title": "Certified Robustness for Deep Reinforcement Learning: A Survey | arXiv（セキュリティ × LLM・エージェント）",
+            "summary": "総説・サーベイ\nDeep Reinforcement Learning (DRL) plays a crucial role in Artificial Intelligence (AI) and has made remarkable advances in solving sequential decision-making problems. Robustness is essential ",
+            "image": {
+                "height": "700",
+                "url": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+                "width": "1200",
+                "alt": "arXiv logo",
+                "type": "png"
+            },
+            "date_modified": "2026-12-24T03:59:43.000Z",
+            "date_published": "2026-12-24T03:59:43.000Z",
+            "tags": [
+                "論文・研究"
+            ],
+            "_custom": {
+                "hatenaCount": 0,
+                "originalTitle": "Certified Robustness for Deep Reinforcement Learning: A Survey",
+                "blogTitle": "arXiv（セキュリティ × LLM・エージェント）",
+                "blogLink": "https://arxiv.org/list/cs.CR/recent",
+                "blogLinkMd5Hash": "9e2317f2331d44c44f22a55ae065d92e",
+                "favicon": "https://arxiv.org/static/browse/0.3.4/images/icons/favicon-32x32.png",
+                "genericImage": true,
+                "distinctSummary": false,
+                "pickReason": "総説・サーベイ",
+                "shelf": "papers",
+                "shelfLabel": "論文・研究",
+                "sourceLabel": "arXiv: AI の攻撃面",
+                "score": 2.278,
+                "signals": [
+                    "総説・サーベイ"
+                ],
+                "penalties": []
+            }
+        },
+        {
+            "id": "rhvmBRHcZNvhxgSQh",
+            "content_html": "反証・限界\nResearch done as part of the Anthropic Fellows Program. • Evaluations and data: safety-research/open_prosaic_evals • Interactive website recommended!…",
+            "url": "https://www.alignmentforum.org/posts/rhvmBRHcZNvhxgSQh/open-sourcing-replications-of-12-system-card-alignment",
+            "title": "Open-sourcing replications of 12 system card alignment evaluations | AI Alignment Forum",
+            "summary": "反証・限界\nResearch done as part of the Anthropic Fellows Program. • Evaluations and data: safety-research/open_prosaic_evals • Interactive website recommended!…",
+            "image": {
+                "url": "https://res.cloudinary.com/lesswrong-2-0/image/upload/c_limit,w_1200,q_auto,f_jpg/f_auto,q_auto/v1/mirroredImages/rhvmBRHcZNvhxgSQh/qyoygzbqhv60edmzji5o"
+            },
+            "date_modified": "2026-12-18T08:03:32.000Z",
+            "date_published": "2026-12-18T08:03:32.000Z",
+            "author": {
+                "name": "Lawrence Feng"
+            },
+            "tags": [
+                "論文・研究"
+            ],
+            "_custom": {
+                "hatenaCount": 0,
+                "originalTitle": "Open-sourcing replications of 12 system card alignment evaluations",
+                "blogTitle": "AI Alignment Forum",
+                "blogLink": "https://www.alignmentforum.org",
+                "blogLinkMd5Hash": "c5f8c6562c152d9070de91b9a8917100",
+                "favicon": "https://res.cloudinary.com/dq3pms5lt/image/upload/v1531267596/alignmentForum_favicon_o9bjnl.png",
+                "genericImage": false,
+                "distinctSummary": true,
+                "pickReason": "反証・限界",
+                "shelf": "papers",
+                "shelfLabel": "論文・研究",
+                "sourceLabel": "Alignment Forum",
+                "score": 1.641,
+                "signals": [
+                    "反証・限界"
+                ],
+                "penalties": []
+            }
+        },
+        {
+            "id": "https://arxiv.org/abs/2612.26238v1",
+            "content_html": "総説・サーベイ\nWe evaluate the predictive fidelity of DeepMimic, a synthetic-sociology platform that builds populations of large-language-model respondents conditioned on generated life histories, against the July 2026 Consumer Confidence survey of the Spanish Centro de Investigaciones Sociológicas (CIS, study 3575). The synthetic sample (20,000 respondents) was produced without any information from that survey, and the survey is used exactly as published, with its official weights and no adjustment by",
+            "url": "https://arxiv.org/abs/2612.26238v1",
+            "title": "Predicting a National Survey Without Its Data | arXiv（社会と計算機 × 行政）",
+            "summary": "総説・サーベイ\nWe evaluate the predictive fidelity of DeepMimic, a synthetic-sociology platform that builds populations of large-language-model respondents conditioned on generated life histories, against th",
+            "image": {
+                "height": "700",
+                "url": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+                "width": "1200",
+                "alt": "arXiv logo",
+                "type": "png"
+            },
+            "date_modified": "2026-12-16T09:46:03.000Z",
+            "date_published": "2026-12-16T09:46:03.000Z",
+            "tags": [
+                "論文・研究"
+            ],
+            "_custom": {
+                "hatenaCount": 0,
+                "originalTitle": "Predicting a National Survey Without Its Data",
+                "blogTitle": "arXiv（社会と計算機 × 行政）",
+                "blogLink": "https://arxiv.org/list/cs.CY/recent",
+                "blogLinkMd5Hash": "213080a81015cac83dc88a474a851f27",
+                "favicon": "https://arxiv.org/static/browse/0.3.4/images/icons/favicon-32x32.png",
+                "genericImage": true,
+                "distinctSummary": true,
+                "pickReason": "総説・サーベイ",
+                "shelf": "papers",
+                "shelfLabel": "論文・研究",
+                "sourceLabel": "arXiv: 行政とデータ",
+                "score": 1.551,
+                "signals": [
+                    "総説・サーベイ"
+                ],
+                "penalties": []
+            }
+        },
+        {
+            "id": "https://arxiv.org/abs/2612.41397v1",
+            "content_html": "A pluggable LLM agent harness extends its capabilities with third-party components from different carriers, namely skills, memory, and MCP tools. Prior work has proposed defenses for such components, but most apply to a single carrier. In this paper, we reveal cross-carrier composition attacks, a new class of threats in which two modified components from different carriers each pass their own security review and cause no violation individually, yet violate a security boundary when used together ",
+            "url": "https://arxiv.org/abs/2612.41397v1",
+            "title": "Cross-Carrier Composition Attacks: A Novel Attack Surface in Pluggable LLM Agent Harnesses | arXiv（セキュリティ × LLM・エージェント）",
+            "summary": "A pluggable LLM agent harness extends its capabilities with third-party components from different carriers, namely skills, memory, and MCP tools. Prior work has proposed defenses for such components, ",
+            "image": {
+                "height": "700",
+                "url": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+                "width": "1200",
+                "alt": "arXiv logo",
+                "type": "png"
+            },
+            "date_modified": "2026-12-24T18:37:23.000Z",
+            "date_published": "2026-12-24T18:37:23.000Z",
+            "tags": [
+                "論文・研究"
+            ],
+            "_custom": {
+                "hatenaCount": 0,
+                "originalTitle": "Cross-Carrier Composition Attacks: A Novel Attack Surface in Pluggable LLM Agent Harnesses",
+                "blogTitle": "arXiv（セキュリティ × LLM・エージェント）",
+                "blogLink": "https://arxiv.org/list/cs.CR/recent",
+                "blogLinkMd5Hash": "9e2317f2331d44c44f22a55ae065d92e",
+                "favicon": "https://arxiv.org/static/browse/0.3.4/images/icons/favicon-32x32.png",
+                "genericImage": true,
+                "distinctSummary": true,
+                "pickReason": "",
+                "shelf": "papers",
+                "shelfLabel": "論文・研究",
+                "sourceLabel": "arXiv: AI の攻撃面",
+                "score": 1.174,
+                "signals": [],
+                "penalties": []
+            }
+        },
+        {
+            "id": "https://arxiv.org/abs/2612.41280v1",
+            "content_html": "AI agents are being given direct access to enterprise data, and one compromised identity can then take everything its role can reach, as the 2024 Snowflake and 2025 Salesloft Drift campaigns showed. Identity management and Zero Trust decide who may ask; neither bounds how much a permitted identity can extract. This paper describes headless, ontology-driven data mediation. A thin control plane binds each request to an identity and an assigned purpose, releases only the entities and fields that a ",
+            "url": "https://arxiv.org/abs/2612.41280v1",
+            "title": "Shrinking the Exposure Envelope: Headless Data Mediation for Agentic Access in the Post-Quantum Era | arXiv（セキュリティ × LLM・エージェント）",
+            "summary": "AI agents are being given direct access to enterprise data, and one compromised identity can then take everything its role can reach, as the 2024 Snowflake and 2025 Salesloft Drift campaigns showed. I",
+            "image": {
+                "height": "700",
+                "url": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+                "width": "1200",
+                "alt": "arXiv logo",
+                "type": "png"
+            },
+            "date_modified": "2026-12-24T17:14:37.000Z",
+            "date_published": "2026-12-24T17:14:37.000Z",
+            "tags": [
+                "論文・研究"
+            ],
+            "_custom": {
+                "hatenaCount": 0,
+                "originalTitle": "Shrinking the Exposure Envelope: Headless Data Mediation for Agentic Access in the Post-Quantum Era",
+                "blogTitle": "arXiv（セキュリティ × LLM・エージェント）",
+                "blogLink": "https://arxiv.org/list/cs.CR/recent",
+                "blogLinkMd5Hash": "9e2317f2331d44c44f22a55ae065d92e",
+                "favicon": "https://arxiv.org/static/browse/0.3.4/images/icons/favicon-32x32.png",
+                "genericImage": true,
+                "distinctSummary": true,
+                "pickReason": "",
+                "shelf": "papers",
+                "shelfLabel": "論文・研究",
+                "sourceLabel": "arXiv: AI の攻撃面",
+                "score": 1.171,
+                "signals": [],
+                "penalties": []
+            }
+        },
+        {
+            "id": "https://arxiv.org/abs/2612.41260v1",
+            "content_html": "In edge-cloud systems, sharing private edge knowledge with cloud large language models (LLMs) requires balancing utility, privacy, and communication. We propose DUPLEX, a differentially private framework for edge-to-cloud knowledge sharing. Each client distills knowledge from its local small language model (SLM) into a lightweight proxy using a dynamic subspace selection algorithm. The algorithm builds on a second-order analysis showing that updating more parameters may not reduce the loss furth",
+            "url": "https://arxiv.org/abs/2612.41260v1",
+            "title": "Utility-Guided Knowledge Sharing for Efficient and Privacy-Preserving Edge-Cloud Collaboration | arXiv（セキュリティ × LLM・エージェント）",
+            "summary": "In edge-cloud systems, sharing private edge knowledge with cloud large language models (LLMs) requires balancing utility, privacy, and communication. We propose DUPLEX, a differentially private framew",
+            "image": {
+                "height": "700",
+                "url": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+                "width": "1200",
+                "alt": "arXiv logo",
+                "type": "png"
+            },
+            "date_modified": "2026-12-24T17:04:47.000Z",
+            "date_published": "2026-12-24T17:04:47.000Z",
+            "tags": [
+                "論文・研究"
+            ],
+            "_custom": {
+                "hatenaCount": 0,
+                "originalTitle": "Utility-Guided Knowledge Sharing for Efficient and Privacy-Preserving Edge-Cloud Collaboration",
+                "blogTitle": "arXiv（セキュリティ × LLM・エージェント）",
+                "blogLink": "https://arxiv.org/list/cs.CR/recent",
+                "blogLinkMd5Hash": "9e2317f2331d44c44f22a55ae065d92e",
+                "favicon": "https://arxiv.org/static/browse/0.3.4/images/icons/favicon-32x32.png",
+                "genericImage": true,
+                "distinctSummary": true,
+                "pickReason": "",
+                "shelf": "papers",
+                "shelfLabel": "論文・研究",
+                "sourceLabel": "arXiv: AI の攻撃面",
+                "score": 1.17,
+                "signals": [],
+                "penalties": []
+            }
+        },
+        {
+            "id": "https://arxiv.org/abs/2612.40764v1",
+            "content_html": "Personal data is shared across organisations, borders, and increasingly, AI agents and models, under laws that differ by jurisdiction and sector but share a common foundation: a stated purpose, a lawful basis, rights of withdrawal, and accountability. Protocols such as HTTP and India's Unified Payments Interface (UPI) demonstrate how shared specifications enable interoperability across independently developed systems and applications.We propose a similar approach for consent-bound data exchange,",
+            "url": "https://arxiv.org/abs/2612.40764v1",
+            "title": "Can Data Flows Be Tracked and Governed Across Systems? Towards an Interoperable Data Flow Protocol for Digital Public Infrastructures, Distributed Systems and AI Agents | arXiv（社会と計算機 × 行政）",
+            "summary": "Personal data is shared across organisations, borders, and increasingly, AI agents and models, under laws that differ by jurisdiction and sector but share a common foundation: a stated purpose, a lawf",
+            "image": {
+                "height": "700",
+                "url": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+                "width": "1200",
+                "alt": "arXiv logo",
+                "type": "png"
+            },
+            "date_modified": "2026-12-24T11:00:35.000Z",
+            "date_published": "2026-12-24T11:00:35.000Z",
+            "tags": [
+                "論文・研究"
+            ],
+            "_custom": {
+                "hatenaCount": 0,
+                "originalTitle": "Can Data Flows Be Tracked and Governed Across Systems? Towards an Interoperable Data Flow Protocol for Digital Public Infrastructures, Distributed Systems and AI Agents",
+                "blogTitle": "arXiv（社会と計算機 × 行政）",
+                "blogLink": "https://arxiv.org/list/cs.CY/recent",
+                "blogLinkMd5Hash": "213080a81015cac83dc88a474a851f27",
+                "favicon": "https://arxiv.org/static/browse/0.3.4/images/icons/favicon-32x32.png",
+                "genericImage": true,
+                "distinctSummary": true,
+                "pickReason": "",
+                "shelf": "papers",
+                "shelfLabel": "論文・研究",
+                "sourceLabel": "arXiv: 行政とデータ",
+                "score": 1.156,
+                "signals": [],
+                "penalties": []
+            }
+        },
+        {
+            "id": "https://arxiv.org/abs/2612.40448v1",
+            "content_html": "Can a software license that singles out one AI provider change what enterprises buy? We examine the MIT + NO CLAUDE License (MITNC-1.0) against standard MIT, public procurement and governance documents, nine earlier restrictive licenses, Anthropic's commercial terms, statutes and court decisions, and the routes through which Claude is offered. The license withholds a grant from a named provider without stopping independent customers from choosing Claude for their own purposes, but it names Claud",
+            "url": "https://arxiv.org/abs/2612.40448v1",
+            "title": "The Impact of the MIT + NO CLAUDE License | arXiv（社会と計算機 × 行政）",
+            "summary": "Can a software license that singles out one AI provider change what enterprises buy? We examine the MIT + NO CLAUDE License (MITNC-1.0) against standard MIT, public procurement and governance document",
+            "image": {
+                "height": "700",
+                "url": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+                "width": "1200",
+                "alt": "arXiv logo",
+                "type": "png"
+            },
+            "date_modified": "2026-12-24T06:58:58.000Z",
+            "date_published": "2026-12-24T06:58:58.000Z",
+            "tags": [
+                "論文・研究"
+            ],
+            "_custom": {
+                "hatenaCount": 0,
+                "originalTitle": "The Impact of the MIT + NO CLAUDE License",
+                "blogTitle": "arXiv（社会と計算機 × 行政）",
+                "blogLink": "https://arxiv.org/list/cs.CY/recent",
+                "blogLinkMd5Hash": "213080a81015cac83dc88a474a851f27",
+                "favicon": "https://arxiv.org/static/browse/0.3.4/images/icons/favicon-32x32.png",
+                "genericImage": true,
+                "distinctSummary": true,
+                "pickReason": "",
+                "shelf": "papers",
+                "shelfLabel": "論文・研究",
+                "sourceLabel": "arXiv: 行政とデータ",
+                "score": 1.146,
+                "signals": [],
+                "penalties": []
+            }
+        },
+        {
+            "id": "https://arxiv.org/abs/2612.40131v1",
+            "content_html": "The rapid integration of Artificial Intelligence (AI) into organizational workflows is inducing a structural transformation in Project Management (PM), shifting operational paradigms from statistical forecasting and prompt-driven content synthesis toward bounded autonomous execution. However, the extant literature frequently mixes commercial product nomenclature with underlying computational architectures, obscuring critical distinctions in autonomy, system design, and governance risk. This stud",
+            "url": "https://arxiv.org/abs/2612.40131v1",
+            "title": "Agentic AI in Project Management | arXiv（社会と計算機 × 行政）",
+            "summary": "The rapid integration of Artificial Intelligence (AI) into organizational workflows is inducing a structural transformation in Project Management (PM), shifting operational paradigms from statistical ",
+            "image": {
+                "height": "700",
+                "url": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+                "width": "1200",
+                "alt": "arXiv logo",
+                "type": "png"
+            },
+            "date_modified": "2026-12-24T01:00:24.000Z",
+            "date_published": "2026-12-24T01:00:24.000Z",
+            "tags": [
+                "論文・研究"
+            ],
+            "_custom": {
+                "hatenaCount": 0,
+                "originalTitle": "Agentic AI in Project Management",
+                "blogTitle": "arXiv（社会と計算機 × 行政）",
+                "blogLink": "https://arxiv.org/list/cs.CY/recent",
+                "blogLinkMd5Hash": "213080a81015cac83dc88a474a851f27",
+                "favicon": "https://arxiv.org/static/browse/0.3.4/images/icons/favicon-32x32.png",
+                "genericImage": true,
+                "distinctSummary": true,
+                "pickReason": "",
+                "shelf": "papers",
+                "shelfLabel": "論文・研究",
+                "sourceLabel": "arXiv: 行政とデータ",
+                "score": 1.132,
+                "signals": [],
+                "penalties": []
+            }
+        },
+        {
+            "id": "https://arxiv.org/abs/2612.37647v1",
+            "content_html": "Interactions with conversational agents (CAs) built on large language models often reference people who did not submit the request and may not know the interaction took place. We call these people conversational third parties (CTPs). To enable the systematic study of how and why CTPs are referenced in messages to CAs, we introduce DRIP, a taxonomy that categorises CTP-related messages along four dimensions: Domain (the social context of the request, e.g., legal or financial), Referent (the kind ",
+            "url": "https://arxiv.org/abs/2612.37647v1",
+            "title": "About Them, Without Them: Understanding Third-Party Privacy in LLM-Based Conversational Agents | arXiv（社会と計算機 × 行政）",
+            "summary": "Interactions with conversational agents (CAs) built on large language models often reference people who did not submit the request and may not know the interaction took place. We call these people con",
+            "image": {
+                "height": "700",
+                "url": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+                "width": "1200",
+                "alt": "arXiv logo",
+                "type": "png"
+            },
+            "date_modified": "2026-12-22T18:20:12.000Z",
+            "date_published": "2026-12-22T18:20:12.000Z",
+            "tags": [
+                "論文・研究"
+            ],
+            "_custom": {
+                "hatenaCount": 0,
+                "originalTitle": "About Them, Without Them: Understanding Third-Party Privacy in LLM-Based Conversational Agents",
+                "blogTitle": "arXiv（社会と計算機 × 行政）",
+                "blogLink": "https://arxiv.org/list/cs.CY/recent",
+                "blogLinkMd5Hash": "213080a81015cac83dc88a474a851f27",
+                "favicon": "https://arxiv.org/static/browse/0.3.4/images/icons/favicon-32x32.png",
+                "genericImage": true,
+                "distinctSummary": true,
+                "pickReason": "",
+                "shelf": "papers",
+                "shelfLabel": "論文・研究",
+                "sourceLabel": "arXiv: 行政とデータ",
+                "score": 1.063,
+                "signals": [],
+                "penalties": []
+            }
+        },
+        {
+            "id": "eG9usfcFGtC8okkrS",
+            "content_html": "中身を解釈\nThis document lays out ARC's approach to indefinitely scalable alignment: how we might be able to robustly constrain the intentions of an arbitrarily…",
+            "url": "https://www.alignmentforum.org/posts/eG9usfcFGtC8okkrS/ambitious-mechanistic-estimation",
+            "title": "Ambitious mechanistic estimation | AI Alignment Forum",
+            "summary": "中身を解釈\nThis document lays out ARC's approach to indefinitely scalable alignment: how we might be able to robustly constrain the intentions of an arbitrarily…",
+            "image": {
+                "url": "https://res.cloudinary.com/lesswrong-2-0/image/upload/c_limit,w_1200,q_auto,f_jpg/f_auto,q_auto/v1/mirroredImages/eG9usfcFGtC8okkrS/yzqp2xsoudzun26gz2ry"
+            },
+            "date_modified": "2026-12-11T16:51:10.000Z",
+            "date_published": "2026-12-11T16:51:10.000Z",
+            "author": {
+                "name": "Jacob_Hilton"
+            },
+            "tags": [
+                "論文・研究"
+            ],
+            "_custom": {
+                "hatenaCount": 0,
+                "originalTitle": "Ambitious mechanistic estimation",
+                "blogTitle": "AI Alignment Forum",
+                "blogLink": "https://www.alignmentforum.org",
+                "blogLinkMd5Hash": "c5f8c6562c152d9070de91b9a8917100",
+                "favicon": "https://res.cloudinary.com/dq3pms5lt/image/upload/v1531267596/alignmentForum_favicon_o9bjnl.png",
+                "genericImage": false,
+                "distinctSummary": true,
+                "pickReason": "中身を解釈",
+                "shelf": "papers",
+                "shelfLabel": "論文・研究",
+                "sourceLabel": "Alignment Forum",
+                "score": 0.945,
+                "signals": [
+                    "中身を解釈"
+                ],
+                "penalties": []
+            }
+        },
+        {
+            "id": "https://magazine.sebastianraschka.com/p/is-it-still-worth-learning-to-code-60925b42",
+            "content_html": "I was recently a guest at a book club that was reading my book Build a Reasoning Model (From Scratch). One of the readers asked me, “Is it still worth learning to code?”",
+            "url": "https://magazine.sebastianraschka.com/p/is-it-still-worth-learning-to-code-60925b42",
+            "title": "Is It Still Worth Learning to Code in the Age of AI? | Ahead of AI",
+            "summary": "I was recently a guest at a book club that was reading my book Build a Reasoning Model (From Scratch). One of the readers asked me, “Is it still worth learning to code?”",
+            "image": {
+                "url": "https://substackcdn.com/image/fetch/$s_!eD8o!,w_1200,h_600,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F02e17e61-8963-4700-aea9-300efcfab49c_3000x1500.png",
+                "type": "png"
+            },
+            "date_modified": "2026-12-21T23:10:40.000Z",
+            "date_published": "2026-12-21T23:10:40.000Z",
+            "author": {
+                "name": "Sebastian Raschka, PhD"
+            },
+            "tags": [
+                "論文・研究"
+            ],
+            "_custom": {
+                "hatenaCount": 0,
+                "originalTitle": "Is It Still Worth Learning to Code in the Age of AI?",
+                "blogTitle": "Ahead of AI",
+                "blogLink": "https://magazine.sebastianraschka.com",
+                "blogLinkMd5Hash": "15630b41998a80496bcca93f2406d9c1",
+                "favicon": "https://substackcdn.com/image/fetch/$s_!H1CS!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F342e39ec-514c-4b4d-8a76-6acf0cbd8248%2Ffavicon.ico",
+                "genericImage": false,
+                "distinctSummary": true,
+                "pickReason": "",
+                "shelf": "papers",
+                "shelfLabel": "論文・研究",
+                "sourceLabel": "Ahead of AI",
+                "score": 0.943,
+                "signals": [],
+                "penalties": []
+            }
+        },
+        {
+            "id": "https://magazine.sebastianraschka.com/p/looped-transformers-qwen4-on-the-c1d704e3",
+            "content_html": "Hi, I’m Sebastian Raschka.",
+            "url": "https://magazine.sebastianraschka.com/p/looped-transformers-qwen4-on-the-c1d704e3",
+            "title": "Looped Transformers, Qwen4 on the DGX Spark, and the Open-Weight Gap | Ahead of AI",
+            "summary": "Hi, I’m Sebastian Raschka.",
+            "image": {
+                "url": "https://substackcdn.com/image/fetch/$s_!lG8P!,w_1200,h_600,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb26314e6-b42e-4170-bb28-c3ef7ad81855_3000x1500.png",
+                "type": "png"
+            },
+            "date_modified": "2026-12-21T22:53:28.000Z",
+            "date_published": "2026-12-21T22:53:28.000Z",
+            "author": {
+                "name": "Sebastian Raschka, PhD"
+            },
+            "tags": [
+                "論文・研究"
+            ],
+            "_custom": {
+                "hatenaCount": 0,
+                "originalTitle": "Looped Transformers, Qwen4 on the DGX Spark, and the Open-Weight Gap",
+                "blogTitle": "Ahead of AI",
+                "blogLink": "https://magazine.sebastianraschka.com",
+                "blogLinkMd5Hash": "15630b41998a80496bcca93f2406d9c1",
+                "favicon": "https://substackcdn.com/image/fetch/$s_!H1CS!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F342e39ec-514c-4b4d-8a76-6acf0cbd8248%2Ffavicon.ico",
+                "genericImage": false,
+                "distinctSummary": false,
+                "pickReason": "",
+                "shelf": "papers",
+                "shelfLabel": "論文・研究",
+                "sourceLabel": "Ahead of AI",
+                "score": 0.942,
+                "signals": [],
+                "penalties": []
+            }
+        },
+        {
+            "id": "https://magazine.sebastianraschka.com/p/roundup-looped-transformers-qwen4",
+            "content_html": "December 2026 LLM Research Roundup",
+            "url": "https://magazine.sebastianraschka.com/p/roundup-looped-transformers-qwen4",
+            "title": "Looped Transformers, Qwen4 on the DGX Spark, and the Open-Weight Gap | Ahead of AI",
+            "summary": "December 2026 LLM Research Roundup",
+            "image": {
+                "url": "https://substackcdn.com/image/fetch/$s_!lb_1!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1050617f-6dc3-46d0-8dec-0d3981fd9605_2912x1632.png",
+                "type": "png"
+            },
+            "date_modified": "2026-12-19T12:51:30.000Z",
+            "date_published": "2026-12-19T12:51:30.000Z",
+            "author": {
+                "name": "Sebastian Raschka, PhD"
+            },
+            "tags": [
+                "論文・研究"
+            ],
+            "_custom": {
+                "hatenaCount": 0,
+                "originalTitle": "Looped Transformers, Qwen4 on the DGX Spark, and the Open-Weight Gap",
+                "blogTitle": "Ahead of AI",
+                "blogLink": "https://magazine.sebastianraschka.com",
+                "blogLinkMd5Hash": "15630b41998a80496bcca93f2406d9c1",
+                "favicon": "https://substackcdn.com/image/fetch/$s_!H1CS!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F342e39ec-514c-4b4d-8a76-6acf0cbd8248%2Ffavicon.ico",
+                "genericImage": false,
+                "distinctSummary": false,
+                "pickReason": "",
+                "shelf": "papers",
+                "shelfLabel": "論文・研究",
+                "sourceLabel": "Ahead of AI",
+                "score": 0.836,
+                "signals": [],
+                "penalties": []
+            }
+        },
+        {
+            "id": "bn2tAgg5SH6ghbygM",
+            "content_html": "Today, METR released their reports on the state of alignment and control at Anthropic. Unlike the AI R&amp;D update a few months ago, most of the evidenc…",
+            "url": "https://www.alignmentforum.org/posts/bn2tAgg5SH6ghbygM/my-personal-takes-on-metr-s-alignment-assessment-of",
+            "title": "My personal takes on METR’s alignment assessment of Anthropic models | AI Alignment Forum",
+            "summary": "Today, METR released their reports on the state of alignment and control at Anthropic. Unlike the AI R&amp;D update a few months ago, most of the evidenc…",
+            "image": {
+                "url": "https://res.cloudinary.com/lesswrong-2-0/image/upload/c_limit,w_1200,q_auto,f_jpg/f_auto,q_auto/v1/mirroredImages/bn2tAgg5SH6ghbygM/asz353clzmgguceto13l"
+            },
+            "date_modified": "2026-12-23T03:38:42.000Z",
+            "date_published": "2026-12-23T03:38:42.000Z",
+            "author": {
+                "name": "Buck"
+            },
+            "tags": [
+                "論文・研究"
+            ],
+            "_custom": {
+                "hatenaCount": 0,
+                "originalTitle": "My personal takes on METR’s alignment assessment of Anthropic models",
+                "blogTitle": "AI Alignment Forum",
+                "blogLink": "https://www.alignmentforum.org",
+                "blogLinkMd5Hash": "c5f8c6562c152d9070de91b9a8917100",
+                "favicon": "https://res.cloudinary.com/dq3pms5lt/image/upload/v1531267596/alignmentForum_favicon_o9bjnl.png",
+                "genericImage": false,
+                "distinctSummary": true,
+                "pickReason": "",
+                "shelf": "papers",
+                "shelfLabel": "論文・研究",
+                "sourceLabel": "Alignment Forum",
+                "score": 0.833,
+                "signals": [],
+                "penalties": []
+            }
+        },
+        {
+            "id": "N3LHaPaHHyny4oGNd",
+            "content_html": "Authors: David Rein, Asa Cooper Stickland, and Hjalmar Wijk • Primary assessment window: Mid-October – early December …",
+            "url": "https://www.alignmentforum.org/posts/N3LHaPaHHyny4oGNd/independent-assessment-of-anthropic-s-agent-control-and",
+            "title": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems [METR Mid-Oct to Early Dec] | AI Alignment Forum",
+            "summary": "Authors: David Rein, Asa Cooper Stickland, and Hjalmar Wijk • Primary assessment window: Mid-October – early December …",
+            "image": {
+                "url": "https://res.cloudinary.com/lesswrong-2-0/image/upload/c_limit,w_1200,q_auto,f_jpg/f_auto,q_auto/v1/mirroredImages/N3LHaPaHHyny4oGNd/v4trimdq3rfar09ddcqt"
+            },
+            "date_modified": "2026-12-23T00:45:09.000Z",
+            "date_published": "2026-12-23T00:45:09.000Z",
+            "author": {
+                "name": "Tim Hua"
+            },
+            "tags": [
+                "論文・研究"
+            ],
+            "_custom": {
+                "hatenaCount": 0,
+                "originalTitle": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems [METR Mid-Oct to Early Dec]",
+                "blogTitle": "AI Alignment Forum",
+                "blogLink": "https://www.alignmentforum.org",
+                "blogLinkMd5Hash": "c5f8c6562c152d9070de91b9a8917100",
+                "favicon": "https://res.cloudinary.com/dq3pms5lt/image/upload/v1531267596/alignmentForum_favicon_o9bjnl.png",
+                "genericImage": false,
+                "distinctSummary": true,
+                "pickReason": "",
+                "shelf": "papers",
+                "shelfLabel": "論文・研究",
+                "sourceLabel": "Alignment Forum",
+                "score": 0.828,
+                "signals": [],
+                "penalties": []
+            }
+        },
+        {
+            "id": "FGdMJgonhrwewLJne",
+            "content_html": "Primary assessment window: Sep 28, 2026 – early November (frontier model: Model 4) …",
+            "url": "https://www.alignmentforum.org/posts/FGdMJgonhrwewLJne/independent-assessment-of-plausible-worst-case-misalignment",
+            "title": "Independent Assessment of Plausible Worst-Case Misalignment in Anthropic Models [METR; Oct-early Nov] | AI Alignment Forum",
+            "summary": "Primary assessment window: Sep 28, 2026 – early November (frontier model: Model 4) …",
+            "image": {
+                "url": "https://res.cloudinary.com/lesswrong-2-0/image/upload/c_limit,w_1200,q_auto,f_jpg/f_auto,q_auto/v1/mirroredImages/FGdMJgonhrwewLJne/cvr8zrlf7xdfg497qqxl"
+            },
+            "date_modified": "2026-12-22T23:39:44.000Z",
+            "date_published": "2026-12-22T23:39:44.000Z",
+            "author": {
+                "name": "ryan_greenblatt"
+            },
+            "tags": [
+                "論文・研究"
+            ],
+            "_custom": {
+                "hatenaCount": 0,
+                "originalTitle": "Independent Assessment of Plausible Worst-Case Misalignment in Anthropic Models [METR; Oct-early Nov]",
+                "blogTitle": "AI Alignment Forum",
+                "blogLink": "https://www.alignmentforum.org",
+                "blogLinkMd5Hash": "c5f8c6562c152d9070de91b9a8917100",
+                "favicon": "https://res.cloudinary.com/dq3pms5lt/image/upload/v1531267596/alignmentForum_favicon_o9bjnl.png",
+                "genericImage": false,
+                "distinctSummary": true,
+                "pickReason": "",
+                "shelf": "papers",
+                "shelfLabel": "論文・研究",
+                "sourceLabel": "Alignment Forum",
+                "score": 0.826,
+                "signals": [],
+                "penalties": []
+            }
+        },
+        {
+            "id": "https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/",
+            "content_html": "With recent excitement on deploying new computing platforms to space, it is clear that future deep learning models will increasingly be run in extremely hostile environments—places where the hardwa...",
+            "url": "https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/",
+            "title": "Hardening Neural Networks for Space | The Berkeley Artificial Intelligence Research Blog",
+            "summary": "With recent excitement on deploying new computing platforms to space, it is clear that future deep learning models will increasingly be run in extremely hostile environments—places where the hardwa...",
+            "image": {
+                "url": "https://bair.berkeley.edu/static/blog/hardening-intelligence/card.jpg",
+                "type": "jpg"
+            },
+            "date_modified": "2026-12-21T21:30:00.000Z",
+            "date_published": "2026-12-21T21:30:00.000Z",
+            "tags": [
+                "論文・研究"
+            ],
+            "_custom": {
+                "hatenaCount": 0,
+                "originalTitle": "Hardening Neural Networks for Space",
+                "blogTitle": "The Berkeley Artificial Intelligence Research Blog",
+                "blogLink": "https://bair.berkeley.edu/blog/",
+                "blogLinkMd5Hash": "0421480e7373509fd87078999c0dc536",
+                "genericImage": false,
+                "distinctSummary": true,
+                "pickReason": "",
+                "shelf": "papers",
+                "shelfLabel": "論文・研究",
+                "sourceLabel": "BAIR",
+                "score": 0.783,
+                "signals": [],
+                "penalties": []
+            }
+        },
+        {
+            "id": "https://bair.berkeley.edu/blog/2026/12/21/population-serving/",
+            "content_html": "Can deployed models learn from the inference compute they already use? Population serving answers requests using perturbed copies of a common model, scores them on their own traffic, and periodical...",
+            "url": "https://bair.berkeley.edu/blog/2026/12/21/population-serving/",
+            "title": "Learning Continually from Inference Compute | The Berkeley Artificial Intelligence Research Blog",
+            "summary": "Can deployed models learn from the inference compute they already use? Population serving answers requests using perturbed copies of a common model, scores them on their own traffic, and periodical...",
+            "image": {
+                "url": "https://bair.berkeley.edu/static/blog/population-serving/card.png",
+                "type": "png"
+            },
+            "date_modified": "2026-12-21T20:54:00.000Z",
+            "date_published": "2026-12-21T20:54:00.000Z",
+            "tags": [
+                "論文・研究"
+            ],
+            "_custom": {
+                "hatenaCount": 0,
+                "originalTitle": "Learning Continually from Inference Compute",
+                "blogTitle": "The Berkeley Artificial Intelligence Research Blog",
+                "blogLink": "https://bair.berkeley.edu/blog/",
+                "blogLinkMd5Hash": "0421480e7373509fd87078999c0dc536",
+                "genericImage": false,
+                "distinctSummary": true,
+                "pickReason": "",
+                "shelf": "papers",
+                "shelfLabel": "論文・研究",
+                "sourceLabel": "BAIR",
+                "score": 0.782,
+                "signals": [],
+                "penalties": []
+            }
+        },
+        {
+            "id": "https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures/",
+            "content_html": "General Science",
+            "url": "https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures/",
+            "title": "Transforming raw NMR spectra into precise molecular structures | The latest research from Google",
+            "summary": "General Science",
+            "image": {
+                "url": "https://storage.googleapis.com/gweb-research2023-media/images/HO_previewImage1.width-800.format-jpeg.jpg",
+                "type": "jpg"
+            },
+            "date_modified": "2026-12-23T15:21:10.000Z",
+            "date_published": "2026-12-23T15:21:10.000Z",
+            "tags": [
+                "論文・研究",
+                "General Science",
+                "Health &amp; Bioscience",
+                "Machine Intelligence"
+            ],
+            "_custom": {
+                "hatenaCount": 0,
+                "originalTitle": "Transforming raw NMR spectra into precise molecular structures",
+                "blogTitle": "The latest research from Google",
+                "blogLink": "https://research.google/blog/",
+                "blogLinkMd5Hash": "6cddc3d1f5e2f0629d669aae09d83c6b",
+                "favicon": "https://www.gstatic.com/images/branding/googleg_gradient/1x/googleg_gradient_standard_20dp.png",
+                "genericImage": true,
+                "distinctSummary": false,
+                "pickReason": "",
+                "shelf": "papers",
+                "shelfLabel": "論文・研究",
+                "sourceLabel": "Google Research",
+                "score": 0.683,
+                "signals": [],
+                "penalties": []
+            }
+        },
+        {
+            "id": "https://www.anthropic.com/research/tools-for-a-golden-library",
+            "content_html": "Our engineers have been working with mathematicians to formalize the current state of quantum topology in Lean. In a guest post, the quantum topologist David Jordan discusses building this library and how he hopes it might help mathematicians.",
+            "url": "https://www.anthropic.com/research/tools-for-a-golden-library",
+            "title": "Tools for building a golden library for all of mathematics | Anthropic Research",
+            "summary": "Our engineers have been working with mathematicians to formalize the current state of quantum topology in Lean. In a guest post, the quantum topologist David Jordan discusses building this library and",
+            "image": {
+                "height": "630",
+                "url": "https://assets.claude.com/6f1fe9e147a704ba9678586955c90b04af7c297e.jpg?rect=0%2C0%2C1200%2C630&w=1200&h=630&fit=crop",
+                "width": "1200",
+                "alt": "Two versions of the Pythagorean theorem's diagram of squares on a right triangle, side by side. On the left, the squares are cut from an old printed table of calculations and laid on blue dotted paper; on the right, the same shapes are cut out of the table, showing blue beneath.",
+                "type": "jpg"
+            },
+            "date_modified": "2026-12-23T00:00:00.000Z",
+            "date_published": "2026-12-23T00:00:00.000Z",
+            "tags": [
+                "論文・研究",
+                "Research"
+            ],
+            "_custom": {
+                "hatenaCount": 0,
+                "originalTitle": "Tools for building a golden library for all of mathematics",
+                "blogTitle": "Anthropic Research",
+                "blogLink": "https://www.anthropic.com/research",
+                "blogLinkMd5Hash": "7826413b7d9e51e03960087348be394d",
+                "favicon": "https://www.anthropic.com/favicon.ico",
+                "genericImage": false,
+                "distinctSummary": true,
+                "pickReason": "",
+                "shelf": "papers",
+                "shelfLabel": "論文・研究",
+                "sourceLabel": "Anthropic Research",
+                "score": 0.662,
+                "signals": [],
+                "penalties": []
+            }
+        },
+        {
+            "id": "https://research.google/blog/embedding-free-topic-discovery-in-google-shopping/",
+            "content_html": "Machine Intelligence",
+            "url": "https://research.google/blog/embedding-free-topic-discovery-in-google-shopping/",
+            "title": "Embedding-free topic discovery in Google Shopping | The latest research from Google",
+            "summary": "Machine Intelligence",
+            "image": {
+                "url": "https://storage.googleapis.com/gweb-research2023-media/images/HO_previewImage1.width-800.format-jpeg.jpg",
+                "type": "jpg"
+            },
+            "date_modified": "2026-12-22T15:57:40.000Z",
+            "date_published": "2026-12-22T15:57:40.000Z",
+            "tags": [
+                "論文・研究",
+                "Machine Intelligence",
+                "Natural Language Processing",
+                "Responsible AI",
+                "Security, Privacy and Abuse Prevention"
+            ],
+            "_custom": {
+                "hatenaCount": 0,
+                "originalTitle": "Embedding-free topic discovery in Google Shopping",
+                "blogTitle": "The latest research from Google",
+                "blogLink": "https://research.google/blog/",
+                "blogLinkMd5Hash": "6cddc3d1f5e2f0629d669aae09d83c6b",
+                "favicon": "https://www.gstatic.com/images/branding/googleg_gradient/1x/googleg_gradient_standard_20dp.png",
+                "genericImage": true,
+                "distinctSummary": false,
+                "pickReason": "",
+                "shelf": "papers",
+                "shelfLabel": "論文・研究",
+                "sourceLabel": "Google Research",
+                "score": 0.651,
+                "signals": [],
+                "penalties": []
+            }
+        },
+        {
+            "id": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+            "content_html": "Google DeepMind shares an early assessment of its built-in security oversight agent—combining AI reasoning, code-based rules, and Google security tools.",
+            "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+            "title": "Bringing real-time security oversight to AI agents | Google DeepMind News",
+            "summary": "Google DeepMind shares an early assessment of its built-in security oversight agent—combining AI reasoning, code-based rules, and Google security tools.",
+            "image": {
+                "url": "https://lh3.googleusercontent.com/ZhM8IQLqznSEvNgPz5cIS2Y8XdnM8v8VvXVpNyuyVQPm0uEnw4t1nJL6CN2Z2lkL4lRbnvCu7PaHQ789CKLIU87IINwXApI9c25vTQCgracm9nPIrw=w1200-h630-n-nu-rw"
+            },
+            "date_modified": "2026-12-22T14:02:46.000Z",
+            "date_published": "2026-12-22T14:02:46.000Z",
+            "tags": [
+                "論文・研究"
+            ],
+            "_custom": {
+                "hatenaCount": 0,
+                "originalTitle": "Bringing real-time security oversight to AI agents",
+                "blogTitle": "Google DeepMind News",
+                "blogLink": "https://deepmind.google/blog/",
+                "blogLinkMd5Hash": "fcf9398e752f0ca2e67619ec47e9daf5",
+                "favicon": "https://storage.googleapis.com/gdm-deepmind-com-prod-public/icons/google_deepmind_32dp.ico",
+                "genericImage": false,
+                "distinctSummary": true,
+                "pickReason": "",
+                "shelf": "papers",
+                "shelfLabel": "論文・研究",
+                "sourceLabel": "Google DeepMind",
+                "score": 0.648,
+                "signals": [],
+                "penalties": []
+            }
+        },
+        {
+            "id": "https://www.anthropic.com/research/will-claude-discover-dark-matter",
+            "content_html": "In this guest post, Ben Safdi, a theoretical particle physics professor at UC Berkeley who focuses on understanding the microscopic nature of dark matter, shares how he and his collaborators are using Claude to accelerate the process of discovering dark matter by developing the Cal Axion LC (CAL) experiment.",
+            "url": "https://www.anthropic.com/research/will-claude-discover-dark-matter",
+            "title": "Will Claude discover dark matter? No, but it can help (a lot) | Anthropic Research",
+            "summary": "In this guest post, Ben Safdi, a theoretical particle physics professor at UC Berkeley who focuses on understanding the microscopic nature of dark matter, shares how he and his collaborators are using",
+            "image": {
+                "url": "https://assets.claude.com/f4594048a9bad85f64833e00066932767c75375e.jpg",
+                "alt": "Collage of a white wave running across two panels: curved grid lines on black at left, and a cream-colored ring on dotted blue at right.",
+                "type": "jpg"
+            },
+            "date_modified": "2026-12-22T00:00:00.000Z",
+            "date_published": "2026-12-22T00:00:00.000Z",
+            "tags": [
+                "論文・研究",
+                "Research"
+            ],
+            "_custom": {
+                "hatenaCount": 0,
+                "originalTitle": "Will Claude discover dark matter? No, but it can help (a lot)",
+                "blogTitle": "Anthropic Research",
+                "blogLink": "https://www.anthropic.com/research",
+                "blogLinkMd5Hash": "7826413b7d9e51e03960087348be394d",
+                "favicon": "https://www.anthropic.com/favicon.ico",
+                "genericImage": false,
+                "distinctSummary": true,
+                "pickReason": "",
+                "shelf": "papers",
+                "shelfLabel": "論文・研究",
+                "sourceLabel": "Anthropic Research",
+                "score": 0.63,
+                "signals": [],
+                "penalties": []
+            }
+        },
+        {
+            "id": "https://www.anthropic.com/research/aligning-claude",
+            "content_html": "We’re publishing two technical reports on our process for alignment. One provides an overview of our alignment training methods, and the other describes our alignment evaluations.",
+            "url": "https://www.anthropic.com/research/aligning-claude",
+            "title": "Sharing our current approach to aligning Claude | Anthropic Research",
+            "summary": "We’re publishing two technical reports on our process for alignment. One provides an overview of our alignment training methods, and the other describes our alignment evaluations.",
+            "image": {
+                "url": "https://assets.claude.com/bcaa4caef7560368cafe3252c551fc1718bad475.jpg",
+                "type": "jpg"
+            },
+            "date_modified": "2026-12-21T00:00:00.000Z",
+            "date_published": "2026-12-21T00:00:00.000Z",
+            "tags": [
+                "論文・研究",
+                "Research"
+            ],
+            "_custom": {
+                "hatenaCount": 2,
+                "originalTitle": "Sharing our current approach to aligning Claude",
+                "blogTitle": "Anthropic Research",
+                "blogLink": "https://www.anthropic.com/research",
+                "blogLinkMd5Hash": "7826413b7d9e51e03960087348be394d",
+                "favicon": "https://www.anthropic.com/favicon.ico",
+                "genericImage": false,
+                "distinctSummary": true,
+                "pickReason": "",
+                "shelf": "papers",
+                "shelfLabel": "論文・研究",
+                "sourceLabel": "Anthropic Research",
+                "score": 0.599,
+                "signals": [],
+                "penalties": []
+            }
+        },
+        {
+            "id": "https://www.anthropic.com/research/ai-changing-ai-research",
+            "content_html": "We share new data on how research work is changing at Anthropic. Humans increasingly act as managers of AI agents, and no area of our research is fully automated.",
+            "url": "https://www.anthropic.com/research/ai-changing-ai-research",
+            "title": "How AI is changing AI research | Anthropic Research",
+            "summary": "We share new data on how research work is changing at Anthropic. Humans increasingly act as managers of AI agents, and no area of our research is fully automated.",
+            "image": {
+                "url": "https://assets.claude.com/ba3484a342c5c7b649db12deb1a14743866e1007.jpg",
+                "alt": "A vintage photo of hands guiding thread on a textile machine, beside a diagram of a punch-card loom mechanism on blue paper.",
+                "type": "jpg"
+            },
+            "date_modified": "2026-12-21T00:00:00.000Z",
+            "date_published": "2026-12-21T00:00:00.000Z",
+            "tags": [
+                "論文・研究",
+                "Research"
+            ],
+            "_custom": {
+                "hatenaCount": 0,
+                "originalTitle": "How AI is changing AI research",
+                "blogTitle": "Anthropic Research",
+                "blogLink": "https://www.anthropic.com/research",
+                "blogLinkMd5Hash": "7826413b7d9e51e03960087348be394d",
+                "favicon": "https://www.anthropic.com/favicon.ico",
+                "genericImage": false,
+                "distinctSummary": true,
+                "pickReason": "",
+                "shelf": "papers",
+                "shelfLabel": "論文・研究",
+                "sourceLabel": "Anthropic Research",
+                "score": 0.599,
+                "signals": [],
+                "penalties": []
+            }
+        },
+        {
+            "id": "https://magazine.sebastianraschka.com/p/how-us-and-chinese-llms-build-on",
+            "content_html": "Where Components in Modern LLM Architectures Came From and How These Ideas Traveled Between Research Labs",
+            "url": "https://magazine.sebastianraschka.com/p/how-us-and-chinese-llms-build-on",
+            "title": "How US and Chinese LLMs Build on Each Other | Ahead of AI",
+            "summary": "Where Components in Modern LLM Architectures Came From and How These Ideas Traveled Between Research Labs",
+            "image": {
+                "url": "https://substackcdn.com/image/fetch/$s_!e5Jq!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Faa27c7c6-4692-4726-89af-2e7b01c74f43_2912x1632.png",
+                "type": "png"
+            },
+            "date_modified": "2026-12-12T12:21:28.000Z",
+            "date_published": "2026-12-12T12:21:28.000Z",
+            "author": {
+                "name": "Sebastian Raschka, PhD"
+            },
+            "tags": [
+                "論文・研究"
+            ],
+            "_custom": {
+                "hatenaCount": 1,
+                "originalTitle": "How US and Chinese LLMs Build on Each Other",
+                "blogTitle": "Ahead of AI",
+                "blogLink": "https://magazine.sebastianraschka.com",
+                "blogLinkMd5Hash": "15630b41998a80496bcca93f2406d9c1",
+                "favicon": "https://substackcdn.com/image/fetch/$s_!H1CS!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F342e39ec-514c-4b4d-8a76-6acf0cbd8248%2Ffavicon.ico",
+                "genericImage": false,
+                "distinctSummary": true,
+                "pickReason": "",
+                "shelf": "papers",
+                "shelfLabel": "論文・研究",
+                "sourceLabel": "Ahead of AI",
+                "score": 0.591,
+                "signals": [],
+                "penalties": []
+            }
+        },
+        {
+            "id": "https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk/",
+            "content_html": "Machine Intelligence",
+            "url": "https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk/",
+            "title": "Why Europe’s search data sharing mandate puts users’ privacy at risk | The latest research from Google",
+            "summary": "Machine Intelligence",
+            "image": {
+                "url": "https://storage.googleapis.com/gweb-research2023-media/images/HO_previewImage1.width-800.format-jpeg.jpg",
+                "type": "jpg"
+            },
+            "date_modified": "2026-12-18T22:05:00.000Z",
+            "date_published": "2026-12-18T22:05:00.000Z",
+            "tags": [
+                "論文・研究",
+                "Machine Intelligence",
+                "Security, Privacy and Abuse Prevention"
+            ],
+            "_custom": {
+                "hatenaCount": 0,
+                "originalTitle": "Why Europe’s search data sharing mandate puts users’ privacy at risk",
+                "blogTitle": "The latest research from Google",
+                "blogLink": "https://research.google/blog/",
+                "blogLinkMd5Hash": "6cddc3d1f5e2f0629d669aae09d83c6b",
+                "favicon": "https://www.gstatic.com/images/branding/googleg_gradient/1x/googleg_gradient_standard_20dp.png",
+                "genericImage": true,
+                "distinctSummary": false,
+                "pickReason": "",
+                "shelf": "papers",
+                "shelfLabel": "論文・研究",
+                "sourceLabel": "Google Research",
+                "score": 0.541,
+                "signals": [],
+                "penalties": []
+            }
+        },
+        {
+            "id": "https://bair.berkeley.edu/blog/2026/12/14/bair-at-cdc-2026/",
+            "content_html": "The 65th IEEE Conference on Decision and Control (CDC) takes place December 15–18, 2026, at the Hilton Hawaiian Village in Honolulu, Hawaiʻi, preceded by workshops on December 14. Berkeley research...",
+            "url": "https://bair.berkeley.edu/blog/2026/12/14/bair-at-cdc-2026/",
+            "title": "BAIR at CDC 2026 | The Berkeley Artificial Intelligence Research Blog",
+            "summary": "The 65th IEEE Conference on Decision and Control (CDC) takes place December 15–18, 2026, at the Hilton Hawaiian Village in Honolulu, Hawaiʻi, preceded by workshops on December 14. Berkeley research...",
+            "image": {
+                "url": "https://bair.berkeley.edu/static/blog/bair-at-cdc-2026/cover-full.png",
+                "type": "png"
+            },
+            "date_modified": "2026-12-14T09:00:00.000Z",
+            "date_published": "2026-12-14T09:00:00.000Z",
+            "tags": [
+                "論文・研究"
+            ],
+            "_custom": {
+                "hatenaCount": 0,
+                "originalTitle": "BAIR at CDC 2026",
+                "blogTitle": "The Berkeley Artificial Intelligence Research Blog",
+                "blogLink": "https://bair.berkeley.edu/blog/",
+                "blogLinkMd5Hash": "0421480e7373509fd87078999c0dc536",
+                "genericImage": false,
+                "distinctSummary": true,
+                "pickReason": "",
+                "shelf": "papers",
+                "shelfLabel": "論文・研究",
+                "sourceLabel": "BAIR",
+                "score": 0.54,
+                "signals": [],
+                "penalties": []
+            }
+        }
+    ]
+}

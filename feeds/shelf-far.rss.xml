@@ -1,0 +1,344 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom">
+    <channel>
+        <title>RSS (遠い分野)</title>
+        <link>https://higa4yama3.github.io/tech-blog-rss-feed/feeds/shelf-far.atom.xml</link>
+        <description>科学、人文、手仕事、インフラ。技術から離れた読みもの。古くならないので、急がずに</description>
+        <lastBuildDate>Sat, 26 Dec 2026 20:02:45 GMT</lastBuildDate>
+        <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
+        <generator>higa4yama3/tech-blog-rss-feed</generator>
+        <language>ja</language>
+        <image>
+            <title>RSS (遠い分野)</title>
+            <url>https://higa4yama3.github.io/tech-blog-rss-feed/images/icon.png</url>
+            <link>https://higa4yama3.github.io/tech-blog-rss-feed/feeds/shelf-far.atom.xml</link>
+        </image>
+        <copyright>higa4yama3/tech-blog-rss-feed</copyright>
+        <atom:link href="https://higa4yama3.github.io/tech-blog-rss-feed/feeds/shelf-far.rss.xml" rel="self" type="application/rss+xml"/>
+        <item>
+            <title><![CDATA[計算で運べるものが全部運べた後に，体はなぜ動くのか．国交省で話した2075年までの移動と国土 | 落合陽一]]></title>
+            <link>https://note.com/ochyai/n/n70a3d9d1337b</link>
+            <guid>https://note.com/ochyai/n/n70a3d9d1337b</guid>
+            <pubDate>Fri, 25 Dec 2026 11:30:30 GMT</pubDate>
+            <description><![CDATA[問い直す
+落合陽一です．連載「身のまわりの計算」の第2回では，黒い猫の毛を計算した．今回は番外で，家の中よりずっと大きいものを計算する．2075年までの，日本の移動と国土である． 2026年の12月24日に，国土交通省の検討会で話をした．「新時代の幹線公共交通ネットワークのあり方に関する検討会」という長い名前の会で，新幹線や飛行機のように都市と都市を結ぶ太い足が，これから何のためにあってどんな役割]]></description>
+            <content:encoded><![CDATA[問い直す
+落合陽一です．連載「身のまわりの計算」の第2回では，黒い猫の毛を計算した．今回は番外で，家の中よりずっと大きいものを計算する．2075年までの，日本の移動と国土である． 2026年の12月24日に，国土交通省の検討会で話をした．「新時代の幹線公共交通ネットワークのあり方に関する検討会」という長い名前の会で，新幹線や飛行機のように都市と都市を結ぶ太い足が，これから何のためにあってどんな役割を持つのかを，長い目で考え直している．僕の受け持ちは2075年までの移動と国土の話だったので，人口もAIも電気も移動も，高いほうと低いほうの二つの数で挟んで並べた． 資料の本編は32枚ある．順に並べ]]></content:encoded>
+            <category>遠い分野</category>
+            <enclosure length="0" type="png" url="https://assets.st-note.com/production/uploads/images/355197978/rectangle_large_type_2_2f7fffbb089fcdcb4c12ada6e01ffe93.png?fit=bounds&amp;quality=85&amp;width=1280"/>
+        </item>
+        <item>
+            <title><![CDATA[AとDのあいだ ―― サイバー革命の次のフロンティア | ニューロサイエンスとマーケティングの間 - Between Neuroscience and Marketing]]></title>
+            <link>https://kaz-ataka.hatenablog.com/entry/2026/12/13/154407</link>
+            <guid>https://kaz-ataka.hatenablog.com/entry/2026/12/13/154407</guid>
+            <pubDate>Sun, 13 Dec 2026 06:44:07 GMT</pubDate>
+            <description><![CDATA[Nagara River Estuary Barrage, near the mouth of the Kiso Three Rivers, Kuwana, Mie, Japan. Leica M10-P, Summilux-M 50mm f/1.4 ASPH., RAW.Physical AIでは日本に強みがあるという話をよく聞くが、本当にそう思うか、と聞かれることが増えた。日本はロボットに強い]]></description>
+            <content:encoded><![CDATA[Nagara River Estuary Barrage, near the mouth of the Kiso Three Rivers, Kuwana, Mie, Japan. Leica M10-P, Summilux-M 50mm f/1.4 ASPH., RAW.Physical AIでは日本に強みがあるという話をよく聞くが、本当にそう思うか、と聞かれることが増えた。日本はロボットに強い。精密機械にもセンサーにも強い。だからPhysical AIには勝ち筋があるという。そんなに単純な話なのだろうか。一方で僕は、この話には通常語られているのとは少し異なる、かなり大きな可能性があるとも思…]]></content:encoded>
+            <category>遠い分野</category>
+            <enclosure length="0" type="jpg" url="https://cdn.image.st-hatena.com/image/scale/60d1417abd7ff604becbbbe9cf5aa30beb7cac9a/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fk%2Fkaz_ataka%2F20260903%2F20260903114058.jpg" alt="AとDのあいだ ―― サイバー革命の次のフロンティア - ニューロサイエンスとマーケティングの間 - Between Neuroscience and Marketing"/>
+        </item>
+        <item>
+            <title><![CDATA[Not ready to share——シェアの上流にあるコモンズ・エコノミー | ニューロサイエンスとマーケティングの間 - Between Neuroscience and Marketing]]></title>
+            <link>https://kaz-ataka.hatenablog.com/entry/2026/12/06/140100</link>
+            <guid>https://kaz-ataka.hatenablog.com/entry/2026/12/06/140100</guid>
+            <pubDate>Sun, 06 Dec 2026 05:01:00 GMT</pubDate>
+            <description><![CDATA[Old stone walls and steps returning to the forest, Matsuno, in the upper reaches of the Shimanto River, Ehime, Japan. Leica M10-P, Summilux-M 50mm f/1.4 ASPH., RAW. 先日、シェアリングエコノミー協会の10周年イベント「シェアサミット20]]></description>
+            <content:encoded><![CDATA[Old stone walls and steps returning to the forest, Matsuno, in the upper reaches of the Shimanto River, Ehime, Japan. Leica M10-P, Summilux-M 50mm f/1.4 ASPH., RAW. 先日、シェアリングエコノミー協会の10周年イベント「シェアサミット2026」で、キーセッション「SHARE THE FUTURE ―AI時代の豊かさとは」に登壇した。山口周さん、協会代表理事の上田祐司さんと僕の三人を、WIRED日本版編集長の松島倫明さんがモデレートする…]]></content:encoded>
+            <category>遠い分野</category>
+            <enclosure length="0" type="jpg" url="https://cdn.image.st-hatena.com/image/scale/781124e7948e8298fa32b25339f21b0c8b4e9dd4/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fk%2Fkaz_ataka%2F20261122%2F20261122102044.jpg" alt="Not ready to share——シェアの上流にあるコモンズ・エコノミー - ニューロサイエンスとマーケティングの間 - Between Neuroscience and Marketing"/>
+        </item>
+        <item>
+            <title><![CDATA[AIでしか生み出せない価値とは何か ― 4つの壁と8つの価値創造 | ニューロサイエンスとマーケティングの間 - Between Neuroscience and Marketing]]></title>
+            <link>https://kaz-ataka.hatenablog.com/entry/2026/11/28/085335</link>
+            <guid>https://kaz-ataka.hatenablog.com/entry/2026/11/28/085335</guid>
+            <pubDate>Fri, 27 Nov 2026 23:53:35 GMT</pubDate>
+            <description><![CDATA[Meguro River, in the uppermost reaches of the Shimanto River, Shikoku, Japan. Leica M10-P, Summilux-M 50mm f/1.4 ASPH., RAW.AIはすごい。そう感じていない人は、僕の周りにはもうほとんどいない。ちょっと指示を出せばメールの返信を書いてくれる。かなり面倒な分析も、こういうことをや]]></description>
+            <content:encoded><![CDATA[Meguro River, in the uppermost reaches of the Shimanto River, Shikoku, Japan. Leica M10-P, Summilux-M 50mm f/1.4 ASPH., RAW.AIはすごい。そう感じていない人は、僕の周りにはもうほとんどいない。ちょっと指示を出せばメールの返信を書いてくれる。かなり面倒な分析も、こういうことをやりたいと伝えれば、それなりのものが出てくる。人間が短時間ではとても読み切れない量の資料も、一瞬で要約してくれる。かつては知的生産の基礎技能の一つだった会議のメモ取りすら、若い人たちの間ではAIに任せる…]]></content:encoded>
+            <category>遠い分野</category>
+            <enclosure length="0" type="jpg" url="https://cdn.image.st-hatena.com/image/scale/42787d4b2f5cf738996f8bdb7e5610ab88beb08b/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fk%2Fkaz_ataka%2F20261121%2F20261121150642.jpg" alt="AIでしか生み出せない価値とは何か ― 4つの壁と8つの価値創造 - ニューロサイエンスとマーケティングの間 - Between Neuroscience and Marketing"/>
+        </item>
+        <item>
+            <title><![CDATA[Top Construction Physics Posts of 2026, and Suggest a Post Idea | Construction Physics]]></title>
+            <link>https://www.construction-physics.com/p/top-construction-physics-posts-of</link>
+            <guid>https://www.construction-physics.com/p/top-construction-physics-posts-of</guid>
+            <pubDate>Sat, 26 Dec 2026 13:37:13 GMT</pubDate>
+            <description><![CDATA[Construction Physics is taking a brief holiday break from the normal reading list this week.]]></description>
+            <content:encoded><![CDATA[Construction Physics is taking a brief holiday break from the normal reading list this week.]]></content:encoded>
+            <category>遠い分野</category>
+            <enclosure length="0" type="image/jpg%3Fv%3D175918144%26version%3D9" url="https://substackcdn.com/image/fetch/$s_!nRXT!,f_auto,q_auto:best,fl_progressive:steep/https%3A%2F%2Fconstructionphysics.substack.com%2Ftwitter%2Fsubscribe-card.jpg%3Fv%3D175918144%26version%3D9"/>
+        </item>
+        <item>
+            <title><![CDATA[750-Year-Old Key Lime Found in Ancient Cave | Nautilus]]></title>
+            <link>https://nautil.us/750-year-old-key-lime-found-in-ancient-cave-1287874/</link>
+            <guid>https://nautil.us/?p=1287874</guid>
+            <pubDate>Sat, 26 Dec 2026 13:00:00 GMT</pubDate>
+            <description><![CDATA[Key limes aren’t from the Florida Keys]]></description>
+            <content:encoded><![CDATA[Key limes aren’t from the Florida Keys]]></content:encoded>
+            <category>遠い分野</category>
+            <category>History</category>
+            <enclosure length="0" type="jpg" height="900" url="https://lede-admin.nautil.us/wp-content/uploads/sites/70/2026/12/old-lime-thumb.jpg" width="1600"/>
+        </item>
+        <item>
+            <title><![CDATA[マタギの本を書いた僕が，99%の人は見たい夢から出ないと宇野常寛さんに言われた話 | 落合陽一]]></title>
+            <link>https://note.com/ochyai/n/nebe9cfdaae87</link>
+            <guid>https://note.com/ochyai/n/nebe9cfdaae87</guid>
+            <pubDate>Sat, 26 Dec 2026 10:11:31 GMT</pubDate>
+            <description><![CDATA[落合陽一です．ゲームのAIを長く研究してきた三宅陽一郎さんと，評論家の宇野常寛さんと僕の三人で，僕の本『マタギドライヴ』の話をした52分の動画が，12月25日に公開された．AIが一人ひとりに見たい物を出してくれる世の中で，人はそれでも外へ出るのか，という話になったので，文字に起こした物を横に置いて，もう一回考える． 連載「自分のエージェントは，自分で作る」の第7回では，宇野さんとルンバの話をした．]]></description>
+            <content:encoded><![CDATA[落合陽一です．ゲームのAIを長く研究してきた三宅陽一郎さんと，評論家の宇野常寛さんと僕の三人で，僕の本『マタギドライヴ』の話をした52分の動画が，12月25日に公開された．AIが一人ひとりに見たい物を出してくれる世の中で，人はそれでも外へ出るのか，という話になったので，文字に起こした物を横に置いて，もう一回考える． 連載「自分のエージェントは，自分で作る」の第7回では，宇野さんとルンバの話をした．今回はその番外で，三宅さんもいる． 出版界のサグラダファミリア この本はとにかく出なかった．2022年の1月には「マタギドライブの副題が猫・きのこ・遊牧民になってしまう可能性が…」と書い]]></content:encoded>
+            <category>遠い分野</category>
+            <enclosure length="0" type="jpeg" url="https://assets.st-note.com/production/uploads/images/355757328/rectangle_large_type_2_eea2a2e62e563582fcb9784cf55fcd0c.jpeg?fit=bounds&amp;quality=85&amp;width=1280"/>
+        </item>
+        <item>
+            <title><![CDATA[ツナマヨトーストが簡単に作れる「パン工房のツナ＆マヨ」がおいしくて感謝（傑作選） | デイリーポータルＺ：ヘッドライン]]></title>
+            <link>https://dailyportalz.jp/kiji/tsuna-and-mayo</link>
+            <guid>https://dailyportalz.jp/kiji/tsuna-and-mayo</guid>
+            <pubDate>Sat, 26 Dec 2026 09:00:00 GMT</pubDate>
+            <description><![CDATA[これをパンにかけたら、ツナマヨトーストができるし、酢飯にのせて海苔で巻いたらツナマヨ軍艦が作れる。ありがとう、ツナ＆マヨ。 (江ノ島茂道)]]></description>
+            <content:encoded><![CDATA[これをパンにかけたら、ツナマヨトーストができるし、酢飯にのせて海苔で巻いたらツナマヨ軍艦が作れる。ありがとう、ツナ＆マヨ。 (江ノ島茂道)]]></content:encoded>
+            <category>遠い分野</category>
+            <enclosure length="0" type="jpg" url="https://dailyportalz.jp/application/files/5717/1318/9850/000.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[オレンジはくさい | デイリーポータルＺ：ヘッドライン]]></title>
+            <link>https://dailyportalz.jp/koresugo/oranges-hakusai</link>
+            <guid>https://dailyportalz.jp/koresugo/oranges-hakusai</guid>
+            <pubDate>Sat, 26 Dec 2026 07:00:00 GMT</pubDate>
+            <description><![CDATA[近所のスーパーで発見しました。 (読者投稿)]]></description>
+            <content:encoded><![CDATA[近所のスーパーで発見しました。 (読者投稿)]]></content:encoded>
+            <category>遠い分野</category>
+            <enclosure length="0" type="jpg" url="https://dailyportalz.jp/application/files/9117/9781/4953/form_image_1470_1_og.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[ひとり紅白歌合戦２０２６ | デイリーポータルＺ：ヘッドライン]]></title>
+            <link>https://dailyportalz.jp/kiji/hitori-kohaku-2026</link>
+            <guid>https://dailyportalz.jp/kiji/hitori-kohaku-2026</guid>
+            <pubDate>Sat, 26 Dec 2026 02:00:00 GMT</pubDate>
+            <description><![CDATA[手元の小物で済ませる最低限のアーティストものまね連発な「ひとり紅白歌合戦」、ぜんぶ理解できたキミは、エンタメ博士だ！！ (ヨシダプロ)]]></description>
+            <content:encoded><![CDATA[手元の小物で済ませる最低限のアーティストものまね連発な「ひとり紅白歌合戦」、ぜんぶ理解できたキミは、エンタメ博士だ！！ (ヨシダプロ)]]></content:encoded>
+            <category>遠い分野</category>
+            <enclosure length="0" type="jpg" url="https://dailyportalz.jp/application/files/9417/9638/7526/00kou26.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[モルフォ蝶が好きすぎて，画面に出ない青を14年追いかけている話 | 落合陽一]]></title>
+            <link>https://note.com/ochyai/n/n230dd6c24540</link>
+            <guid>https://note.com/ochyai/n/n230dd6c24540</guid>
+            <pubDate>Sat, 26 Dec 2026 00:03:30 GMT</pubDate>
+            <description><![CDATA[落合陽一です．連載「年末五夜」の第1回．12月26日から30日まで，一日に一本ずつ，作り方の話を出していく．今日だけ朝で，明日からは夜の19時に出す． モルフォ蝶の翅は金属みたいに青く光るのに，青い物がどこにも入っていない．それを計算で作ってみたら，本物の半分の明るさしか出なかった．何が足りないのかを見ていったら，9年前，僕の作品の前で子どもが言った一言に戻ってきた． 灯りに寄ってくる，計算のモル]]></description>
+            <content:encoded><![CDATA[落合陽一です．連載「年末五夜」の第1回．12月26日から30日まで，一日に一本ずつ，作り方の話を出していく．今日だけ朝で，明日からは夜の19時に出す． モルフォ蝶の翅は金属みたいに青く光るのに，青い物がどこにも入っていない．それを計算で作ってみたら，本物の半分の明るさしか出なかった．何が足りないのかを見ていったら，9年前，僕の作品の前で子どもが言った一言に戻ってきた． 灯りに寄ってくる，計算のモルフォ蝶．300頭いる 2017年の2月，六本木の展覧会に，石けん水の薄い膜に青い蝶が映る作品を出していた．名前はコロイドディスプレイという．その前で交わされた親子の会話を，僕は2月25日の夜]]></content:encoded>
+            <category>遠い分野</category>
+            <enclosure length="0" type="png" url="https://assets.st-note.com/production/uploads/images/355040991/rectangle_large_type_2_edba4771c09b38338cc6c09d75d61a99.png?fit=bounds&amp;quality=85&amp;width=1280"/>
+        </item>
+        <item>
+            <title><![CDATA[【書籍未収録エピソード特別公開②】「ニューノーマル」の彼方に消えた仲良し家族 | 考える人]]></title>
+            <link>https://kangaeruhito.jp/article/764637</link>
+            <guid>https://kangaeruhito.jp/article/764637</guid>
+            <pubDate>Fri, 25 Dec 2026 21:00:56 GMT</pubDate>
+            <description><![CDATA[「LINEが既読スルー」友人からの突然のサインに、「嫌われた？ でもなぜ？」と思い悩む。あるいは、仲の良かった友人と「もう会わない」そう決意して、自ら距離を置く――。友人関係をめぐって、そんなほろ苦い経験をしたことはありませんか？ 自らも友人との離別に苦しんだ経験のあるライターが、「いつ・どのようにして友達と別れたのか？」その経緯を20～80代の人々にインタビュー。「理由なきフェイドアウト」から「]]></description>
+            <content:encoded><![CDATA[「LINEが既読スルー」友人からの突然のサインに、「嫌われた？ でもなぜ？」と思い悩む。あるいは、仲の良かった友人と「もう会わない」そう決意して、自ら距離を置く――。友人関係をめぐって、そんなほろ苦い経験をしたことはありませんか？ 自らも友人との離別に苦しんだ経験のあるライターが、「いつ・どのようにして友達と別れたのか？」その経緯を20～80代の人々にインタビュー。「理由なきフェイドアウト」から「いわくつきの絶交」まで、さまざまなケースを紹介。離別の後悔を晴らすかのごとく、「大人になってからの友人関係」を見つめ直します。]]></content:encoded>
+            <category>遠い分野</category>
+            <enclosure length="0" type="jpg" url="https://kangaeruhito.jp/wp-content/uploads/2025/03/tomodachi_icon.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Check Out the World’s Largest Telescope Dome Perform Its First Ever Half-Turn | Nautilus]]></title>
+            <link>https://nautil.us/check-out-the-worlds-largest-telescope-dome-perform-its-first-ever-half-turn-1287912/</link>
+            <guid>https://nautil.us/?p=1287912</guid>
+            <pubDate>Fri, 25 Dec 2026 17:00:00 GMT</pubDate>
+            <description><![CDATA[Needless to say, moving a 6,000 metric ton structure isn’t quick or easy]]></description>
+            <content:encoded><![CDATA[Needless to say, moving a 6,000 metric ton structure isn’t quick or easy]]></content:encoded>
+            <category>遠い分野</category>
+            <category>Astronomy</category>
+            <enclosure length="0" type="jpg" height="1440" url="https://lede-admin.nautil.us/wp-content/uploads/sites/70/2026/12/01-dome.jpg" width="2560"/>
+        </item>
+        <item>
+            <title><![CDATA[The Ultra-Rare, All-White Giant Panda Has Finally Been Captured on Camera | Nautilus]]></title>
+            <link>https://nautil.us/the-ultra-rare-all-white-giant-panda-has-finally-been-captured-on-camera-1287922/</link>
+            <guid>https://nautil.us/?p=1287922</guid>
+            <pubDate>Fri, 25 Dec 2026 15:00:00 GMT</pubDate>
+            <description><![CDATA[A success story for conservationists]]></description>
+            <content:encoded><![CDATA[A success story for conservationists]]></content:encoded>
+            <category>遠い分野</category>
+            <category>Zoology</category>
+            <enclosure length="0" type="jpeg" height="937" url="https://lede-admin.nautil.us/wp-content/uploads/sites/70/2026/12/white_panda_header.jpeg" width="1280"/>
+        </item>
+        <item>
+            <title><![CDATA[前代未聞のスタンディングオベーション——「世紀の発見」の舞台裏 | 考える人]]></title>
+            <link>https://kangaeruhito.jp/trial/764601</link>
+            <guid>https://kangaeruhito.jp/trial/764601</guid>
+            <pubDate>Thu, 24 Dec 2026 21:00:13 GMT</pubDate>
+            <description><![CDATA[宇宙から降り注ぐ素粒子などを観測する大型実験施設「カミオカンデ」が、2度のノーベル物理学賞につながったのはなぜなのか。雲をつかむような実験にもかかわらず、なぜ多額の予算をかけて建設することができたのか——。  その問いに、20年以上かけて向き合ってきた科学ジャーナリスト・古川雅子さんの著書『カミオカンデの奇跡 48年目の真実』が刊行されました。  最先端の研究に取り組む理論物理学者であり、カリフォ]]></description>
+            <content:encoded><![CDATA[宇宙から降り注ぐ素粒子などを観測する大型実験施設「カミオカンデ」が、2度のノーベル物理学賞につながったのはなぜなのか。雲をつかむような実験にもかかわらず、なぜ多額の予算をかけて建設することができたのか——。  その問いに、20年以上かけて向き合ってきた科学ジャーナリスト・古川雅子さんの著書『カミオカンデの奇跡 48年目の真実』が刊行されました。  最先端の研究に取り組む理論物理学者であり、カリフォルニア大バークレー校教授の野村泰紀さんは、この本をどう読んだのか。  野村さんによる書評を掲載します。]]></content:encoded>
+            <category>遠い分野</category>
+            <enclosure length="0" type="jpg" url="https://kangaeruhito.jp/wp-content/uploads/2026/12/kamiokande_review_icon.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Gatorville | Aeon | a world of ideas]]></title>
+            <link>https://aeon.co/videos/on-an-alligator-sanctuary-two-siblings-feel-the-pangs-of-growing-up</link>
+            <guid>urn:id:9250</guid>
+            <pubDate>Thu, 24 Dec 2026 11:01:00 GMT</pubDate>
+            <description><![CDATA[As Lily enters her teens, she and her little brother Bodhi ponder their shifting bond and life beyond Colorado’s high desert]]></description>
+            <content:encoded><![CDATA[As Lily enters her teens, she and her little brother Bodhi ponder their shifting bond and life beyond Colorado’s high desert]]></content:encoded>
+            <category>遠い分野</category>
+            <enclosure length="0" type="image/jpeg" height="1440" url="https://images.aeonmedia.co/images/fd976f5f-0e69-44b5-9a1f-59d22e08d81a/gatorville-landscape.jpg?width=1200&amp;quality=75&amp;format=jpeg" width="2560" alt="Photo of two children walking in a sunlit greenhouse with plants and tanks around, creating a warm atmospheric scene."/>
+        </item>
+        <item>
+            <title><![CDATA[What is a non-foolish risk? | Aeon | a world of ideas]]></title>
+            <link>https://aeon.co/essays/to-flourish-you-need-the-right-theory-of-risk</link>
+            <guid>urn:id:9284</guid>
+            <pubDate>Thu, 24 Dec 2026 11:00:00 GMT</pubDate>
+            <description><![CDATA[Everybody weighs up risks, whether trivial or life-changing. Here’s a radically better way to understand what risk is]]></description>
+            <content:encoded><![CDATA[Everybody weighs up risks, whether trivial or life-changing. Here’s a radically better way to understand what risk is]]></content:encoded>
+            <category>遠い分野</category>
+            <enclosure length="0" type="image/jpeg" height="1868" url="https://images.aeonmedia.co/images/911607cc-e88d-4daf-b39e-5da431d46957/essay-dynamite.jpg?width=1200&amp;quality=75&amp;format=jpeg" width="2802" alt="Illustration of a person juggling fireworks near a decorated Christmas tree, wearing a green top and red Santa hat."/>
+        </item>
+        <item>
+            <title><![CDATA[How to Fall in Love Better: A Field Guide to Enlightened Enchantment | The Marginalian]]></title>
+            <link>https://www.themarginalian.org/2026/12/23/love-enchantment/</link>
+            <guid>https://www.themarginalian.org/?p=87970</guid>
+            <pubDate>Thu, 24 Dec 2026 02:11:18 GMT</pubDate>
+            <description><![CDATA[Enchantment, J.R.R. Tolkien believed, is “as necessary for the health and complete functioning of the Human as is sunlight for physical life.” But enchantment is a story we tell ourselv…]]></description>
+            <content:encoded><![CDATA[Enchantment, J.R.R. Tolkien believed, is “as necessary for the health and complete functioning of the Human as is sunlight for physical life.” But enchantment is a story we tell ourselv…]]></content:encoded>
+            <category>遠い分野</category>
+            <category>culture</category>
+            <category>books</category>
+            <category>love</category>
+            <category>Patrick Curry</category>
+            <category>philosophy</category>
+            <enclosure length="0" type="jpg" height="630" url="https://www.themarginalian.org/wp-content/uploads/2020/01/elizabethblackwell_curiousherbal_poppy0.jpg?fit=1200%2C630&amp;ssl=1" width="1200"/>
+        </item>
+        <item>
+            <title><![CDATA[The Year Mathematics Changed Forever | Quanta Magazine]]></title>
+            <link>https://www.quantamagazine.org/the-year-mathematics-changed-forever-20261223/</link>
+            <guid>https://www.quantamagazine.org/?p=170255</guid>
+            <pubDate>Wed, 23 Dec 2026 15:18:59 GMT</pubDate>
+            <description><![CDATA[This year’s video recapping the biggest breakthroughs in mathematics had to race to keep up with a torrent of groundbreaking AI-powered proofs.]]></description>
+            <content:encoded><![CDATA[This year’s video recapping the biggest breakthroughs in mathematics had to race to keep up with a torrent of groundbreaking AI-powered proofs.]]></content:encoded>
+            <category>遠い分野</category>
+            <category>Mathematics</category>
+            <enclosure length="0" type="jpg" height="630" url="https://www.quantamagazine.org/wp-content/uploads/2026/12/Math-video-cr.Ibrahim-Rayinkatath-Social-1.jpg" width="1200"/>
+        </item>
+        <item>
+            <title><![CDATA[Is Technological Stagnation Behind Construction’s Poor Productivity? | Construction Physics]]></title>
+            <link>https://www.construction-physics.com/p/is-technological-stagnation-behind</link>
+            <guid>https://www.construction-physics.com/p/is-technological-stagnation-behind</guid>
+            <pubDate>Wed, 23 Dec 2026 14:03:49 GMT</pubDate>
+            <description><![CDATA[A claim you often see when construction’s poor productivity record comes up is that construction technology is stagnant: that the tools and methods we use to put up buildings doesn’t seem to have chan]]></description>
+            <content:encoded><![CDATA[A claim you often see when construction’s poor productivity record comes up is that construction technology is stagnant: that the tools and methods we use to put up buildings doesn’t seem to have changed much in decades.]]></content:encoded>
+            <category>遠い分野</category>
+            <enclosure length="0" type="png" url="https://substackcdn.com/image/fetch/$s_!kfWY!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,$fp_!0.5:0.4076!/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F21a2eac9-e807-4e75-9589-34d2481b6ce7_2048x1675.png"/>
+        </item>
+        <item>
+            <title><![CDATA[Penny, here | Aeon | a world of ideas]]></title>
+            <link>https://aeon.co/videos/life-itself-seems-a-long-mystical-poem-for-95-year-old-penny</link>
+            <guid>urn:id:9280</guid>
+            <pubDate>Wed, 23 Dec 2026 11:01:00 GMT</pubDate>
+            <description><![CDATA[On California’s wild coast, a free-spirited nonagenarian greets old age with Persian poetry and improvised piano]]></description>
+            <content:encoded><![CDATA[On California’s wild coast, a free-spirited nonagenarian greets old age with Persian poetry and improvised piano]]></content:encoded>
+            <category>遠い分野</category>
+            <enclosure length="0" type="image/jpeg" height="1440" url="https://images.aeonmedia.co/images/379a23d7-0e71-4f26-8863-d3bb6ed9c6f3/penny-here-landscape-1-v2.jpg?width=1200&amp;quality=75&amp;format=jpeg" width="2560" alt="Photo of an elderly woman smiling with her arm raised, wearing a red scarf and dark coat, flowers in the background."/>
+        </item>
+        <item>
+            <title><![CDATA[Why does England have green belts? | The Works in Progress Newsletter]]></title>
+            <link>https://www.worksinprogress.news/p/why-does-england-have-green-belts</link>
+            <guid>https://www.worksinprogress.news/p/why-does-england-have-green-belts</guid>
+            <pubDate>Wed, 23 Dec 2026 10:17:35 GMT</pubDate>
+            <description><![CDATA[Urban England’s strangest feature is often attributed to a love of the countryside. But much of Europe shares its feelings without copying it.]]></description>
+            <content:encoded><![CDATA[Urban England’s strangest feature is often attributed to a love of the countryside. But much of Europe shares its feelings without copying it.]]></content:encoded>
+            <category>遠い分野</category>
+            <enclosure length="0" type="jpeg" url="https://substackcdn.com/image/fetch/$s_!Xmzh!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7b4e10d1-16ca-4437-b5ea-b6974eafeda5_2048x1365.jpeg"/>
+        </item>
+        <item>
+            <title><![CDATA[第６回　ルッコラの野性 | 考える人]]></title>
+            <link>https://kangaeruhito.jp/article/764588</link>
+            <guid>https://kangaeruhito.jp/article/764588</guid>
+            <pubDate>Tue, 22 Dec 2026 21:00:07 GMT</pubDate>
+            <description><![CDATA[育てる。売る。味わい喜んでもらう――年間なんと約70種もの野菜を有機栽培で作り、お客さんや飲食店に個別に直接販売する。脱サラ後、28年間、その方針で茨城県土浦市で久松農園を経営してきた久松達央さんが、農業の面白さも厄介さも自由自在に語ります。『キレイゴトぬきの農業論』『農家はもっと減っていい 農業の「常識」はウソだらけ』などの著作で論客としても知られる久松さんですが、「野菜の美味しさ」を語る能力も]]></description>
+            <content:encoded><![CDATA[育てる。売る。味わい喜んでもらう――年間なんと約70種もの野菜を有機栽培で作り、お客さんや飲食店に個別に直接販売する。脱サラ後、28年間、その方針で茨城県土浦市で久松農園を経営してきた久松達央さんが、農業の面白さも厄介さも自由自在に語ります。『キレイゴトぬきの農業論』『農家はもっと減っていい 農業の「常識」はウソだらけ』などの著作で論客としても知られる久松さんですが、「野菜の美味しさ」を語る能力も天下一品。 読むうちに、野菜の好き嫌いが消えてしまう（かもしれない）、うまみあふれる連載をお届けします。]]></content:encoded>
+            <category>遠い分野</category>
+            <enclosure length="0" type="jpg" url="https://kangaeruhito.jp/wp-content/uploads/2026/10/hatakenoegumi_icon_A.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[The Art of Aimlessness: A Japanese Archery Master on How to Let Go of Yourself in Order to Lay Hold of Your Goal | The Marginalian]]></title>
+            <link>https://www.themarginalian.org/2026/12/22/zen-archery/</link>
+            <guid>https://www.themarginalian.org/?p=88640</guid>
+            <pubDate>Tue, 22 Dec 2026 18:29:20 GMT</pubDate>
+            <description><![CDATA[It is an admirable thing, exerting a disciplined effort along the vector of your dreams and desires. A rewarded thing, in a culture that has replaced religion with achievement as its chief distract…]]></description>
+            <content:encoded><![CDATA[It is an admirable thing, exerting a disciplined effort along the vector of your dreams and desires. A rewarded thing, in a culture that has replaced religion with achievement as its chief distract…]]></content:encoded>
+            <category>遠い分野</category>
+            <category>culture</category>
+            <category>psychology</category>
+            <category>books</category>
+            <category>Eugen Herrigel</category>
+            <category>philosophy</category>
+            <category>Zen</category>
+            <enclosure length="0" type="jpg" height="467" url="https://www.themarginalian.org/wp-content/uploads/2026/12/aimlessness_TheMarginalian.jpg?fit=889%2C467&amp;ssl=1" width="889"/>
+        </item>
+        <item>
+            <title><![CDATA[How to Feel Whole in a Broken World: An Astronaut’s Antidote to Despair | The Marginalian]]></title>
+            <link>https://www.themarginalian.org/2026/12/22/astronaut-aurora-despair/</link>
+            <guid>https://www.themarginalian.org/?p=86930</guid>
+            <pubDate>Tue, 22 Dec 2026 16:43:43 GMT</pubDate>
+            <description><![CDATA[Once our basic physical needs for sustenance and shelter are met, most of our psychological suffering is a problem of selfing — contracting the scope of reality to the pinhole of the self and…]]></description>
+            <content:encoded><![CDATA[Once our basic physical needs for sustenance and shelter are met, most of our psychological suffering is a problem of selfing — contracting the scope of reality to the pinhole of the self and…]]></content:encoded>
+            <category>遠い分野</category>
+            <category>art</category>
+            <category>culture</category>
+            <category>science</category>
+            <category>Chris Hadfield</category>
+            <category>Harald Moltke</category>
+            <category>NASA</category>
+            <category>space</category>
+            <enclosure length="0" type="jpg" height="630" url="https://www.themarginalian.org/wp-content/uploads/2026/03/ISS_Marginalian.jpg?fit=1200%2C630&amp;ssl=1" width="1200"/>
+        </item>
+        <item>
+            <title><![CDATA[Bring back the boarding house | The Works in Progress Newsletter]]></title>
+            <link>https://www.worksinprogress.news/p/the-fall-and-rise-of-the-american</link>
+            <guid>https://www.worksinprogress.news/p/the-fall-and-rise-of-the-american</guid>
+            <pubDate>Tue, 22 Dec 2026 11:16:08 GMT</pubDate>
+            <description><![CDATA[Rooming houses helped millions of Americans move to opportunity. After decades of decline, technology and some ingenious lawyering may give them another chance.]]></description>
+            <content:encoded><![CDATA[Rooming houses helped millions of Americans move to opportunity. After decades of decline, technology and some ingenious lawyering may give them another chance.]]></content:encoded>
+            <category>遠い分野</category>
+            <enclosure length="0" type="jpeg" url="https://substackcdn.com/image/fetch/$s_!eRSr!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb0ee1ea5-f456-4d03-9f82-1d161cff8c2b_2560x1707.jpeg"/>
+        </item>
+        <item>
+            <title><![CDATA[Mapping our dynamic minds | Aeon | a world of ideas]]></title>
+            <link>https://aeon.co/essays/how-whole-brain-models-map-our-turbulent-consciousness</link>
+            <guid>urn:id:9291</guid>
+            <pubDate>Tue, 22 Dec 2026 11:00:00 GMT</pubDate>
+            <description><![CDATA[Whole-brain modelling promises a cartography of the turbulent, efficient patterns that make emotion and thought possible]]></description>
+            <content:encoded><![CDATA[Whole-brain modelling promises a cartography of the turbulent, efficient patterns that make emotion and thought possible]]></content:encoded>
+            <category>遠い分野</category>
+            <enclosure length="0" type="image/jpeg" height="1422" url="https://images.aeonmedia.co/images/ef1898ec-b0f7-4f4a-9ed4-6f8ef5d80b92/gettyimages-3431874.jpg?width=1200&amp;quality=75&amp;format=jpeg" width="2132" alt="Colourful autumn leaves and twigs collected in a flowing stream, creating a vibrant natural composition."/>
+        </item>
+        <item>
+            <title><![CDATA[Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling | Quanta Magazine]]></title>
+            <link>https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/</link>
+            <guid>https://www.quantamagazine.org/?p=170161</guid>
+            <pubDate>Mon, 21 Dec 2026 16:25:56 GMT</pubDate>
+            <description><![CDATA[The result, which deals with a question closely related to the famous “P versus NP” problem, has upended core assumptions about how hard computational problems really are.]]></description>
+            <content:encoded><![CDATA[The result, which deals with a question closely related to the famous “P versus NP” problem, has upended core assumptions about how hard computational problems really are.]]></content:encoded>
+            <category>遠い分野</category>
+            <category>Computer Science</category>
+            <enclosure length="0" type="webp" height="630" url="https://www.quantamagazine.org/wp-content/uploads/2026/12/eth-disproved-cr.Nash-Weerasekera-Social.webp" width="1200"/>
+        </item>
+        <item>
+            <title><![CDATA[Lost and found | Aeon | a world of ideas]]></title>
+            <link>https://aeon.co/videos/the-man-reuniting-families-in-the-worlds-largest-refugee-camp</link>
+            <guid>urn:id:9206</guid>
+            <pubDate>Mon, 21 Dec 2026 11:01:00 GMT</pubDate>
+            <description><![CDATA[Follow the Rohingya refugee who reconnects children and parents torn apart amid the chaos of fleeing violence in Myanmar]]></description>
+            <content:encoded><![CDATA[Follow the Rohingya refugee who reconnects children and parents torn apart amid the chaos of fleeing violence in Myanmar]]></content:encoded>
+            <category>遠い分野</category>
+            <enclosure length="0" type="image/jpeg" height="1440" url="https://images.aeonmedia.co/images/adb640c9-6e3c-4239-b7fb-70c3780555da/lost-and-found-landscape-1.jpg?width=1200&amp;quality=75&amp;format=jpeg" width="2560" alt="Photo of a man holding a child in a colourful dress, surrounded by people in an outdoor refugee camp."/>
+        </item>
+        <item>
+            <title><![CDATA[Reading List 12/19/26 | Construction Physics]]></title>
+            <link>https://www.construction-physics.com/p/reading-list-121926</link>
+            <guid>https://www.construction-physics.com/p/reading-list-121926</guid>
+            <pubDate>Sat, 19 Dec 2026 13:02:24 GMT</pubDate>
+            <description><![CDATA[US housing recession, China’s car manufacturing capacity glut, future oil and gas demand, Fervo’s $4.8 billion in geothermal financing, and more]]></description>
+            <content:encoded><![CDATA[US housing recession, China’s car manufacturing capacity glut, future oil and gas demand, Fervo’s $4.8 billion in geothermal financing, and more]]></content:encoded>
+            <category>遠い分野</category>
+            <enclosure length="0" type="png" url="https://substackcdn.com/image/fetch/$s_!sguG!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fcdf99451-b4b1-4782-9bd1-93c2891aa099_866x573.png"/>
+        </item>
+    </channel>
+</rss>

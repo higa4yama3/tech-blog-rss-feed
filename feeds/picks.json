@@ -1,0 +1,209 @@
+{
+    "version": "https://jsonfeed.org/version/1",
+    "title": "RSS (今日)",
+    "home_page_url": "https://higa4yama3.github.io/tech-blog-rss-feed/feeds/picks.atom.xml",
+    "feed_url": "https://higa4yama3.github.io/tech-blog-rss-feed/feeds/picks.json",
+    "description": "毎日、棚ごとに1本ずつ。新しい記事のなかった棚は空けています",
+    "icon": "https://higa4yama3.github.io/tech-blog-rss-feed/images/icon.png",
+    "items": [
+        {
+            "id": "https://piyolog.hatenadiary.jp/entry/2026/12/27/020600",
+            "content_html": "手口の分析 · AI の攻撃面\n2026年10月31日、GoogleはAIエージェントを使う攻撃のフレームワークを扱う記事の題名に「Agentic Offensive Frameworks」の語を使いました。略語の「AOF」とともに公的機関や企業の文書でも使われていますが、意図や指す対象は組織によって異なります。ここでは関連する情報をまとめます。 AOFとは何か AOF(Agentic Offensive Framework)はLLMで動くAIエージェントを使い、偵察や脆弱性の悪用といった攻撃側の活動の段階を自動化するフレームワークを指して使われる呼び名。定義は各組織がそれぞれの言葉で示している(出典: 5, 37, 38)…",
+            "url": "https://piyolog.hatenadiary.jp/entry/2026/12/27/020600",
+            "title": "[セキュリティ] AIエージェント型の攻撃フレームワークを指す用語「AOF」についてまとめてみた | piyolog",
+            "summary": "手口の分析 · AI の攻撃面\n2026年10月31日、GoogleはAIエージェントを使う攻撃のフレームワークを扱う記事の題名に「Agentic Offensive Frameworks」の語を使いました。略語の「AOF」とともに公的機関や企業の文書でも使われていますが、意図や指す対象は組織によって異なります。ここでは関連する情報をまとめます。 AOFとは何か AOF(Agentic Offen",
+            "image": {
+                "url": "https://cdn.image.st-hatena.com/image/scale/88c35f26cf3c8320d6024c6882c2ea552cd96f78/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fp%2Fpiyokango%2F20261227%2F20261227020259.png",
+                "alt": "AIエージェント型の攻撃フレームワークを指す用語「AOF」についてまとめてみた - piyolog",
+                "type": "png"
+            },
+            "date_modified": "2026-12-26T17:06:00.000Z",
+            "date_published": "2026-12-26T17:06:00.000Z",
+            "tags": [
+                "セキュリティ"
+            ],
+            "_custom": {
+                "hatenaCount": 0,
+                "originalTitle": "AIエージェント型の攻撃フレームワークを指す用語「AOF」についてまとめてみた",
+                "blogTitle": "piyolog",
+                "blogLink": "https://piyolog.hatenadiary.jp/",
+                "blogLinkMd5Hash": "eff6530d5b1e50c03551aa38ef478f65",
+                "favicon": "https://piyolog.hatenadiary.jp/icon/favicon",
+                "genericImage": false,
+                "distinctSummary": true,
+                "pickReason": "手口の分析 · AI の攻撃面",
+                "shelf": "security",
+                "shelfLabel": "セキュリティ",
+                "slot": "security",
+                "slotLabel": "セキュリティ",
+                "sourceLabel": "piyolog",
+                "score": 2.952,
+                "signals": [
+                    "手口の分析",
+                    "AI の攻撃面"
+                ],
+                "penalties": []
+            }
+        },
+        {
+            "id": "https://arxiv.org/abs/2612.40465v1",
+            "content_html": "作って確かめた\nMemory benchmarks for LLM agents test whether an assistant can remember what a user said, but rarely whether it may, and for how long. This authorization is personal and changes over time: users stop categories, delete facts and narrow consent, and time-limited memories expire. We introduce Auth2State (60 synthetic personas, 491 facts, 72 lifecycle events), which derives for every fact and day the memory state each user's evolving authorization permits, and audits the model's decisions, ",
+            "url": "https://arxiv.org/abs/2612.40465v1",
+            "title": "[論文・研究] Auth2State: Benchmarking Personalized Privacy in LLM Agent Memory | arXiv（セキュリティ × LLM・エージェント）",
+            "summary": "作って確かめた\nMemory benchmarks for LLM agents test whether an assistant can remember what a user said, but rarely whether it may, and for how long. This authorization is personal and changes over time: use",
+            "image": {
+                "height": "700",
+                "url": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+                "width": "1200",
+                "alt": "arXiv logo",
+                "type": "png"
+            },
+            "date_modified": "2026-12-24T07:16:44.000Z",
+            "date_published": "2026-12-24T07:16:44.000Z",
+            "tags": [
+                "論文・研究"
+            ],
+            "_custom": {
+                "hatenaCount": 0,
+                "originalTitle": "Auth2State: Benchmarking Personalized Privacy in LLM Agent Memory",
+                "blogTitle": "arXiv（セキュリティ × LLM・エージェント）",
+                "blogLink": "https://arxiv.org/list/cs.CR/recent",
+                "blogLinkMd5Hash": "9e2317f2331d44c44f22a55ae065d92e",
+                "favicon": "https://arxiv.org/static/browse/0.3.4/images/icons/favicon-32x32.png",
+                "genericImage": true,
+                "distinctSummary": true,
+                "pickReason": "作って確かめた",
+                "shelf": "papers",
+                "shelfLabel": "論文・研究",
+                "slot": "papers",
+                "slotLabel": "論文・研究",
+                "sourceLabel": "arXiv: AI の攻撃面",
+                "score": 2.294,
+                "signals": [
+                    "作って確かめた"
+                ],
+                "penalties": []
+            }
+        },
+        {
+            "id": "c98058a5-663b-49de-893c-d27f17cb2ec4",
+            "content_html": "実証・データ\nデジタル庁は、デジタル社会形成の司令塔として、未来志向のDX（デジタル・トランスフォーメーション）を大胆に推進し、デジタル時代の官民のインフラを一気呵成に作り上げることを目指します。",
+            "url": "https://www.digital.go.jp/resources/govdashboard/mynumber_card_penetration_usage",
+            "title": "[行政・政策] マイナンバーカードの普及と利活用に関するダッシュボードを更新しました | デジタル庁 新着・更新",
+            "summary": "実証・データ\nデジタル庁は、デジタル社会形成の司令塔として、未来志向のDX（デジタル・トランスフォーメーション）を大胆に推進し、デジタル時代の官民のインフラを一気呵成に作り上げることを目指します。",
+            "image": {
+                "url": "https://www.digital.go.jp/themes/custom/gov_theme_da_2023/assets/images/ogp.png",
+                "type": "png"
+            },
+            "date_modified": "2026-12-25T06:00:00.000Z",
+            "date_published": "2026-12-25T06:00:00.000Z",
+            "author": {
+                "name": "デジタル庁"
+            },
+            "tags": [
+                "行政・政策",
+                "資料"
+            ],
+            "_custom": {
+                "hatenaCount": 1,
+                "originalTitle": "マイナンバーカードの普及と利活用に関するダッシュボードを更新しました",
+                "blogTitle": "デジタル庁 新着・更新",
+                "blogLink": "https://www.digital.go.jp/",
+                "blogLinkMd5Hash": "40861e9911e47d03be3d07f775446a71",
+                "favicon": "https://www.digital.go.jp/themes/custom/gov_theme_da_2023/favicon.ico",
+                "genericImage": true,
+                "distinctSummary": false,
+                "pickReason": "実証・データ",
+                "shelf": "policy",
+                "shelfLabel": "行政・政策",
+                "slot": "policy",
+                "slotLabel": "行政・政策",
+                "sourceLabel": "デジタル庁",
+                "score": 4.386,
+                "signals": [
+                    "実証・データ",
+                    "デジタル・産業政策"
+                ],
+                "penalties": []
+            }
+        },
+        {
+            "id": "https://www.construction-physics.com/p/top-construction-physics-posts-of",
+            "content_html": "Construction Physics is taking a brief holiday break from the normal reading list this week.",
+            "url": "https://www.construction-physics.com/p/top-construction-physics-posts-of",
+            "title": "[遠い分野] Top Construction Physics Posts of 2026, and Suggest a Post Idea | Construction Physics",
+            "summary": "Construction Physics is taking a brief holiday break from the normal reading list this week.",
+            "image": {
+                "url": "https://substackcdn.com/image/fetch/$s_!nRXT!,f_auto,q_auto:best,fl_progressive:steep/https%3A%2F%2Fconstructionphysics.substack.com%2Ftwitter%2Fsubscribe-card.jpg%3Fv%3D175918144%26version%3D9"
+            },
+            "date_modified": "2026-12-26T13:37:13.000Z",
+            "date_published": "2026-12-26T13:37:13.000Z",
+            "author": {
+                "name": "Brian Potter"
+            },
+            "tags": [
+                "遠い分野"
+            ],
+            "_custom": {
+                "hatenaCount": 0,
+                "originalTitle": "Top Construction Physics Posts of 2026, and Suggest a Post Idea",
+                "blogTitle": "Construction Physics",
+                "blogLink": "https://www.construction-physics.com",
+                "blogLinkMd5Hash": "73a70944bccf94d8d401c4d4e0955a3d",
+                "favicon": "https://substackcdn.com/image/fetch/$s_!8lke!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F996cb600-c77d-471b-ac46-8a9a3aac5709%2Ffavicon.ico",
+                "genericImage": false,
+                "distinctSummary": false,
+                "pickReason": "",
+                "shelf": "far",
+                "shelfLabel": "遠い分野",
+                "slot": "far",
+                "slotLabel": "遠い分野",
+                "sourceLabel": "Construction Physics",
+                "score": 1,
+                "signals": [],
+                "penalties": []
+            }
+        },
+        {
+            "id": "https://nautil.us/?p=1287874",
+            "content_html": "Key limes aren’t from the Florida Keys",
+            "url": "https://nautil.us/750-year-old-key-lime-found-in-ancient-cave-1287874/",
+            "title": "[遠い分野] 750-Year-Old Key Lime Found in Ancient Cave | Nautilus",
+            "summary": "Key limes aren’t from the Florida Keys",
+            "image": {
+                "height": "900",
+                "url": "https://lede-admin.nautil.us/wp-content/uploads/sites/70/2026/12/old-lime-thumb.jpg",
+                "width": "1600",
+                "type": "jpg"
+            },
+            "date_modified": "2026-12-26T13:00:00.000Z",
+            "date_published": "2026-12-26T13:00:00.000Z",
+            "author": {
+                "name": "Jake Currie"
+            },
+            "tags": [
+                "遠い分野",
+                "History"
+            ],
+            "_custom": {
+                "hatenaCount": 0,
+                "originalTitle": "750-Year-Old Key Lime Found in Ancient Cave",
+                "blogTitle": "Nautilus",
+                "blogLink": "https://nautil.us/",
+                "blogLinkMd5Hash": "e86c7334e68f424b08ab9abb687d2bc1",
+                "favicon": "https://lede-admin.nautil.us/wp-content/uploads/sites/70/sites/3/nautilus/cropped-thicker_smaller_logo.png",
+                "genericImage": false,
+                "distinctSummary": false,
+                "pickReason": "",
+                "shelf": "far",
+                "shelfLabel": "遠い分野",
+                "slot": "free",
+                "slotLabel": "もう1本",
+                "sourceLabel": "Nautilus",
+                "score": 1,
+                "signals": [],
+                "penalties": []
+            }
+        }
+    ]
+}
