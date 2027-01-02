@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+    <id>https://higa4yama3.github.io/tech-blog-rss-feed/feeds/shelf-security</id>
+    <title>RSS (セキュリティ)</title>
+    <updated>2027-01-02T15:15:41.540Z</updated>
+    <generator>higa4yama3/tech-blog-rss-feed</generator>
+    <link rel="alternate" href="https://higa4yama3.github.io/tech-blog-rss-feed/feeds/shelf-security.atom.xml"/>
+    <link rel="self" href="https://higa4yama3.github.io/tech-blog-rss-feed/feeds/shelf-security.atom.xml"/>
+    <subtitle>注意喚起と、手口を追った記事。半日もすれば古くなるので、今日のうちに</subtitle>
+    <logo>https://higa4yama3.github.io/tech-blog-rss-feed/images/icon.png</logo>
+    <icon>https://higa4yama3.github.io/tech-blog-rss-feed/images/favicon.ico</icon>
+    <rights>higa4yama3/tech-blog-rss-feed</rights>
+    <entry>
+        <title type="html"><![CDATA[Friday Squid Blogging: New Information on Prehistoric Squid Ancestors | Schneier on Security]]></title>
+        <id>https://www.schneier.com/blog/archives/2027/01/friday-squid-blogging-new-information-on-prehistoric-squid-ancestors.html</id>
+        <link href="https://www.schneier.com/blog/archives/2027/01/friday-squid-blogging-new-information-on-prehistoric-squid-ancestors.html"/>
+        <updated>2027-01-01T22:01:41.000Z</updated>
+        <summary type="html"><![CDATA[Interesting article. As usual, you can also use this squid post to talk about the security stories in the news that I haven’t covered. Blog moderation policy.]]></summary>
+        <content type="html"><![CDATA[Interesting article. As usual, you can also use this squid post to talk about the security stories in the news that I haven’t covered. Blog moderation policy.]]></content>
+        <category label="セキュリティ"/>
+        <published>2027-01-01T22:01:41.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Dutch Court Bans Meta Smart Glasses | Schneier on Security]]></title>
+        <id>https://www.schneier.com/blog/archives/2026/12/dutch-court-bans-meta-smart-glasses.html</id>
+        <link href="https://www.schneier.com/blog/archives/2026/12/dutch-court-bans-meta-smart-glasses.html"/>
+        <updated>2026-12-31T17:03:09.000Z</updated>
+        <summary type="html"><![CDATA[A Dutch court banned Meta’s smart glasses in Netherlands on privacy grounds.]]></summary>
+        <content type="html"><![CDATA[A Dutch court banned Meta’s smart glasses in Netherlands on privacy grounds.]]></content>
+        <category label="セキュリティ"/>
+        <published>2026-12-31T17:03:09.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Happy 17th Birthday to KrebsOnSecurity.com | Krebs on Security]]></title>
+        <id>https://krebsonsecurity.com/?p=74875</id>
+        <link href="https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/"/>
+        <updated>2026-12-29T23:17:21.000Z</updated>
+        <summary type="html"><![CDATA[KrebsOnSecurity celebrates its 17th anniversary today! Congratulations on making it through a rather tumultuous year that ceaselessly tested us on nearly everything we've learned about security. Despi]]></summary>
+        <content type="html"><![CDATA[KrebsOnSecurity celebrates its 17th anniversary today! Congratulations on making it through a rather tumultuous year that ceaselessly tested us on nearly everything we've learned about security. Despite featuring far fewer stories than ever before, somehow this blog attracted a record number of eyeballs in 2026. So thank you for your readership -- long-timers, newcomers and drive-by critics alike.]]></content>
+        <author>
+            <name>BrianKrebs</name>
+        </author>
+        <category label="セキュリティ"/>
+        <category label="Other"/>
+        <published>2026-12-29T23:17:21.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[On the AI Cryptography “Crisis” | Schneier on Security]]></title>
+        <id>https://www.schneier.com/blog/archives/2026/12/on-the-ai-cryptography-crisis.html</id>
+        <link href="https://www.schneier.com/blog/archives/2026/12/on-the-ai-cryptography-crisis.html"/>
+        <updated>2026-12-29T12:04:28.000Z</updated>
+        <summary type="html"><![CDATA[AI の攻撃面
+I am not very worried about AIs “breaking” the cryptographic systems in current use. Yes, AIs are going to find all sorts of theoretical results, and maybe even some practical results…but conv]]></summary>
+        <content type="html"><![CDATA[AI の攻撃面
+I am not very worried about AIs “breaking” the cryptographic systems in current use. Yes, AIs are going to find all sorts of theoretical results, and maybe even some practical results…but conventional software security is so much worse. Peter Gutmann wrote a nice essay about this: Let’s go back in time a bit. In 2012 a number of researchers independently discovered that the keys that a great many sites were using for DKIM email protection were extremely weak, going as low as 384 bits for]]></content>
+        <category label="セキュリティ"/>
+        <published>2026-12-29T12:04:28.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Backdoor in Debian Linux | Schneier on Security]]></title>
+        <id>https://www.schneier.com/blog/archives/2026/12/backdoor-in-debian-linux.html</id>
+        <link href="https://www.schneier.com/blog/archives/2026/12/backdoor-in-debian-linux.html"/>
+        <updated>2026-12-28T12:03:41.000Z</updated>
+        <summary type="html"><![CDATA[Google just discovered a backdoor in Debian Linux: During an audit of Debian packages, we discovered a backdoor in anacron affecting versions 2.3-46 through 2.3-53. This backdoor allows an attacker to]]></summary>
+        <content type="html"><![CDATA[Google just discovered a backdoor in Debian Linux: During an audit of Debian packages, we discovered a backdoor in anacron affecting versions 2.3-46 through 2.3-53. This backdoor allows an attacker to run a 4KB payload matching a specific sha256 hash as root. The specific payload is unknown, but presumably is a stager that runs additional code. This backdoor was added in https://salsa.debian.org/debian/anacron/-/commit/2ae4c0027845700e4ac8a9031c1804a0b318c8eb to fix https://bugs.debian.org/cgi-b]]></content>
+        <category label="セキュリティ"/>
+        <published>2026-12-28T12:03:41.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[「ARTEX」による攻撃を受けた米Orlando Healthのシステム停止についてまとめてみた | piyolog]]></title>
+        <id>https://piyolog.hatenadiary.jp/entry/2026/12/28/145622</id>
+        <link href="https://piyolog.hatenadiary.jp/entry/2026/12/28/145622"/>
+        <updated>2026-12-28T05:56:22.000Z</updated>
+        <summary type="html"><![CDATA[手口の分析
+2026年12月21日、米フロリダ州の医療機関Orlando Healthはサイバー事象(cyber event)でシステムに影響が出ていると公表し、12月24日にはAIエージェント型のペネトレーションテストツール「ARTEX」による攻撃と説明しました。ここでは関連する情報をまとめます。 一部システムを自ら停止 Orlando Healthは12月20日夜、一部の技術システムを自らオフ]]></summary>
+        <content type="html"><![CDATA[手口の分析
+2026年12月21日、米フロリダ州の医療機関Orlando Healthはサイバー事象(cyber event)でシステムに影響が出ていると公表し、12月24日にはAIエージェント型のペネトレーションテストツール「ARTEX」による攻撃と説明しました。ここでは関連する情報をまとめます。 一部システムを自ら停止 Orlando Healthは12月20日夜、一部の技術システムを自らオフラインにした。サイバー攻撃を受け、患者、職員と組織を保護するための予防措置だったと説明している(出典: 1)。以下の日時は米東部時間。12月21日午前0時30分付の案内ではサイバー事象が複数の電子システムと電話回…]]></content>
+        <category label="セキュリティ"/>
+        <published>2026-12-28T05:56:22.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[majicaのポイント不正付与についてまとめてみた | piyolog]]></title>
+        <id>https://piyolog.hatenadiary.jp/entry/2026/12/28/005831</id>
+        <link href="https://piyolog.hatenadiary.jp/entry/2026/12/28/005831"/>
+        <updated>2026-12-27T15:58:31.000Z</updated>
+        <summary type="html"><![CDATA[手口の分析
+2026年12月26日、警視庁は不正に付与された電子マネー「majica」のポイントで商品を購入したとして、男女を詐欺などの疑いで逮捕したと発表しました。ここでは関連する情報をまとめます。 抽選企画システムに不正指令 majicaはドン・キホーテなどの加盟店で使える電子マネーで、買い物などでたまるポイントは1ポイントが1円分となる(出典: 6, 7)。悪用されたのはアプリ上の抽選でポイ]]></summary>
+        <content type="html"><![CDATA[手口の分析
+2026年12月26日、警視庁は不正に付与された電子マネー「majica」のポイントで商品を購入したとして、男女を詐欺などの疑いで逮捕したと発表しました。ここでは関連する情報をまとめます。 抽選企画システムに不正指令 majicaはドン・キホーテなどの加盟店で使える電子マネーで、買い物などでたまるポイントは1ポイントが1円分となる(出典: 6, 7)。悪用されたのはアプリ上の抽選でポイントが付与されるキャンペーン「毎日マジカチャレンジ」の仕組み(出典: 3, 7)。本来は利用者が1日1回の抽選で最大1000ポイントを得られる企画だった(出典: 5)。警視庁の説明や捜査関係者の話によると、10月…]]></content>
+        <category label="セキュリティ"/>
+        <published>2026-12-27T15:58:31.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[AIエージェント型の攻撃フレームワークを指す用語「AOF」についてまとめてみた | piyolog]]></title>
+        <id>https://piyolog.hatenadiary.jp/entry/2026/12/27/020600</id>
+        <link href="https://piyolog.hatenadiary.jp/entry/2026/12/27/020600"/>
+        <updated>2026-12-26T17:06:00.000Z</updated>
+        <summary type="html"><![CDATA[手口の分析 · AI の攻撃面
+2026年10月31日、GoogleはAIエージェントを使う攻撃のフレームワークを扱う記事の題名に「Agentic Offensive Frameworks」の語を使いました。略語の「AOF」とともに公的機関や企業の文書でも使われていますが、意図や指す対象は組織によって異なります。ここでは関連する情報をまとめます。 AOFとは何か AOF(Agentic Offen]]></summary>
+        <content type="html"><![CDATA[手口の分析 · AI の攻撃面
+2026年10月31日、GoogleはAIエージェントを使う攻撃のフレームワークを扱う記事の題名に「Agentic Offensive Frameworks」の語を使いました。略語の「AOF」とともに公的機関や企業の文書でも使われていますが、意図や指す対象は組織によって異なります。ここでは関連する情報をまとめます。 AOFとは何か AOF(Agentic Offensive Framework)はLLMで動くAIエージェントを使い、偵察や脆弱性の悪用といった攻撃側の活動の段階を自動化するフレームワークを指して使われる呼び名。定義は各組織がそれぞれの言葉で示している(出典: 5, 37, 38)…]]></content>
+        <category label="セキュリティ"/>
+        <published>2026-12-26T17:06:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[ベネッセの会員サイトへの不正アクセスについてまとめてみた | piyolog]]></title>
+        <id>https://piyolog.hatenadiary.jp/entry/2026/12/27/011149</id>
+        <link href="https://piyolog.hatenadiary.jp/entry/2026/12/27/011149"/>
+        <updated>2026-12-26T16:11:49.000Z</updated>
+        <summary type="html"><![CDATA[手口の分析
+2026年12月24日、ベネッセは一部の会員サイトで不正なアクセスを検知したとして個人向けと学校向けの全てのデジタルサービスを停止すると公表しました。ここでは関連する情報をまとめます。 個人向けと学校向けの全デジタルサービス停止 ベネッセコーポレーションは12月24日、一部会員サイトで不正なアクセスを検知し、安全確認のため個人向けと学校向けの全てのデジタルサービスを停止すると公表。詳細]]></summary>
+        <content type="html"><![CDATA[手口の分析
+2026年12月24日、ベネッセは一部の会員サイトで不正なアクセスを検知したとして個人向けと学校向けの全てのデジタルサービスを停止すると公表しました。ここでは関連する情報をまとめます。 個人向けと学校向けの全デジタルサービス停止 ベネッセコーポレーションは12月24日、一部会員サイトで不正なアクセスを検知し、安全確認のため個人向けと学校向けの全てのデジタルサービスを停止すると公表。詳細は調査中としている*1 (出典: 1)。停止の開始時刻や再開の見込みはサービスごとに異なる。学校向けにC4thなどを提供するEDUCOMも一部のサービスを停止した。主な状況は次のとおり(出典: 1, 2, 3, …]]></content>
+        <category label="セキュリティ"/>
+        <published>2026-12-26T16:11:49.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[2026年に日本を狙ったKimsukyとみられる攻撃についてまとめてみた | piyolog]]></title>
+        <id>https://piyolog.hatenadiary.jp/entry/2026/12/27/010343</id>
+        <link href="https://piyolog.hatenadiary.jp/entry/2026/12/27/010343"/>
+        <updated>2026-12-26T16:03:43.000Z</updated>
+        <summary type="html"><![CDATA[手口の分析
+2026年12月25日、外交に関わる国会関係者やジャーナリストらを標的にした、北朝鮮の攻撃グループKimsukyとみられるサイバー攻撃が相次いでいると報じられました。ここでは関連する情報をまとめます。 2026年に日本を狙った攻撃の観測 2026年は上半期以降に日本を狙った攻撃の観測が公表、報道されている(出典: 1, 5, 8, 9)。国会関係者らを狙う攻撃は12月も続いているとされ]]></summary>
+        <content type="html"><![CDATA[手口の分析
+2026年12月25日、外交に関わる国会関係者やジャーナリストらを標的にした、北朝鮮の攻撃グループKimsukyとみられるサイバー攻撃が相次いでいると報じられました。ここでは関連する情報をまとめます。 2026年に日本を狙った攻撃の観測 2026年は上半期以降に日本を狙った攻撃の観測が公表、報道されている(出典: 1, 5, 8, 9)。国会関係者らを狙う攻撃は12月も続いているとされる(出典: 8, 9)。国会関係者らを狙う攻撃では関係者を名乗るメールで信用させ、文書に見せかけたファイルを開かせるとされる(出典: 8, 9)。ENKI、JPCERT/CC、Geniansが分析した攻撃ではLN…]]></content>
+        <category label="セキュリティ"/>
+        <published>2026-12-26T16:03:43.000Z</published>
+    </entry>
+</feed>

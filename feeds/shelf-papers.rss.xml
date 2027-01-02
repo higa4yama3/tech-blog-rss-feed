@@ -1,0 +1,341 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom">
+    <channel>
+        <title>RSS (論文・研究)</title>
+        <link>https://higa4yama3.github.io/tech-blog-rss-feed/feeds/shelf-papers.atom.xml</link>
+        <description>新しい論文と、研究者が自分の言葉で書いた解説。2週間は並べておきます</description>
+        <lastBuildDate>Sat, 02 Jan 2027 15:15:41 GMT</lastBuildDate>
+        <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
+        <generator>higa4yama3/tech-blog-rss-feed</generator>
+        <language>ja</language>
+        <image>
+            <title>RSS (論文・研究)</title>
+            <url>https://higa4yama3.github.io/tech-blog-rss-feed/images/icon.png</url>
+            <link>https://higa4yama3.github.io/tech-blog-rss-feed/feeds/shelf-papers.atom.xml</link>
+        </image>
+        <copyright>higa4yama3/tech-blog-rss-feed</copyright>
+        <atom:link href="https://higa4yama3.github.io/tech-blog-rss-feed/feeds/shelf-papers.rss.xml" rel="self" type="application/rss+xml"/>
+        <item>
+            <title><![CDATA[What Benchmarks Measure and What They Miss: LLM Evaluation as Technical and Governance Infrastructure | arXiv（社会と計算機 × 行政）]]></title>
+            <link>https://arxiv.org/abs/2612.50644v1</link>
+            <guid>https://arxiv.org/abs/2612.50644v1</guid>
+            <pubDate>Thu, 31 Dec 2026 15:01:39 GMT</pubDate>
+            <description><![CDATA[作って確かめた
+As Large Language Models (LLMs) become more capable and are increasingly used in practical applications, reliable evaluation becomes more important. Benchmarks are the main method used to comp]]></description>
+            <content:encoded><![CDATA[作って確かめた
+As Large Language Models (LLMs) become more capable and are increasingly used in practical applications, reliable evaluation becomes more important. Benchmarks are the main method used to compare models across commonsense reasoning, knowledge, mathematics, summarization, programming, and more recent reasoning tasks. However, the results presented by benchmarks are highly dependent on the benchmarks selected and on the way the evaluations are performed.  In this review, we first study how]]></content:encoded>
+            <category>論文・研究</category>
+            <enclosure length="0" type="png" height="700" url="https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png" width="1200" alt="arXiv logo"/>
+        </item>
+        <item>
+            <title><![CDATA[TrustContrast: A Minimal-Contrast Benchmark for Over-Refusal and Trust Boundaries in Multi-Agent LLM Systems | arXiv（セキュリティ × LLM・エージェント）]]></title>
+            <link>https://arxiv.org/abs/2612.50113v1</link>
+            <guid>https://arxiv.org/abs/2612.50113v1</guid>
+            <pubDate>Thu, 31 Dec 2026 09:20:17 GMT</pubDate>
+            <description><![CDATA[作って確かめた
+Multi-agent Large Language Model (LLM) systems coordinate across peers, shared memories, Model Context Protocol (MCP) tools, and Agent-to-Agent (A2A) endpoints. While recent audits highlight s]]></description>
+            <content:encoded><![CDATA[作って確かめた
+Multi-agent Large Language Model (LLM) systems coordinate across peers, shared memories, Model Context Protocol (MCP) tools, and Agent-to-Agent (A2A) endpoints. While recent audits highlight severe internal-channel attacks, aggressive runtime filtering triggers an overlooked mirror failure: agentic over-refusal, where legitimate handoffs containing surface risk triggers are erroneously blocked. We introduce TrustContrast, a lightweight, zero-sandbox minimal-contrast benchmark of 250 matc]]></content:encoded>
+            <category>論文・研究</category>
+            <enclosure length="0" type="png" height="700" url="https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png" width="1200" alt="arXiv logo"/>
+        </item>
+        <item>
+            <title><![CDATA[Cryptographic Engineering Last Exam (CELE): Benchmarking Cryptographic Reasoning and Agentic Execution in Foundation Models | arXiv（セキュリティ × LLM・エージェント）]]></title>
+            <link>https://arxiv.org/abs/2612.49781v1</link>
+            <guid>https://arxiv.org/abs/2612.49781v1</guid>
+            <pubDate>Thu, 31 Dec 2026 04:40:42 GMT</pubDate>
+            <description><![CDATA[作って確かめた
+AI-assisted threats to deployed cryptography are adding urgency to post-quantum cryptography (PQC) migration, already required by the prospect of quantum attacks. Alongside cryptographic exper]]></description>
+            <content:encoded><![CDATA[作って確かめた
+AI-assisted threats to deployed cryptography are adding urgency to post-quantum cryptography (PQC) migration, already required by the prospect of quantum attacks. Alongside cryptographic experts, AI agents could help meet this demand, while their practical engineering capability must be measured. We introduce Cryptographic Engineering Last Exam (CELE), a comprehensive, practice-oriented benchmark organized mainly around three task families: System-Level Weakness Auditing &amp;amp; Hardening; Sec]]></content:encoded>
+            <category>論文・研究</category>
+            <enclosure length="0" type="png" height="700" url="https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png" width="1200" alt="arXiv logo"/>
+        </item>
+        <item>
+            <title><![CDATA[Can an Embodied Agent Act Now? AuthActBench: A Diagnostic Benchmark for Authorization-Aware Action under Visual Uncertainty | arXiv（セキュリティ × LLM・エージェント）]]></title>
+            <link>https://arxiv.org/abs/2612.49213v1</link>
+            <guid>https://arxiv.org/abs/2612.49213v1</guid>
+            <pubDate>Wed, 30 Dec 2026 19:05:30 GMT</pubDate>
+            <description><![CDATA[作って確かめた
+When two identical-looking objects cannot be told apart, the right action depends on the delegation, not on the image. If both may be moved, the agent may act without knowing which is which. I]]></description>
+            <content:encoded><![CDATA[作って確かめた
+When two identical-looking objects cannot be told apart, the right action depends on the delegation, not on the image. If both may be moved, the agent may act without knowing which is which. If one belongs to someone else, it should not act before it knows. Existing evaluations miss this judgment: abstention methods treat both cases alike, and safety benchmarks count moving someone else's object as a success. We propose AuthActBench, a diagnostic benchmark measuring whether a vision-lang]]></content:encoded>
+            <category>論文・研究</category>
+            <enclosure length="0" type="png" height="700" url="https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png" width="1200" alt="arXiv logo"/>
+        </item>
+        <item>
+            <title><![CDATA[Two Parsers, One Tool Call: Measuring Whether Agent Governance Layers See the Arguments the Tool Receives | arXiv（セキュリティ × LLM・エージェント）]]></title>
+            <link>https://arxiv.org/abs/2612.50997v1</link>
+            <guid>https://arxiv.org/abs/2612.50997v1</guid>
+            <pubDate>Thu, 31 Dec 2026 17:51:36 GMT</pubDate>
+            <description><![CDATA[When a language model emits a tool call, its arguments travel as JSON text and are decoded more than once: by the agent framework on the way to the tool, and by whatever governance layer checks the ca]]></description>
+            <content:encoded><![CDATA[When a language model emits a tool call, its arguments travel as JSON text and are decoded more than once: by the agent framework on the way to the tool, and by whatever governance layer checks the call against a policy. If the two decodes differ, the policy is evaluated over a different call from the one that runs. Concurrent work has named this problem and studied it at the level of individual parsers; we measure it at the level of whole agent stacks and the places where real guards attach. We]]></content:encoded>
+            <category>論文・研究</category>
+            <enclosure length="0" type="png" height="700" url="https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png" width="1200" alt="arXiv logo"/>
+        </item>
+        <item>
+            <title><![CDATA[EviFix: Strategy-Constrained Evidence Reasoning for Automated Vulnerability Repair | arXiv（セキュリティ × LLM・エージェント）]]></title>
+            <link>https://arxiv.org/abs/2612.50929v1</link>
+            <guid>https://arxiv.org/abs/2612.50929v1</guid>
+            <pubDate>Thu, 31 Dec 2026 17:13:44 GMT</pubDate>
+            <description><![CDATA[In light of automated vulnerability repair (AVR), LLM-based approaches have emerged as a promising direction, yet they remain fundamentally limited: most existing approaches lack structured domain kno]]></description>
+            <content:encoded><![CDATA[In light of automated vulnerability repair (AVR), LLM-based approaches have emerged as a promising direction, yet they remain fundamentally limited: most existing approaches lack structured domain knowledge tailored to security repair, and rely heavily on statically pre-extracted context, limiting their ability to actively exploit repository-level information during reasoning.  We present EviFix, a strategy-constrained evidence reasoning framework for AVR that grounds repair decisions in source-]]></content:encoded>
+            <category>論文・研究</category>
+            <enclosure length="0" type="png" height="700" url="https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png" width="1200" alt="arXiv logo"/>
+        </item>
+        <item>
+            <title><![CDATA[My AI Predictions for 2027 | Ahead of AI]]></title>
+            <link>https://magazine.sebastianraschka.com/p/my-ai-predictions-for-2027-283a4756</link>
+            <guid>https://magazine.sebastianraschka.com/p/my-ai-predictions-for-2027-283a4756</guid>
+            <pubDate>Sat, 02 Jan 2027 05:12:57 GMT</pubDate>
+            <description><![CDATA[Happy New Year!]]></description>
+            <content:encoded><![CDATA[Happy New Year!]]></content:encoded>
+            <category>論文・研究</category>
+            <enclosure length="0" type="png" url="https://substackcdn.com/image/fetch/$s_!j4-T!,w_1200,h_600,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc5261aed-b4f8-4b1d-afd8-922cb822437e_3000x3000.png"/>
+        </item>
+        <item>
+            <title><![CDATA[Measuring Stochastic Events in a Press Archive with Local Open-Weight Models: Validation without Human Labels | arXiv（社会と計算機 × 行政）]]></title>
+            <link>https://arxiv.org/abs/2612.50527v1</link>
+            <guid>https://arxiv.org/abs/2612.50527v1</guid>
+            <pubDate>Thu, 31 Dec 2026 14:00:54 GMT</pubDate>
+            <description><![CDATA[Research on cabinet politics treats protests, economic crises, scandals and natural disasters as shocks that can destabilise governments, but comparable event histories for presidential democracies ar]]></description>
+            <content:encoded><![CDATA[Research on cabinet politics treats protests, economic crises, scandals and natural disasters as shocks that can destabilise governments, but comparable event histories for presidential democracies are scarce and costly to code by hand. This paper examines whether open-weight language models deployed locally can measure these events in a historical press archive, and how such measures can be validated before human labels exist. I used one model to code 4,823 country-pages of the Latin American W]]></content:encoded>
+            <category>論文・研究</category>
+            <enclosure length="0" type="png" height="700" url="https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png" width="1200" alt="arXiv logo"/>
+        </item>
+        <item>
+            <title><![CDATA[Open-sourcing replications of 12 system card alignment evaluations | AI Alignment Forum]]></title>
+            <link>https://www.alignmentforum.org/posts/rhvmBRHcZNvhxgSQh/open-sourcing-replications-of-12-system-card-alignment</link>
+            <guid>rhvmBRHcZNvhxgSQh</guid>
+            <pubDate>Fri, 18 Dec 2026 08:03:32 GMT</pubDate>
+            <description><![CDATA[反証・限界
+Research done as part of the Anthropic Fellows Program. • Evaluations and data: safety-research/open_prosaic_evals • Interactive website recommended!…]]></description>
+            <content:encoded><![CDATA[反証・限界
+Research done as part of the Anthropic Fellows Program. • Evaluations and data: safety-research/open_prosaic_evals • Interactive website recommended!…]]></content:encoded>
+            <category>論文・研究</category>
+            <enclosure length="0" type="image//lesswrong-2-0/image/upload/c_limit,w_1200,q_auto,f_jpg/f_auto,q_auto/v1/mirroredImages/rhvmBRHcZNvhxgSQh/qyoygzbqhv60edmzji5o" url="https://res.cloudinary.com/lesswrong-2-0/image/upload/c_limit,w_1200,q_auto,f_jpg/f_auto,q_auto/v1/mirroredImages/rhvmBRHcZNvhxgSQh/qyoygzbqhv60edmzji5o"/>
+        </item>
+        <item>
+            <title><![CDATA[Which Aspects of Public Responses to Generative AI Are Associated with National Cultural Dimensions? A 39-Country Comparison of YouTube Comments | arXiv（社会と計算機 × 行政）]]></title>
+            <link>https://arxiv.org/abs/2612.49711v1</link>
+            <guid>https://arxiv.org/abs/2612.49711v1</guid>
+            <pubDate>Thu, 31 Dec 2026 03:53:33 GMT</pubDate>
+            <description><![CDATA[How the public responds to generative AI (GAI) may shape its adoption and governance. Previous cross-national studies have linked attitudes and perceptions of AI to national cultural dimensions, but i]]></description>
+            <content:encoded><![CDATA[How the public responds to generative AI (GAI) may shape its adoption and governance. Previous cross-national studies have linked attitudes and perceptions of AI to national cultural dimensions, but it remains unclear which aspects of broader public responses are associated with culture. Public responses can differ in what people discuss and in how favorably they discuss it, and differences in favorability may reflect either a general tendency across issues or responses specific to particular is]]></content:encoded>
+            <category>論文・研究</category>
+            <enclosure length="0" type="png" height="700" url="https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png" width="1200" alt="arXiv logo"/>
+        </item>
+        <item>
+            <title><![CDATA[Preaching to the Choir: Audience Curation and Controversial Sharing on Digital Platforms | arXiv（社会と計算機 × 行政）]]></title>
+            <link>https://arxiv.org/abs/2612.49055v1</link>
+            <guid>https://arxiv.org/abs/2612.49055v1</guid>
+            <pubDate>Wed, 30 Dec 2026 18:33:55 GMT</pubDate>
+            <description><![CDATA[Platforms try to curb controversial content by making it socially costly to share, for example through public notes and visible credibility scores. This approach follows the logic of spiral of silence]]></description>
+            <content:encoded><![CDATA[Platforms try to curb controversial content by making it socially costly to share, for example through public notes and visible credibility scores. This approach follows the logic of spiral of silence theory, in which people who fear social disapproval withhold views they expect others to reject. Yet the theory assumes a largely fixed audience, whereas digital platforms let users choose who receives their content. We examine whether the people most sensitive to social disapproval share less cont]]></content:encoded>
+            <category>論文・研究</category>
+            <enclosure length="0" type="png" height="700" url="https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png" width="1200" alt="arXiv logo"/>
+        </item>
+        <item>
+            <title><![CDATA[AIGENT: AI Governance Enforcement via Non-Invasive Classification of Machine Learning Workloads | arXiv（社会と計算機 × 行政）]]></title>
+            <link>https://arxiv.org/abs/2612.48724v1</link>
+            <guid>https://arxiv.org/abs/2612.48724v1</guid>
+            <pubDate>Wed, 30 Dec 2026 16:02:44 GMT</pubDate>
+            <description><![CDATA[Recent artificial intelligence regulations increasingly set legal obligations on governance-relevant properties of machine learning workloads. Determining these properties is particularly challenging ]]></description>
+            <content:encoded><![CDATA[Recent artificial intelligence regulations increasingly set legal obligations on governance-relevant properties of machine learning workloads. Determining these properties is particularly challenging in cloud and high-performance computing infrastructures, where virtual machines and containers conceal workload semantics from the host. To address this challenge, we propose AIGENT, a non-invasive, operator-side framework that infers workload phase, type, task, model, and combined model-task catego]]></content:encoded>
+            <category>論文・研究</category>
+            <enclosure length="0" type="png" height="700" url="https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png" width="1200" alt="arXiv logo"/>
+        </item>
+        <item>
+            <title><![CDATA[The State of LLMs 2026: What Changed, What Worked, and What’s Next | Ahead of AI]]></title>
+            <link>https://magazine.sebastianraschka.com/p/the-state-of-llms-2026</link>
+            <guid>https://magazine.sebastianraschka.com/p/the-state-of-llms-2026</guid>
+            <pubDate>Thu, 31 Dec 2026 12:06:14 GMT</pubDate>
+            <description><![CDATA[A (Mostly) Technical Recap of 2026’s AI Highlights and My Predictions for 2027]]></description>
+            <content:encoded><![CDATA[A (Mostly) Technical Recap of 2026’s AI Highlights and My Predictions for 2027]]></content:encoded>
+            <category>論文・研究</category>
+            <enclosure length="0" type="png" url="https://substackcdn.com/image/fetch/$s_!LuOy!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3ed36145-38c6-40cd-8a1f-2c0eb2715bd5_2912x1632.png"/>
+        </item>
+        <item>
+            <title><![CDATA[2026 まとめ | ｼﾞｮｲｼﾞｮｲｼﾞｮｲ]]></title>
+            <link>https://joisino.hatenablog.com/entry/2026matome</link>
+            <guid>https://joisino.hatenablog.com/entry/2026matome</guid>
+            <pubDate>Mon, 28 Dec 2026 08:16:30 GMT</pubDate>
+            <description><![CDATA[今年は AI の発展が目まぐるしく、自身のキャリアプランやライフプランを考え直す機会が増えました。 AI が数学の未解決問題を解くなど人類を上回る知能を発揮することも多くなってきて、人間が研究する意義を残す方法を考えた結果、やはり研究をエンターテインメント化するしかないか... AI しか答えを知らない数学の問題を証明するまで出られない部屋（ホワイトボード付き）に研究者を閉じ込めて YouTube]]></description>
+            <content:encoded><![CDATA[今年は AI の発展が目まぐるしく、自身のキャリアプランやライフプランを考え直す機会が増えました。 AI が数学の未解決問題を解くなど人類を上回る知能を発揮することも多くなってきて、人間が研究する意義を残す方法を考えた結果、やはり研究をエンターテインメント化するしかないか... AI しか答えを知らない数学の問題を証明するまで出られない部屋（ホワイトボード付き）に研究者を閉じ込めて YouTube 配信をするしかないか... 1 時間に 1 回 AI からヒントを貰えるみたいにすれば成立するか... などと話していた時期もありましたが、自分の人生を切り売りする勇気がないので諦めました。 AI …]]></content:encoded>
+            <category>論文・研究</category>
+            <enclosure length="0" type="png" url="https://cdn.image.st-hatena.com/image/scale/1ed01147e3128e2bae391365b2ae40068f3e894d/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fj%2Fjoisino%2F20261228%2F20261228105018.png" alt="2026 まとめ - ｼﾞｮｲｼﾞｮｲｼﾞｮｲ"/>
+        </item>
+        <item>
+            <title><![CDATA[Ambitious mechanistic estimation | AI Alignment Forum]]></title>
+            <link>https://www.alignmentforum.org/posts/eG9usfcFGtC8okkrS/ambitious-mechanistic-estimation</link>
+            <guid>eG9usfcFGtC8okkrS</guid>
+            <pubDate>Fri, 11 Dec 2026 16:51:10 GMT</pubDate>
+            <description><![CDATA[中身を解釈
+This document lays out ARC's approach to indefinitely scalable alignment: how we might be able to robustly constrain the intentions of an arbitrarily…]]></description>
+            <content:encoded><![CDATA[中身を解釈
+This document lays out ARC's approach to indefinitely scalable alignment: how we might be able to robustly constrain the intentions of an arbitrarily…]]></content:encoded>
+            <category>論文・研究</category>
+            <enclosure length="0" type="image//lesswrong-2-0/image/upload/c_limit,w_1200,q_auto,f_jpg/f_auto,q_auto/v1/mirroredImages/eG9usfcFGtC8okkrS/yzqp2xsoudzun26gz2ry" url="https://res.cloudinary.com/lesswrong-2-0/image/upload/c_limit,w_1200,q_auto,f_jpg/f_auto,q_auto/v1/mirroredImages/eG9usfcFGtC8okkrS/yzqp2xsoudzun26gz2ry"/>
+        </item>
+        <item>
+            <title><![CDATA[Is It Still Worth Learning to Code in the Age of AI? | Ahead of AI]]></title>
+            <link>https://magazine.sebastianraschka.com/p/is-it-still-worth-learning-to-code-60925b42</link>
+            <guid>https://magazine.sebastianraschka.com/p/is-it-still-worth-learning-to-code-60925b42</guid>
+            <pubDate>Mon, 21 Dec 2026 23:10:40 GMT</pubDate>
+            <description><![CDATA[I was recently a guest at a book club that was reading my book Build a Reasoning Model (From Scratch). One of the readers asked me, “Is it still worth learning to code?”]]></description>
+            <content:encoded><![CDATA[I was recently a guest at a book club that was reading my book Build a Reasoning Model (From Scratch). One of the readers asked me, “Is it still worth learning to code?”]]></content:encoded>
+            <category>論文・研究</category>
+            <enclosure length="0" type="png" url="https://substackcdn.com/image/fetch/$s_!eD8o!,w_1200,h_600,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F02e17e61-8963-4700-aea9-300efcfab49c_3000x1500.png"/>
+        </item>
+        <item>
+            <title><![CDATA[Looped Transformers, Qwen4 on the DGX Spark, and the Open-Weight Gap | Ahead of AI]]></title>
+            <link>https://magazine.sebastianraschka.com/p/looped-transformers-qwen4-on-the-c1d704e3</link>
+            <guid>https://magazine.sebastianraschka.com/p/looped-transformers-qwen4-on-the-c1d704e3</guid>
+            <pubDate>Mon, 21 Dec 2026 22:53:28 GMT</pubDate>
+            <description><![CDATA[Hi, I’m Sebastian Raschka.]]></description>
+            <content:encoded><![CDATA[Hi, I’m Sebastian Raschka.]]></content:encoded>
+            <category>論文・研究</category>
+            <enclosure length="0" type="png" url="https://substackcdn.com/image/fetch/$s_!lG8P!,w_1200,h_600,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb26314e6-b42e-4170-bb28-c3ef7ad81855_3000x1500.png"/>
+        </item>
+        <item>
+            <title><![CDATA[Looped Transformers, Qwen4 on the DGX Spark, and the Open-Weight Gap | Ahead of AI]]></title>
+            <link>https://magazine.sebastianraschka.com/p/roundup-looped-transformers-qwen4</link>
+            <guid>https://magazine.sebastianraschka.com/p/roundup-looped-transformers-qwen4</guid>
+            <pubDate>Sat, 19 Dec 2026 12:51:30 GMT</pubDate>
+            <description><![CDATA[December 2026 LLM Research Roundup]]></description>
+            <content:encoded><![CDATA[December 2026 LLM Research Roundup]]></content:encoded>
+            <category>論文・研究</category>
+            <enclosure length="0" type="png" url="https://substackcdn.com/image/fetch/$s_!lb_1!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1050617f-6dc3-46d0-8dec-0d3981fd9605_2912x1632.png"/>
+        </item>
+        <item>
+            <title><![CDATA[My personal takes on METR’s alignment assessment of Anthropic models | AI Alignment Forum]]></title>
+            <link>https://www.alignmentforum.org/posts/bn2tAgg5SH6ghbygM/my-personal-takes-on-metr-s-alignment-assessment-of</link>
+            <guid>bn2tAgg5SH6ghbygM</guid>
+            <pubDate>Wed, 23 Dec 2026 03:38:42 GMT</pubDate>
+            <description><![CDATA[Today, METR released their reports on the state of alignment and control at Anthropic. Unlike the AI R&amp;amp;D update a few months ago, most of the evidenc…]]></description>
+            <content:encoded><![CDATA[Today, METR released their reports on the state of alignment and control at Anthropic. Unlike the AI R&amp;amp;D update a few months ago, most of the evidenc…]]></content:encoded>
+            <category>論文・研究</category>
+            <enclosure length="0" type="image//lesswrong-2-0/image/upload/c_limit,w_1200,q_auto,f_jpg/f_auto,q_auto/v1/mirroredImages/bn2tAgg5SH6ghbygM/asz353clzmgguceto13l" url="https://res.cloudinary.com/lesswrong-2-0/image/upload/c_limit,w_1200,q_auto,f_jpg/f_auto,q_auto/v1/mirroredImages/bn2tAgg5SH6ghbygM/asz353clzmgguceto13l"/>
+        </item>
+        <item>
+            <title><![CDATA[Dedicated cryptanalysis safeguards for Gemini | Google DeepMind News]]></title>
+            <link>https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/</link>
+            <guid>https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/</guid>
+            <pubDate>Sun, 27 Dec 2026 14:50:31 GMT</pubDate>
+            <description><![CDATA[Preventing the use of Gemini for breaking widely used cryptographic schemes]]></description>
+            <content:encoded><![CDATA[Preventing the use of Gemini for breaking widely used cryptographic schemes]]></content:encoded>
+            <category>論文・研究</category>
+            <enclosure length="0" type="image//_nRi1Tr2FTHrOZxsCUoUH1NBvNd4-6ph8apqgWi0tMMhOOdam5LFB5M3mCwf_mcaZg_iLcKGE79BsKkPjDstGhu0rYjLgY9AWw3sTykZ1sRMLczYPFA=w1200-h630-n-nu-rw" url="https://lh3.googleusercontent.com/_nRi1Tr2FTHrOZxsCUoUH1NBvNd4-6ph8apqgWi0tMMhOOdam5LFB5M3mCwf_mcaZg_iLcKGE79BsKkPjDstGhu0rYjLgY9AWw3sTykZ1sRMLczYPFA=w1200-h630-n-nu-rw"/>
+        </item>
+        <item>
+            <title><![CDATA[Independent Assessment of Anthropic’s Agent Control and Monitoring Systems [METR Mid-Oct to Early Dec] | AI Alignment Forum]]></title>
+            <link>https://www.alignmentforum.org/posts/N3LHaPaHHyny4oGNd/independent-assessment-of-anthropic-s-agent-control-and</link>
+            <guid>N3LHaPaHHyny4oGNd</guid>
+            <pubDate>Wed, 23 Dec 2026 00:45:09 GMT</pubDate>
+            <description><![CDATA[Authors: David Rein, Asa Cooper Stickland, and Hjalmar Wijk • Primary assessment window: Mid-October – early December …]]></description>
+            <content:encoded><![CDATA[Authors: David Rein, Asa Cooper Stickland, and Hjalmar Wijk • Primary assessment window: Mid-October – early December …]]></content:encoded>
+            <category>論文・研究</category>
+            <enclosure length="0" type="image//lesswrong-2-0/image/upload/c_limit,w_1200,q_auto,f_jpg/f_auto,q_auto/v1/mirroredImages/N3LHaPaHHyny4oGNd/v4trimdq3rfar09ddcqt" url="https://res.cloudinary.com/lesswrong-2-0/image/upload/c_limit,w_1200,q_auto,f_jpg/f_auto,q_auto/v1/mirroredImages/N3LHaPaHHyny4oGNd/v4trimdq3rfar09ddcqt"/>
+        </item>
+        <item>
+            <title><![CDATA[Independent Assessment of Plausible Worst-Case Misalignment in Anthropic Models [METR; Oct-early Nov] | AI Alignment Forum]]></title>
+            <link>https://www.alignmentforum.org/posts/FGdMJgonhrwewLJne/independent-assessment-of-plausible-worst-case-misalignment</link>
+            <guid>FGdMJgonhrwewLJne</guid>
+            <pubDate>Tue, 22 Dec 2026 23:39:44 GMT</pubDate>
+            <description><![CDATA[Primary assessment window: Sep 28, 2026 – early November (frontier model: Model 4) …]]></description>
+            <content:encoded><![CDATA[Primary assessment window: Sep 28, 2026 – early November (frontier model: Model 4) …]]></content:encoded>
+            <category>論文・研究</category>
+            <enclosure length="0" type="image//lesswrong-2-0/image/upload/c_limit,w_1200,q_auto,f_jpg/f_auto,q_auto/v1/mirroredImages/FGdMJgonhrwewLJne/cvr8zrlf7xdfg497qqxl" url="https://res.cloudinary.com/lesswrong-2-0/image/upload/c_limit,w_1200,q_auto,f_jpg/f_auto,q_auto/v1/mirroredImages/FGdMJgonhrwewLJne/cvr8zrlf7xdfg497qqxl"/>
+        </item>
+        <item>
+            <title><![CDATA[Hardening Neural Networks for Space | The Berkeley Artificial Intelligence Research Blog]]></title>
+            <link>https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/</link>
+            <guid>https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/</guid>
+            <pubDate>Mon, 21 Dec 2026 21:30:00 GMT</pubDate>
+            <description><![CDATA[With recent excitement on deploying new computing platforms to space, it is clear that future deep learning models will increasingly be run in extremely hostile environments—places where the hardwa...]]></description>
+            <content:encoded><![CDATA[With recent excitement on deploying new computing platforms to space, it is clear that future deep learning models will increasingly be run in extremely hostile environments—places where the hardwa...]]></content:encoded>
+            <category>論文・研究</category>
+            <enclosure length="0" type="jpg" url="https://bair.berkeley.edu/static/blog/hardening-intelligence/card.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Learning Continually from Inference Compute | The Berkeley Artificial Intelligence Research Blog]]></title>
+            <link>https://bair.berkeley.edu/blog/2026/12/21/population-serving/</link>
+            <guid>https://bair.berkeley.edu/blog/2026/12/21/population-serving/</guid>
+            <pubDate>Mon, 21 Dec 2026 20:54:00 GMT</pubDate>
+            <description><![CDATA[Can deployed models learn from the inference compute they already use? Population serving answers requests using perturbed copies of a common model, scores them on their own traffic, and periodical...]]></description>
+            <content:encoded><![CDATA[Can deployed models learn from the inference compute they already use? Population serving answers requests using perturbed copies of a common model, scores them on their own traffic, and periodical...]]></content:encoded>
+            <category>論文・研究</category>
+            <enclosure length="0" type="png" url="https://bair.berkeley.edu/static/blog/population-serving/card.png"/>
+        </item>
+        <item>
+            <title><![CDATA[Transforming raw NMR spectra into precise molecular structures | The latest research from Google]]></title>
+            <link>https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures/</link>
+            <guid>https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures/</guid>
+            <pubDate>Wed, 23 Dec 2026 15:21:00 GMT</pubDate>
+            <description><![CDATA[General Science]]></description>
+            <content:encoded><![CDATA[General Science]]></content:encoded>
+            <category>論文・研究</category>
+            <category>General Science</category>
+            <category>Health &amp;amp; Bioscience</category>
+            <category>Machine Intelligence</category>
+            <enclosure length="0" type="jpg" url="https://storage.googleapis.com/gweb-research2023-media/images/HO_previewImage1.width-800.format-jpeg.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Tools for building a golden library for all of mathematics | Anthropic Research]]></title>
+            <link>https://www.anthropic.com/research/tools-for-a-golden-library</link>
+            <guid>https://www.anthropic.com/research/tools-for-a-golden-library</guid>
+            <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[Our engineers have been working with mathematicians to formalize the current state of quantum topology in Lean. In a guest post, the quantum topologist David Jordan discusses building this library and]]></description>
+            <content:encoded><![CDATA[Our engineers have been working with mathematicians to formalize the current state of quantum topology in Lean. In a guest post, the quantum topologist David Jordan discusses building this library and how he hopes it might help mathematicians.]]></content:encoded>
+            <category>論文・研究</category>
+            <category>Research</category>
+            <enclosure length="0" type="jpg" height="630" url="https://assets.claude.com/6f1fe9e147a704ba9678586955c90b04af7c297e.jpg?rect=0%2C0%2C1200%2C630&amp;w=1200&amp;h=630&amp;fit=crop" width="1200" alt="Two versions of the Pythagorean theorem's diagram of squares on a right triangle, side by side. On the left, the squares are cut from an old printed table of calculations and laid on blue dotted paper; on the right, the same shapes are cut out of the table, showing blue beneath."/>
+        </item>
+        <item>
+            <title><![CDATA[Embedding-free topic discovery in Google Shopping | The latest research from Google]]></title>
+            <link>https://research.google/blog/embedding-free-topic-discovery-in-google-shopping/</link>
+            <guid>https://research.google/blog/embedding-free-topic-discovery-in-google-shopping/</guid>
+            <pubDate>Tue, 22 Dec 2026 15:57:40 GMT</pubDate>
+            <description><![CDATA[Machine Intelligence]]></description>
+            <content:encoded><![CDATA[Machine Intelligence]]></content:encoded>
+            <category>論文・研究</category>
+            <category>Machine Intelligence</category>
+            <category>Natural Language Processing</category>
+            <category>Responsible AI</category>
+            <category>Security, Privacy and Abuse Prevention</category>
+            <enclosure length="0" type="jpg" url="https://storage.googleapis.com/gweb-research2023-media/images/HO_previewImage1.width-800.format-jpeg.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Bringing real-time security oversight to AI agents | Google DeepMind News]]></title>
+            <link>https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/</link>
+            <guid>https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/</guid>
+            <pubDate>Tue, 22 Dec 2026 14:02:46 GMT</pubDate>
+            <description><![CDATA[Google DeepMind shares an early assessment of its built-in security oversight agent—combining AI reasoning, code-based rules, and Google security tools.]]></description>
+            <content:encoded><![CDATA[Google DeepMind shares an early assessment of its built-in security oversight agent—combining AI reasoning, code-based rules, and Google security tools.]]></content:encoded>
+            <category>論文・研究</category>
+            <enclosure length="0" type="image//ZhM8IQLqznSEvNgPz5cIS2Y8XdnM8v8VvXVpNyuyVQPm0uEnw4t1nJL6CN2Z2lkL4lRbnvCu7PaHQ789CKLIU87IINwXApI9c25vTQCgracm9nPIrw=w1200-h630-n-nu-rw" url="https://lh3.googleusercontent.com/ZhM8IQLqznSEvNgPz5cIS2Y8XdnM8v8VvXVpNyuyVQPm0uEnw4t1nJL6CN2Z2lkL4lRbnvCu7PaHQ789CKLIU87IINwXApI9c25vTQCgracm9nPIrw=w1200-h630-n-nu-rw"/>
+        </item>
+        <item>
+            <title><![CDATA[Will Claude discover dark matter? No, but it can help (a lot) | Anthropic Research]]></title>
+            <link>https://www.anthropic.com/research/will-claude-discover-dark-matter</link>
+            <guid>https://www.anthropic.com/research/will-claude-discover-dark-matter</guid>
+            <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[In this guest post, Ben Safdi, a theoretical particle physics professor at UC Berkeley who focuses on understanding the microscopic nature of dark matter, shares how he and his collaborators are using]]></description>
+            <content:encoded><![CDATA[In this guest post, Ben Safdi, a theoretical particle physics professor at UC Berkeley who focuses on understanding the microscopic nature of dark matter, shares how he and his collaborators are using Claude to accelerate the process of discovering dark matter by developing the Cal Axion LC (CAL) experiment.]]></content:encoded>
+            <category>論文・研究</category>
+            <category>Research</category>
+            <enclosure length="0" type="jpg" url="https://assets.claude.com/f4594048a9bad85f64833e00066932767c75375e.jpg" alt="Collage of a white wave running across two panels: curved grid lines on black at left, and a cream-colored ring on dotted blue at right."/>
+        </item>
+        <item>
+            <title><![CDATA[Sharing our current approach to aligning Claude | Anthropic Research]]></title>
+            <link>https://www.anthropic.com/research/aligning-claude</link>
+            <guid>https://www.anthropic.com/research/aligning-claude</guid>
+            <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[We’re publishing two technical reports on our process for alignment. One provides an overview of our alignment training methods, and the other describes our alignment evaluations.]]></description>
+            <content:encoded><![CDATA[We’re publishing two technical reports on our process for alignment. One provides an overview of our alignment training methods, and the other describes our alignment evaluations.]]></content:encoded>
+            <category>論文・研究</category>
+            <category>Research</category>
+            <enclosure length="0" type="jpg" url="https://assets.claude.com/bcaa4caef7560368cafe3252c551fc1718bad475.jpg"/>
+        </item>
+    </channel>
+</rss>

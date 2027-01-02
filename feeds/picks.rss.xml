@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom">
+    <channel>
+        <title>RSS (今日)</title>
+        <link>https://higa4yama3.github.io/tech-blog-rss-feed/feeds/picks.atom.xml</link>
+        <description>毎日、棚ごとに1本ずつ。新しい記事のなかった棚は空けています</description>
+        <lastBuildDate>Sat, 02 Jan 2027 15:15:41 GMT</lastBuildDate>
+        <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
+        <generator>higa4yama3/tech-blog-rss-feed</generator>
+        <language>ja</language>
+        <image>
+            <title>RSS (今日)</title>
+            <url>https://higa4yama3.github.io/tech-blog-rss-feed/images/icon.png</url>
+            <link>https://higa4yama3.github.io/tech-blog-rss-feed/feeds/picks.atom.xml</link>
+        </image>
+        <copyright>higa4yama3/tech-blog-rss-feed</copyright>
+        <atom:link href="https://higa4yama3.github.io/tech-blog-rss-feed/feeds/picks.rss.xml" rel="self" type="application/rss+xml"/>
+        <item>
+            <title><![CDATA[[論文・研究] My AI Predictions for 2027 | Ahead of AI]]></title>
+            <link>https://magazine.sebastianraschka.com/p/my-ai-predictions-for-2027-283a4756</link>
+            <guid>https://magazine.sebastianraschka.com/p/my-ai-predictions-for-2027-283a4756</guid>
+            <pubDate>Sat, 02 Jan 2027 05:12:57 GMT</pubDate>
+            <description><![CDATA[Happy New Year!]]></description>
+            <content:encoded><![CDATA[Happy New Year!]]></content:encoded>
+            <category>論文・研究</category>
+            <enclosure length="0" type="png" url="https://substackcdn.com/image/fetch/$s_!j4-T!,w_1200,h_600,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc5261aed-b4f8-4b1d-afd8-922cb822437e_3000x3000.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[行政・政策] 古川デジタル大臣の令和9年 年頭所感を掲載しました | デジタル庁 新着・更新]]></title>
+            <link>https://www.digital.go.jp/press/6c805abb-81b4-46e6-bdb6-cf3216dd28e1</link>
+            <guid>2b9f7414-e38a-4026-832c-41a5a6a5d204</guid>
+            <pubDate>Fri, 01 Jan 2027 01:53:00 GMT</pubDate>
+            <description><![CDATA[デジタル庁は、デジタル社会形成の司令塔として、未来志向のDX（デジタル・トランスフォーメーション）を大胆に推進し、デジタル時代の官民のインフラを一気呵成に作り上げることを目指します。]]></description>
+            <content:encoded><![CDATA[デジタル庁は、デジタル社会形成の司令塔として、未来志向のDX（デジタル・トランスフォーメーション）を大胆に推進し、デジタル時代の官民のインフラを一気呵成に作り上げることを目指します。]]></content:encoded>
+            <category>行政・政策</category>
+            <category>報道発表</category>
+            <enclosure length="0" type="png" url="https://www.digital.go.jp/themes/custom/gov_theme_da_2023/assets/images/ogp.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[遠い分野] Reading List 01/02/27 | Construction Physics]]></title>
+            <link>https://www.construction-physics.com/p/reading-list-010227</link>
+            <guid>https://www.construction-physics.com/p/reading-list-010227</guid>
+            <pubDate>Sat, 02 Jan 2027 13:01:58 GMT</pubDate>
+            <description><![CDATA[China’s lab-grown diamond dominance, banning Chinese cars in the US, small nuclear reactors getting bigger, Japan’s infrastructure time bomb, and more.]]></description>
+            <content:encoded><![CDATA[China’s lab-grown diamond dominance, banning Chinese cars in the US, small nuclear reactors getting bigger, Japan’s infrastructure time bomb, and more.]]></content:encoded>
+            <category>遠い分野</category>
+            <enclosure length="0" type="png" url="https://substackcdn.com/image/fetch/$s_!GJjm!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F96022846-10f2-49fa-af63-c25b0de04e1b_1266x1021.png"/>
+        </item>
+        <item>
+            <title><![CDATA[[遠い分野] Under the Right Conditions, Swamps Can Take on a Rainbow-Colored Tinge | Nautilus]]></title>
+            <link>https://nautil.us/under-the-right-conditions-swamps-can-take-on-a-rainbow-colored-tinge-1288124/</link>
+            <guid>https://nautil.us/?p=1288124</guid>
+            <pubDate>Sat, 02 Jan 2027 13:00:00 GMT</pubDate>
+            <description><![CDATA[Here’s the science behind the phenomenon]]></description>
+            <content:encoded><![CDATA[Here’s the science behind the phenomenon]]></content:encoded>
+            <category>遠い分野</category>
+            <category>Geoscience</category>
+            <enclosure length="0" type="jpeg" height="2667" url="https://lede-admin.nautil.us/wp-content/uploads/sites/70/2027/01/rainbow_swamp_header.jpeg" width="4000"/>
+        </item>
+    </channel>
+</rss>

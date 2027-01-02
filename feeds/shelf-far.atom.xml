@@ -1,0 +1,400 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+    <id>https://higa4yama3.github.io/tech-blog-rss-feed/feeds/shelf-far</id>
+    <title>RSS (遠い分野)</title>
+    <updated>2027-01-02T15:15:41.549Z</updated>
+    <generator>higa4yama3/tech-blog-rss-feed</generator>
+    <link rel="alternate" href="https://higa4yama3.github.io/tech-blog-rss-feed/feeds/shelf-far.atom.xml"/>
+    <link rel="self" href="https://higa4yama3.github.io/tech-blog-rss-feed/feeds/shelf-far.atom.xml"/>
+    <subtitle>科学、人文、手仕事、インフラ。技術から離れた読みもの。古くならないので、急がずに</subtitle>
+    <logo>https://higa4yama3.github.io/tech-blog-rss-feed/images/icon.png</logo>
+    <icon>https://higa4yama3.github.io/tech-blog-rss-feed/images/favicon.ico</icon>
+    <rights>higa4yama3/tech-blog-rss-feed</rights>
+    <entry>
+        <title type="html"><![CDATA[AIの書く記事は，なぜこんなに面白くないのか．40本並べたら，30本に同じ光が差していた | 落合陽一]]></title>
+        <id>https://note.com/ochyai/n/n8542ae48115e</id>
+        <link href="https://note.com/ochyai/n/n8542ae48115e"/>
+        <updated>2026-12-31T22:00:26.000Z</updated>
+        <summary type="html"><![CDATA[問い直す
+元日の朝，去年と同じ窓から，今年の光が差し込んできた． いま閉じようと思った人は，正しい．これは，AIが書いた書き出しである． 「元日の朝に出すブログの，書き出しの一文だけを書いてください」と，二つのAIに20回ずつ頼んだ．40回のうち30回，光が出てきた．窓から入ってくるか，机を照らすか，埃をきらきらさせるかの違いはある．朝に出すと言ったのだから，朝の話になるのは分かる．それにしても，]]></summary>
+        <content type="html"><![CDATA[問い直す
+元日の朝，去年と同じ窓から，今年の光が差し込んできた． いま閉じようと思った人は，正しい．これは，AIが書いた書き出しである． 「元日の朝に出すブログの，書き出しの一文だけを書いてください」と，二つのAIに20回ずつ頼んだ．40回のうち30回，光が出てきた．窓から入ってくるか，机を照らすか，埃をきらきらさせるかの違いはある．朝に出すと言ったのだから，朝の話になるのは分かる．それにしても，30軒とも晴れている． 落合陽一です．一年でいちばん，AIの書いた挨拶を読まされる日なので，どうしてこうなるのかと，どうしたら少し面白くなったのかを書いておく． 下手な文は，一つも無い 困った]]></content>
+        <category label="遠い分野"/>
+        <published>2026-12-31T22:00:26.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[僕が作った木の猿の裏側をAIに描かせたら，一匹足りなかった話 | 落合陽一]]></title>
+        <id>https://note.com/ochyai/n/nddf6be823a65</id>
+        <link href="https://note.com/ochyai/n/nddf6be823a65"/>
+        <updated>2026-12-28T10:00:29.000Z</updated>
+        <summary type="html"><![CDATA[仕組みを掘る
+落合陽一です．連載「年末五夜」の第3回で，今日は僕が2023年に作った木の猿の，背中の話． 写真は表しか写さない，というのは当たり前なんだけど，写っていない物をどうするかは人によってけっこう違っていて，僕は2017年の7月に，研究室の集合写真を載せてこう書いている． デジタルネイチャー研も2周年過ぎて，大所帯になりました．(ゼミ休んだ数人が写ってないので本当はもっといます→後で合成へ]]></summary>
+        <content type="html"><![CDATA[仕組みを掘る
+落合陽一です．連載「年末五夜」の第3回で，今日は僕が2023年に作った木の猿の，背中の話． 写真は表しか写さない，というのは当たり前なんだけど，写っていない物をどうするかは人によってけっこう違っていて，僕は2017年の7月に，研究室の集合写真を載せてこう書いている． デジタルネイチャー研も2周年過ぎて，大所帯になりました．(ゼミ休んだ数人が写ってないので本当はもっといます→後で合成へ) 休んだ人は，後で足せばいい．ただ，足すには，誰が休んだのかを知っている人が要る．今回は，一枚の写真をAIに渡して，写っていない裏側を足してもらった．足す相手を知っているのは，作った僕だけである]]></content>
+        <category label="遠い分野"/>
+        <published>2026-12-28T10:00:29.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[AIがあれば、PhDは要らなくなるのか？ | ニューロサイエンスとマーケティングの間 - Between Neuroscience and Marketing]]></title>
+        <id>https://kaz-ataka.hatenablog.com/entry/2027/01/02/004426</id>
+        <link href="https://kaz-ataka.hatenablog.com/entry/2027/01/02/004426"/>
+        <updated>2027-01-01T15:44:26.000Z</updated>
+        <summary type="html"><![CDATA[Kumano, Kii Peninsula, Japan."AI 革命と人類の未来、博士人材への期待"という少々たじろぐようなお題で話す機会が2026年12月にあった。九州大学が担い、文科省も開会と閉会の挨拶に立つ、日本の主たる研究大学の関係者が集まる場だった。*1「前年度が落合陽一さんであり、今年は安宅さんに是非」ということで、「えええ？！*2」といいつつ受けたのは昨年の2月だった。10ヶ月たっ]]></summary>
+        <content type="html"><![CDATA[Kumano, Kii Peninsula, Japan."AI 革命と人類の未来、博士人材への期待"という少々たじろぐようなお題で話す機会が2026年12月にあった。九州大学が担い、文科省も開会と閉会の挨拶に立つ、日本の主たる研究大学の関係者が集まる場だった。*1「前年度が落合陽一さんであり、今年は安宅さんに是非」ということで、「えええ？！*2」といいつつ受けたのは昨年の2月だった。10ヶ月たってみると本当にAIによる歴史的で劇的な進化が起きた直後で、何というタイミングで引き受けてしまったのだろうと思わざるを得ないタイミングだった。冒頭、直前のセッションを受けPhD学生/候補生のwell-b…]]></content>
+        <category label="遠い分野"/>
+        <published>2027-01-01T15:44:26.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[AとDのあいだ ―― サイバー革命の次のフロンティア | ニューロサイエンスとマーケティングの間 - Between Neuroscience and Marketing]]></title>
+        <id>https://kaz-ataka.hatenablog.com/entry/2026/12/13/154407</id>
+        <link href="https://kaz-ataka.hatenablog.com/entry/2026/12/13/154407"/>
+        <updated>2026-12-13T06:44:07.000Z</updated>
+        <summary type="html"><![CDATA[Nagara River Estuary Barrage, near the mouth of the Kiso Three Rivers, Kuwana, Mie, Japan. Leica M10-P, Summilux-M 50mm f/1.4 ASPH., RAW.Physical AIでは日本に強みがあるという話をよく聞くが、本当にそう思うか、と聞かれることが増えた。日本はロボットに強い]]></summary>
+        <content type="html"><![CDATA[Nagara River Estuary Barrage, near the mouth of the Kiso Three Rivers, Kuwana, Mie, Japan. Leica M10-P, Summilux-M 50mm f/1.4 ASPH., RAW.Physical AIでは日本に強みがあるという話をよく聞くが、本当にそう思うか、と聞かれることが増えた。日本はロボットに強い。精密機械にもセンサーにも強い。だからPhysical AIには勝ち筋があるという。そんなに単純な話なのだろうか。一方で僕は、この話には通常語られているのとは少し異なる、かなり大きな可能性があるとも思…]]></content>
+        <category label="遠い分野"/>
+        <published>2026-12-13T06:44:07.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Not ready to share——シェアの上流にあるコモンズ・エコノミー | ニューロサイエンスとマーケティングの間 - Between Neuroscience and Marketing]]></title>
+        <id>https://kaz-ataka.hatenablog.com/entry/2026/12/06/140100</id>
+        <link href="https://kaz-ataka.hatenablog.com/entry/2026/12/06/140100"/>
+        <updated>2026-12-06T05:01:00.000Z</updated>
+        <summary type="html"><![CDATA[Old stone walls and steps returning to the forest, Matsuno, in the upper reaches of the Shimanto River, Ehime, Japan. Leica M10-P, Summilux-M 50mm f/1.4 ASPH., RAW. 先日、シェアリングエコノミー協会の10周年イベント「シェアサミット20]]></summary>
+        <content type="html"><![CDATA[Old stone walls and steps returning to the forest, Matsuno, in the upper reaches of the Shimanto River, Ehime, Japan. Leica M10-P, Summilux-M 50mm f/1.4 ASPH., RAW. 先日、シェアリングエコノミー協会の10周年イベント「シェアサミット2026」で、キーセッション「SHARE THE FUTURE ―AI時代の豊かさとは」に登壇した。山口周さん、協会代表理事の上田祐司さんと僕の三人を、WIRED日本版編集長の松島倫明さんがモデレートする…]]></content>
+        <category label="遠い分野"/>
+        <published>2026-12-06T05:01:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Reading List 01/02/27 | Construction Physics]]></title>
+        <id>https://www.construction-physics.com/p/reading-list-010227</id>
+        <link href="https://www.construction-physics.com/p/reading-list-010227"/>
+        <updated>2027-01-02T13:01:58.000Z</updated>
+        <summary type="html"><![CDATA[China’s lab-grown diamond dominance, banning Chinese cars in the US, small nuclear reactors getting bigger, Japan’s infrastructure time bomb, and more.]]></summary>
+        <content type="html"><![CDATA[China’s lab-grown diamond dominance, banning Chinese cars in the US, small nuclear reactors getting bigger, Japan’s infrastructure time bomb, and more.]]></content>
+        <author>
+            <name>Brian Potter</name>
+        </author>
+        <category label="遠い分野"/>
+        <published>2027-01-02T13:01:58.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Under the Right Conditions, Swamps Can Take on a Rainbow-Colored Tinge | Nautilus]]></title>
+        <id>https://nautil.us/?p=1288124</id>
+        <link href="https://nautil.us/under-the-right-conditions-swamps-can-take-on-a-rainbow-colored-tinge-1288124/"/>
+        <updated>2027-01-02T13:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Here’s the science behind the phenomenon]]></summary>
+        <content type="html"><![CDATA[Here’s the science behind the phenomenon]]></content>
+        <author>
+            <name>David Nield</name>
+        </author>
+        <category label="遠い分野"/>
+        <category label="Geoscience"/>
+        <published>2027-01-02T13:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[もう冬眠しない，と書いた僕が，10年後に3年寝ていた | 落合陽一]]></title>
+        <id>https://note.com/ochyai/n/ne667334d269a</id>
+        <link href="https://note.com/ochyai/n/ne667334d269a"/>
+        <updated>2027-01-02T12:51:34.000Z</updated>
+        <summary type="html"><![CDATA[年末の26日の朝5時33分，AIに「じゃあ1時間半ぐらい寝るかな」と言って寝た．次に喋ったのが6時52分で，「起きたよ」と言っている．79分．言ったより11分早い． その3日前は，昼の3時9分に「俺ちょっと寝てるから」「もう勝手にやっといてください」と言っておいて，3時44分には，もうAIに返事をしている．長くても35分しか寝ていない． その人が，2023年の7月に，こう書いている． 2020年頭]]></summary>
+        <content type="html"><![CDATA[年末の26日の朝5時33分，AIに「じゃあ1時間半ぐらい寝るかな」と言って寝た．次に喋ったのが6時52分で，「起きたよ」と言っている．79分．言ったより11分早い． その3日前は，昼の3時9分に「俺ちょっと寝てるから」「もう勝手にやっといてください」と言っておいて，3時44分には，もうAIに返事をしている．長くても35分しか寝ていない． その人が，2023年の7月に，こう書いている． 2020年頭から2023年まで冬眠していた感じがしていて，2023年3月から4ヶ月間で4年分の思考が4ヶ月で進んでいる感じがする．これは明らかにコロナ期間の人生が冬眠していたのだと思う．何も思い出]]></content>
+        <category label="遠い分野"/>
+        <published>2027-01-02T12:51:34.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[逆に、赤い文字以外が消えている看板 | デイリーポータルＺ：ヘッドライン]]></title>
+        <id>https://dailyportalz.jp/koresugo/akai-moji-nokoru</id>
+        <link href="https://dailyportalz.jp/koresugo/akai-moji-nokoru"/>
+        <updated>2027-01-02T07:00:00.000Z</updated>
+        <summary type="html"><![CDATA[通勤経路にある駐輪場の看板です。 (読者投稿)]]></summary>
+        <content type="html"><![CDATA[通勤経路にある駐輪場の看板です。 (読者投稿)]]></content>
+        <author>
+            <name>読者投稿</name>
+        </author>
+        <category label="遠い分野"/>
+        <published>2027-01-02T07:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[物の成人式「成物式」を祝おう | デイリーポータルＺ：ヘッドライン]]></title>
+        <id>https://dailyportalz.jp/kiji/seibutsushiki</id>
+        <link href="https://dailyportalz.jp/kiji/seibutsushiki"/>
+        <updated>2027-01-02T02:00:00.000Z</updated>
+        <summary type="html"><![CDATA[人間は20歳になったらお祝いされる。20年使われている物も同じようにお祝いされるべきなのではないか。 20年共に過ごしているアイテムを持ち寄って、物の成物式をしよう！！ (とりもちうずら)]]></summary>
+        <content type="html"><![CDATA[人間は20歳になったらお祝いされる。20年使われている物も同じようにお祝いされるべきなのではないか。 20年共に過ごしているアイテムを持ち寄って、物の成物式をしよう！！ (とりもちうずら)]]></content>
+        <author>
+            <name>とりもちうずら</name>
+        </author>
+        <category label="遠い分野"/>
+        <published>2027-01-02T02:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[読者が選ぶ、ひとに薦めたいデイリーポータルZの記事 2026 | デイリーポータルＺ：ヘッドライン]]></title>
+        <id>https://dailyportalz.jp/kiji/susumetai-kiji</id>
+        <link href="https://dailyportalz.jp/kiji/susumetai-kiji"/>
+        <updated>2027-01-02T02:00:00.000Z</updated>
+        <summary type="html"><![CDATA[読者アンケートによる「人におすすめしたい2026年のデイリーポータルZ」をご紹介します！ (デイリーポータルZ)]]></summary>
+        <content type="html"><![CDATA[読者アンケートによる「人におすすめしたい2026年のデイリーポータルZ」をご紹介します！ (デイリーポータルZ)]]></content>
+        <author>
+            <name>デイリーポータルZ</name>
+        </author>
+        <category label="遠い分野"/>
+        <published>2027-01-02T02:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Mystery Substance in Bacteria Can Reset Our Biological Clocks | Nautilus]]></title>
+        <id>https://nautil.us/?p=1288079</id>
+        <link href="https://nautil.us/mystery-substance-in-bacteria-can-reset-our-biological-clocks-1288079/"/>
+        <updated>2027-01-01T19:00:00.000Z</updated>
+        <summary type="html"><![CDATA[But why?]]></summary>
+        <content type="html"><![CDATA[But why?]]></content>
+        <author>
+            <name>Jake Currie</name>
+        </author>
+        <category label="遠い分野"/>
+        <category label="Biology"/>
+        <published>2027-01-01T19:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Five Theories for When Babies First Become Aware | Nautilus]]></title>
+        <id>https://nautil.us/?p=1288117</id>
+        <link href="https://nautil.us/five-theories-for-when-babies-first-become-aware-1288117/"/>
+        <updated>2027-01-01T15:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Infant zombie, big bang, or rollercoaster?]]></summary>
+        <content type="html"><![CDATA[Infant zombie, big bang, or rollercoaster?]]></content>
+        <author>
+            <name>Kristen French</name>
+        </author>
+        <category label="遠い分野"/>
+        <category label="Neuroscience"/>
+        <published>2027-01-01T15:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Happy Public Domain Day 2027! | The Public Domain Review]]></title>
+        <id>https://publicdomainreview.org/blog/2027/01/public-domain-day-2027</id>
+        <link href="https://publicdomainreview.org/blog/2027/01/public-domain-day-2027"/>
+        <updated>2027-01-01T07:05:00.000Z</updated>
+        <summary type="html"><![CDATA[Each January 1st is Public Domain Day, when a new crop of works have their copyrights expire and become free to share and reuse for any purpose. Here's our highlights for 2027.]]></summary>
+        <content type="html"><![CDATA[Each January 1st is Public Domain Day, when a new crop of works have their copyrights expire and become free to share and reuse for any purpose. Here's our highlights for 2027.]]></content>
+        <category label="遠い分野"/>
+        <published>2027-01-01T07:05:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[A Spell Against Stagnation: John O’Donohue on Beginnings | The Marginalian]]></title>
+        <id>https://www.themarginalian.org/?p=81673</id>
+        <link href="https://www.themarginalian.org/2026/12/31/john-odonohue-blessings-beginnings/"/>
+        <updated>2026-12-31T23:50:55.000Z</updated>
+        <summary type="html"><![CDATA[“Our very life here depends directly on continuous acts of beginning.”]]></summary>
+        <content type="html"><![CDATA[“Our very life here depends directly on continuous acts of beginning.”]]></content>
+        <author>
+            <name>Maria Popova</name>
+        </author>
+        <category label="遠い分野"/>
+        <category label="culture"/>
+        <category label="psychology"/>
+        <category label="books"/>
+        <category label="John O'Donohue"/>
+        <category label="philosophy"/>
+        <category label="poetry"/>
+        <published>2026-12-31T23:50:55.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[A Divination for Deeper Living: How to Bless Your Own Life for a New Year or a New Day | The Marginalian]]></title>
+        <id>https://www.themarginalian.org/?p=88671</id>
+        <link href="https://www.themarginalian.org/2026/12/31/hummingbird-divination/"/>
+        <updated>2026-12-31T17:27:32.000Z</updated>
+        <summary type="html"><![CDATA[So much is given us by the impartial hand of chance and so much taken, leaving us so little choice in the operations of the grand scheme. But this we can choose: our orientation to our days, which …]]></summary>
+        <content type="html"><![CDATA[So much is given us by the impartial hand of chance and so much taken, leaving us so little choice in the operations of the grand scheme. But this we can choose: our orientation to our days, which …]]></content>
+        <author>
+            <name>Maria Popova</name>
+        </author>
+        <category label="遠い分野"/>
+        <category label="culture"/>
+        <category label="poetry"/>
+        <published>2026-12-31T17:27:32.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Legendary Artist Sheila Hicks, at 92, on the Secret to Creative Vitality | The Marginalian]]></title>
+        <id>https://www.themarginalian.org/?p=87503</id>
+        <link href="https://www.themarginalian.org/2026/12/31/sheila-hicks/"/>
+        <updated>2026-12-31T16:33:08.000Z</updated>
+        <summary type="html"><![CDATA[Art, Georgia O’Keeffe believed, springs from “the desire to make the unknown known… and keeping the unknown always beyond you.” We seem to have drifted lightyears away from …]]></summary>
+        <content type="html"><![CDATA[Art, Georgia O’Keeffe believed, springs from “the desire to make the unknown known… and keeping the unknown always beyond you.” We seem to have drifted lightyears away from …]]></content>
+        <author>
+            <name>Maria Popova</name>
+        </author>
+        <category label="遠い分野"/>
+        <category label="art"/>
+        <category label="culture"/>
+        <category label="creativity"/>
+        <category label="interviews"/>
+        <category label="Sheila Hicks"/>
+        <published>2026-12-31T16:33:08.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[The Federal Government Should Do Cost-Benefit Analysis of Building Codes | Construction Physics]]></title>
+        <id>https://www.construction-physics.com/p/the-federal-government-should-do</id>
+        <link href="https://www.construction-physics.com/p/the-federal-government-should-do"/>
+        <updated>2026-12-31T13:02:34.000Z</updated>
+        <summary type="html"><![CDATA[In 2024, the National Highway Traffic Safety Administration (NHTSA) issued a new rule that requires light vehicles (like passenger cars and vans) to have automatic emergency braking systems, which use]]></summary>
+        <content type="html"><![CDATA[In 2024, the National Highway Traffic Safety Administration (NHTSA) issued a new rule that requires light vehicles (like passenger cars and vans) to have automatic emergency braking systems, which use sensors to detect if a crash is imminent and automatically hit the brakes.]]></content>
+        <author>
+            <name>Brian Potter</name>
+        </author>
+        <category label="遠い分野"/>
+        <published>2026-12-31T13:02:34.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[My ten favorite Works in Progress essays from 2026 | The Works in Progress Newsletter]]></title>
+        <id>https://www.worksinprogress.news/p/ten-favorites-from-2026</id>
+        <link href="https://www.worksinprogress.news/p/ten-favorites-from-2026"/>
+        <updated>2026-12-29T18:36:03.000Z</updated>
+        <summary type="html"><![CDATA[Some of the Works in Progress essays I enjoyed the most this year: quicker buses, how Europe can grow, democracy’s next magic trick, and more.]]></summary>
+        <content type="html"><![CDATA[Some of the Works in Progress essays I enjoyed the most this year: quicker buses, how Europe can grow, democracy’s next magic trick, and more.]]></content>
+        <author>
+            <name>Sam Bowman</name>
+        </author>
+        <category label="遠い分野"/>
+        <published>2026-12-29T18:36:03.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[【特別編】「フレネミー」は「プレデター」ではない | 考える人]]></title>
+        <id>https://kangaeruhito.jp/article/764636</id>
+        <link href="https://kangaeruhito.jp/article/764636"/>
+        <updated>2026-12-27T23:00:58.000Z</updated>
+        <summary type="html"><![CDATA[「LINEが既読スルー」友人からの突然のサインに、「嫌われた？ でもなぜ？」と思い悩む。あるいは、仲の良かった友人と「もう会わない」そう決意して、自ら距離を置く――。友人関係をめぐって、そんなほろ苦い経験をしたことはありませんか？ 自らも友人との離別に苦しんだ経験のあるライターが、「いつ・どのようにして友達と別れたのか？」その経緯を20～80代の人々にインタビュー。「理由なきフェイドアウト」から「]]></summary>
+        <content type="html"><![CDATA[「LINEが既読スルー」友人からの突然のサインに、「嫌われた？ でもなぜ？」と思い悩む。あるいは、仲の良かった友人と「もう会わない」そう決意して、自ら距離を置く――。友人関係をめぐって、そんなほろ苦い経験をしたことはありませんか？ 自らも友人との離別に苦しんだ経験のあるライターが、「いつ・どのようにして友達と別れたのか？」その経緯を20～80代の人々にインタビュー。「理由なきフェイドアウト」から「いわくつきの絶交」まで、さまざまなケースを紹介。離別の後悔を晴らすかのごとく、「大人になってからの友人関係」を見つめ直します。]]></content>
+        <author>
+            <name>山野井春絵</name>
+        </author>
+        <category label="遠い分野"/>
+        <published>2026-12-27T23:00:58.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Top 10 Most Read Pieces from 2026 | The Public Domain Review]]></title>
+        <id>https://publicdomainreview.org/blog/2026/12/top-10-most-read-pieces-from-2026</id>
+        <link href="https://publicdomainreview.org/blog/2026/12/top-10-most-read-pieces-from-2026"/>
+        <updated>2026-12-27T09:49:00.000Z</updated>
+        <summary type="html"><![CDATA[From Renaissance dogs to magical study aids, a rundown of the ten most read pieces we published this year.]]></summary>
+        <content type="html"><![CDATA[From Renaissance dogs to magical study aids, a rundown of the ten most read pieces we published this year.]]></content>
+        <category label="遠い分野"/>
+        <published>2026-12-27T09:49:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Top Construction Physics Posts of 2026, and Suggest a Post Idea | Construction Physics]]></title>
+        <id>https://www.construction-physics.com/p/top-construction-physics-posts-of</id>
+        <link href="https://www.construction-physics.com/p/top-construction-physics-posts-of"/>
+        <updated>2026-12-26T13:37:13.000Z</updated>
+        <summary type="html"><![CDATA[Construction Physics is taking a brief holiday break from the normal reading list this week.]]></summary>
+        <content type="html"><![CDATA[Construction Physics is taking a brief holiday break from the normal reading list this week.]]></content>
+        <author>
+            <name>Brian Potter</name>
+        </author>
+        <category label="遠い分野"/>
+        <published>2026-12-26T13:37:13.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[【書籍未収録エピソード特別公開②】「ニューノーマル」の彼方に消えた仲良し家族 | 考える人]]></title>
+        <id>https://kangaeruhito.jp/article/764637</id>
+        <link href="https://kangaeruhito.jp/article/764637"/>
+        <updated>2026-12-25T21:00:56.000Z</updated>
+        <summary type="html"><![CDATA[「LINEが既読スルー」友人からの突然のサインに、「嫌われた？ でもなぜ？」と思い悩む。あるいは、仲の良かった友人と「もう会わない」そう決意して、自ら距離を置く――。友人関係をめぐって、そんなほろ苦い経験をしたことはありませんか？ 自らも友人との離別に苦しんだ経験のあるライターが、「いつ・どのようにして友達と別れたのか？」その経緯を20～80代の人々にインタビュー。「理由なきフェイドアウト」から「]]></summary>
+        <content type="html"><![CDATA[「LINEが既読スルー」友人からの突然のサインに、「嫌われた？ でもなぜ？」と思い悩む。あるいは、仲の良かった友人と「もう会わない」そう決意して、自ら距離を置く――。友人関係をめぐって、そんなほろ苦い経験をしたことはありませんか？ 自らも友人との離別に苦しんだ経験のあるライターが、「いつ・どのようにして友達と別れたのか？」その経緯を20～80代の人々にインタビュー。「理由なきフェイドアウト」から「いわくつきの絶交」まで、さまざまなケースを紹介。離別の後悔を晴らすかのごとく、「大人になってからの友人関係」を見つめ直します。]]></content>
+        <author>
+            <name>山野井春絵</name>
+        </author>
+        <category label="遠い分野"/>
+        <published>2026-12-25T21:00:56.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[前代未聞のスタンディングオベーション——「世紀の発見」の舞台裏 | 考える人]]></title>
+        <id>https://kangaeruhito.jp/trial/764601</id>
+        <link href="https://kangaeruhito.jp/trial/764601"/>
+        <updated>2026-12-24T21:00:13.000Z</updated>
+        <summary type="html"><![CDATA[宇宙から降り注ぐ素粒子などを観測する大型実験施設「カミオカンデ」が、2度のノーベル物理学賞につながったのはなぜなのか。雲をつかむような実験にもかかわらず、なぜ多額の予算をかけて建設することができたのか——。  その問いに、20年以上かけて向き合ってきた科学ジャーナリスト・古川雅子さんの著書『カミオカンデの奇跡 48年目の真実』が刊行されました。  最先端の研究に取り組む理論物理学者であり、カリフォ]]></summary>
+        <content type="html"><![CDATA[宇宙から降り注ぐ素粒子などを観測する大型実験施設「カミオカンデ」が、2度のノーベル物理学賞につながったのはなぜなのか。雲をつかむような実験にもかかわらず、なぜ多額の予算をかけて建設することができたのか——。  その問いに、20年以上かけて向き合ってきた科学ジャーナリスト・古川雅子さんの著書『カミオカンデの奇跡 48年目の真実』が刊行されました。  最先端の研究に取り組む理論物理学者であり、カリフォルニア大バークレー校教授の野村泰紀さんは、この本をどう読んだのか。  野村さんによる書評を掲載します。]]></content>
+        <author>
+            <name>野村泰紀</name>
+        </author>
+        <category label="遠い分野"/>
+        <published>2026-12-24T21:00:13.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Gatorville | Aeon | a world of ideas]]></title>
+        <id>urn:id:9250</id>
+        <link href="https://aeon.co/videos/on-an-alligator-sanctuary-two-siblings-feel-the-pangs-of-growing-up"/>
+        <updated>2026-12-24T11:01:00.000Z</updated>
+        <summary type="html"><![CDATA[As Lily enters her teens, she and her little brother Bodhi ponder their shifting bond and life beyond Colorado’s high desert]]></summary>
+        <content type="html"><![CDATA[As Lily enters her teens, she and her little brother Bodhi ponder their shifting bond and life beyond Colorado’s high desert]]></content>
+        <author>
+            <name>Aeon Video</name>
+        </author>
+        <category label="遠い分野"/>
+        <published>2026-12-24T11:01:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[What is a non-foolish risk? | Aeon | a world of ideas]]></title>
+        <id>urn:id:9284</id>
+        <link href="https://aeon.co/essays/to-flourish-you-need-the-right-theory-of-risk"/>
+        <updated>2026-12-24T11:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Everybody weighs up risks, whether trivial or life-changing. Here’s a radically better way to understand what risk is]]></summary>
+        <content type="html"><![CDATA[Everybody weighs up risks, whether trivial or life-changing. Here’s a radically better way to understand what risk is]]></content>
+        <author>
+            <name>Duncan Pritchard</name>
+        </author>
+        <category label="遠い分野"/>
+        <published>2026-12-24T11:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[The Year Mathematics Changed Forever | Quanta Magazine]]></title>
+        <id>https://www.quantamagazine.org/?p=170255</id>
+        <link href="https://www.quantamagazine.org/the-year-mathematics-changed-forever-20261223/"/>
+        <updated>2026-12-23T15:18:59.000Z</updated>
+        <summary type="html"><![CDATA[This year’s video recapping the biggest breakthroughs in mathematics had to race to keep up with a torrent of groundbreaking AI-powered proofs.]]></summary>
+        <content type="html"><![CDATA[This year’s video recapping the biggest breakthroughs in mathematics had to race to keep up with a torrent of groundbreaking AI-powered proofs.]]></content>
+        <author>
+            <name>Emily Buder</name>
+        </author>
+        <category label="遠い分野"/>
+        <category label="Mathematics"/>
+        <published>2026-12-23T15:18:59.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Is Technological Stagnation Behind Construction’s Poor Productivity? | Construction Physics]]></title>
+        <id>https://www.construction-physics.com/p/is-technological-stagnation-behind</id>
+        <link href="https://www.construction-physics.com/p/is-technological-stagnation-behind"/>
+        <updated>2026-12-23T14:03:49.000Z</updated>
+        <summary type="html"><![CDATA[A claim you often see when construction’s poor productivity record comes up is that construction technology is stagnant: that the tools and methods we use to put up buildings doesn’t seem to have chan]]></summary>
+        <content type="html"><![CDATA[A claim you often see when construction’s poor productivity record comes up is that construction technology is stagnant: that the tools and methods we use to put up buildings doesn’t seem to have changed much in decades.]]></content>
+        <author>
+            <name>Brian Potter</name>
+        </author>
+        <category label="遠い分野"/>
+        <published>2026-12-23T14:03:49.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Penny, here | Aeon | a world of ideas]]></title>
+        <id>urn:id:9280</id>
+        <link href="https://aeon.co/videos/life-itself-seems-a-long-mystical-poem-for-95-year-old-penny"/>
+        <updated>2026-12-23T11:01:00.000Z</updated>
+        <summary type="html"><![CDATA[On California’s wild coast, a free-spirited nonagenarian greets old age with Persian poetry and improvised piano]]></summary>
+        <content type="html"><![CDATA[On California’s wild coast, a free-spirited nonagenarian greets old age with Persian poetry and improvised piano]]></content>
+        <author>
+            <name>Aeon Video</name>
+        </author>
+        <category label="遠い分野"/>
+        <published>2026-12-23T11:01:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Why does England have green belts? | The Works in Progress Newsletter]]></title>
+        <id>https://www.worksinprogress.news/p/why-does-england-have-green-belts</id>
+        <link href="https://www.worksinprogress.news/p/why-does-england-have-green-belts"/>
+        <updated>2026-12-23T10:17:35.000Z</updated>
+        <summary type="html"><![CDATA[Urban England’s strangest feature is often attributed to a love of the countryside. But much of Europe shares its feelings without copying it.]]></summary>
+        <content type="html"><![CDATA[Urban England’s strangest feature is often attributed to a love of the countryside. But much of Europe shares its feelings without copying it.]]></content>
+        <author>
+            <name>Samuel Hughes</name>
+        </author>
+        <category label="遠い分野"/>
+        <published>2026-12-23T10:17:35.000Z</published>
+    </entry>
+</feed>

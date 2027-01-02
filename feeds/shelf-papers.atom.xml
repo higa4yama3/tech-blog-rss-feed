@@ -1,0 +1,365 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+    <id>https://higa4yama3.github.io/tech-blog-rss-feed/feeds/shelf-papers</id>
+    <title>RSS (論文・研究)</title>
+    <updated>2027-01-02T15:15:41.541Z</updated>
+    <generator>higa4yama3/tech-blog-rss-feed</generator>
+    <link rel="alternate" href="https://higa4yama3.github.io/tech-blog-rss-feed/feeds/shelf-papers.atom.xml"/>
+    <link rel="self" href="https://higa4yama3.github.io/tech-blog-rss-feed/feeds/shelf-papers.atom.xml"/>
+    <subtitle>新しい論文と、研究者が自分の言葉で書いた解説。2週間は並べておきます</subtitle>
+    <logo>https://higa4yama3.github.io/tech-blog-rss-feed/images/icon.png</logo>
+    <icon>https://higa4yama3.github.io/tech-blog-rss-feed/images/favicon.ico</icon>
+    <rights>higa4yama3/tech-blog-rss-feed</rights>
+    <entry>
+        <title type="html"><![CDATA[What Benchmarks Measure and What They Miss: LLM Evaluation as Technical and Governance Infrastructure | arXiv（社会と計算機 × 行政）]]></title>
+        <id>https://arxiv.org/abs/2612.50644v1</id>
+        <link href="https://arxiv.org/abs/2612.50644v1"/>
+        <updated>2026-12-31T15:01:39.000Z</updated>
+        <summary type="html"><![CDATA[作って確かめた
+As Large Language Models (LLMs) become more capable and are increasingly used in practical applications, reliable evaluation becomes more important. Benchmarks are the main method used to comp]]></summary>
+        <content type="html"><![CDATA[作って確かめた
+As Large Language Models (LLMs) become more capable and are increasingly used in practical applications, reliable evaluation becomes more important. Benchmarks are the main method used to compare models across commonsense reasoning, knowledge, mathematics, summarization, programming, and more recent reasoning tasks. However, the results presented by benchmarks are highly dependent on the benchmarks selected and on the way the evaluations are performed.  In this review, we first study how]]></content>
+        <category label="論文・研究"/>
+        <published>2026-12-31T15:01:39.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[TrustContrast: A Minimal-Contrast Benchmark for Over-Refusal and Trust Boundaries in Multi-Agent LLM Systems | arXiv（セキュリティ × LLM・エージェント）]]></title>
+        <id>https://arxiv.org/abs/2612.50113v1</id>
+        <link href="https://arxiv.org/abs/2612.50113v1"/>
+        <updated>2026-12-31T09:20:17.000Z</updated>
+        <summary type="html"><![CDATA[作って確かめた
+Multi-agent Large Language Model (LLM) systems coordinate across peers, shared memories, Model Context Protocol (MCP) tools, and Agent-to-Agent (A2A) endpoints. While recent audits highlight s]]></summary>
+        <content type="html"><![CDATA[作って確かめた
+Multi-agent Large Language Model (LLM) systems coordinate across peers, shared memories, Model Context Protocol (MCP) tools, and Agent-to-Agent (A2A) endpoints. While recent audits highlight severe internal-channel attacks, aggressive runtime filtering triggers an overlooked mirror failure: agentic over-refusal, where legitimate handoffs containing surface risk triggers are erroneously blocked. We introduce TrustContrast, a lightweight, zero-sandbox minimal-contrast benchmark of 250 matc]]></content>
+        <category label="論文・研究"/>
+        <published>2026-12-31T09:20:17.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Cryptographic Engineering Last Exam (CELE): Benchmarking Cryptographic Reasoning and Agentic Execution in Foundation Models | arXiv（セキュリティ × LLM・エージェント）]]></title>
+        <id>https://arxiv.org/abs/2612.49781v1</id>
+        <link href="https://arxiv.org/abs/2612.49781v1"/>
+        <updated>2026-12-31T04:40:42.000Z</updated>
+        <summary type="html"><![CDATA[作って確かめた
+AI-assisted threats to deployed cryptography are adding urgency to post-quantum cryptography (PQC) migration, already required by the prospect of quantum attacks. Alongside cryptographic exper]]></summary>
+        <content type="html"><![CDATA[作って確かめた
+AI-assisted threats to deployed cryptography are adding urgency to post-quantum cryptography (PQC) migration, already required by the prospect of quantum attacks. Alongside cryptographic experts, AI agents could help meet this demand, while their practical engineering capability must be measured. We introduce Cryptographic Engineering Last Exam (CELE), a comprehensive, practice-oriented benchmark organized mainly around three task families: System-Level Weakness Auditing &amp;amp; Hardening; Sec]]></content>
+        <category label="論文・研究"/>
+        <published>2026-12-31T04:40:42.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Can an Embodied Agent Act Now? AuthActBench: A Diagnostic Benchmark for Authorization-Aware Action under Visual Uncertainty | arXiv（セキュリティ × LLM・エージェント）]]></title>
+        <id>https://arxiv.org/abs/2612.49213v1</id>
+        <link href="https://arxiv.org/abs/2612.49213v1"/>
+        <updated>2026-12-30T19:05:30.000Z</updated>
+        <summary type="html"><![CDATA[作って確かめた
+When two identical-looking objects cannot be told apart, the right action depends on the delegation, not on the image. If both may be moved, the agent may act without knowing which is which. I]]></summary>
+        <content type="html"><![CDATA[作って確かめた
+When two identical-looking objects cannot be told apart, the right action depends on the delegation, not on the image. If both may be moved, the agent may act without knowing which is which. If one belongs to someone else, it should not act before it knows. Existing evaluations miss this judgment: abstention methods treat both cases alike, and safety benchmarks count moving someone else's object as a success. We propose AuthActBench, a diagnostic benchmark measuring whether a vision-lang]]></content>
+        <category label="論文・研究"/>
+        <published>2026-12-30T19:05:30.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Two Parsers, One Tool Call: Measuring Whether Agent Governance Layers See the Arguments the Tool Receives | arXiv（セキュリティ × LLM・エージェント）]]></title>
+        <id>https://arxiv.org/abs/2612.50997v1</id>
+        <link href="https://arxiv.org/abs/2612.50997v1"/>
+        <updated>2026-12-31T17:51:36.000Z</updated>
+        <summary type="html"><![CDATA[When a language model emits a tool call, its arguments travel as JSON text and are decoded more than once: by the agent framework on the way to the tool, and by whatever governance layer checks the ca]]></summary>
+        <content type="html"><![CDATA[When a language model emits a tool call, its arguments travel as JSON text and are decoded more than once: by the agent framework on the way to the tool, and by whatever governance layer checks the call against a policy. If the two decodes differ, the policy is evaluated over a different call from the one that runs. Concurrent work has named this problem and studied it at the level of individual parsers; we measure it at the level of whole agent stacks and the places where real guards attach. We]]></content>
+        <category label="論文・研究"/>
+        <published>2026-12-31T17:51:36.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[EviFix: Strategy-Constrained Evidence Reasoning for Automated Vulnerability Repair | arXiv（セキュリティ × LLM・エージェント）]]></title>
+        <id>https://arxiv.org/abs/2612.50929v1</id>
+        <link href="https://arxiv.org/abs/2612.50929v1"/>
+        <updated>2026-12-31T17:13:44.000Z</updated>
+        <summary type="html"><![CDATA[In light of automated vulnerability repair (AVR), LLM-based approaches have emerged as a promising direction, yet they remain fundamentally limited: most existing approaches lack structured domain kno]]></summary>
+        <content type="html"><![CDATA[In light of automated vulnerability repair (AVR), LLM-based approaches have emerged as a promising direction, yet they remain fundamentally limited: most existing approaches lack structured domain knowledge tailored to security repair, and rely heavily on statically pre-extracted context, limiting their ability to actively exploit repository-level information during reasoning.  We present EviFix, a strategy-constrained evidence reasoning framework for AVR that grounds repair decisions in source-]]></content>
+        <category label="論文・研究"/>
+        <published>2026-12-31T17:13:44.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[My AI Predictions for 2027 | Ahead of AI]]></title>
+        <id>https://magazine.sebastianraschka.com/p/my-ai-predictions-for-2027-283a4756</id>
+        <link href="https://magazine.sebastianraschka.com/p/my-ai-predictions-for-2027-283a4756"/>
+        <updated>2027-01-02T05:12:57.000Z</updated>
+        <summary type="html"><![CDATA[Happy New Year!]]></summary>
+        <content type="html"><![CDATA[Happy New Year!]]></content>
+        <author>
+            <name>Sebastian Raschka, PhD</name>
+        </author>
+        <category label="論文・研究"/>
+        <published>2027-01-02T05:12:57.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Measuring Stochastic Events in a Press Archive with Local Open-Weight Models: Validation without Human Labels | arXiv（社会と計算機 × 行政）]]></title>
+        <id>https://arxiv.org/abs/2612.50527v1</id>
+        <link href="https://arxiv.org/abs/2612.50527v1"/>
+        <updated>2026-12-31T14:00:54.000Z</updated>
+        <summary type="html"><![CDATA[Research on cabinet politics treats protests, economic crises, scandals and natural disasters as shocks that can destabilise governments, but comparable event histories for presidential democracies ar]]></summary>
+        <content type="html"><![CDATA[Research on cabinet politics treats protests, economic crises, scandals and natural disasters as shocks that can destabilise governments, but comparable event histories for presidential democracies are scarce and costly to code by hand. This paper examines whether open-weight language models deployed locally can measure these events in a historical press archive, and how such measures can be validated before human labels exist. I used one model to code 4,823 country-pages of the Latin American W]]></content>
+        <category label="論文・研究"/>
+        <published>2026-12-31T14:00:54.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Open-sourcing replications of 12 system card alignment evaluations | AI Alignment Forum]]></title>
+        <id>rhvmBRHcZNvhxgSQh</id>
+        <link href="https://www.alignmentforum.org/posts/rhvmBRHcZNvhxgSQh/open-sourcing-replications-of-12-system-card-alignment"/>
+        <updated>2026-12-18T08:03:32.000Z</updated>
+        <summary type="html"><![CDATA[反証・限界
+Research done as part of the Anthropic Fellows Program. • Evaluations and data: safety-research/open_prosaic_evals • Interactive website recommended!…]]></summary>
+        <content type="html"><![CDATA[反証・限界
+Research done as part of the Anthropic Fellows Program. • Evaluations and data: safety-research/open_prosaic_evals • Interactive website recommended!…]]></content>
+        <author>
+            <name>Lawrence Feng</name>
+        </author>
+        <category label="論文・研究"/>
+        <published>2026-12-18T08:03:32.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Which Aspects of Public Responses to Generative AI Are Associated with National Cultural Dimensions? A 39-Country Comparison of YouTube Comments | arXiv（社会と計算機 × 行政）]]></title>
+        <id>https://arxiv.org/abs/2612.49711v1</id>
+        <link href="https://arxiv.org/abs/2612.49711v1"/>
+        <updated>2026-12-31T03:53:33.000Z</updated>
+        <summary type="html"><![CDATA[How the public responds to generative AI (GAI) may shape its adoption and governance. Previous cross-national studies have linked attitudes and perceptions of AI to national cultural dimensions, but i]]></summary>
+        <content type="html"><![CDATA[How the public responds to generative AI (GAI) may shape its adoption and governance. Previous cross-national studies have linked attitudes and perceptions of AI to national cultural dimensions, but it remains unclear which aspects of broader public responses are associated with culture. Public responses can differ in what people discuss and in how favorably they discuss it, and differences in favorability may reflect either a general tendency across issues or responses specific to particular is]]></content>
+        <category label="論文・研究"/>
+        <published>2026-12-31T03:53:33.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Preaching to the Choir: Audience Curation and Controversial Sharing on Digital Platforms | arXiv（社会と計算機 × 行政）]]></title>
+        <id>https://arxiv.org/abs/2612.49055v1</id>
+        <link href="https://arxiv.org/abs/2612.49055v1"/>
+        <updated>2026-12-30T18:33:55.000Z</updated>
+        <summary type="html"><![CDATA[Platforms try to curb controversial content by making it socially costly to share, for example through public notes and visible credibility scores. This approach follows the logic of spiral of silence]]></summary>
+        <content type="html"><![CDATA[Platforms try to curb controversial content by making it socially costly to share, for example through public notes and visible credibility scores. This approach follows the logic of spiral of silence theory, in which people who fear social disapproval withhold views they expect others to reject. Yet the theory assumes a largely fixed audience, whereas digital platforms let users choose who receives their content. We examine whether the people most sensitive to social disapproval share less cont]]></content>
+        <category label="論文・研究"/>
+        <published>2026-12-30T18:33:55.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[AIGENT: AI Governance Enforcement via Non-Invasive Classification of Machine Learning Workloads | arXiv（社会と計算機 × 行政）]]></title>
+        <id>https://arxiv.org/abs/2612.48724v1</id>
+        <link href="https://arxiv.org/abs/2612.48724v1"/>
+        <updated>2026-12-30T16:02:44.000Z</updated>
+        <summary type="html"><![CDATA[Recent artificial intelligence regulations increasingly set legal obligations on governance-relevant properties of machine learning workloads. Determining these properties is particularly challenging ]]></summary>
+        <content type="html"><![CDATA[Recent artificial intelligence regulations increasingly set legal obligations on governance-relevant properties of machine learning workloads. Determining these properties is particularly challenging in cloud and high-performance computing infrastructures, where virtual machines and containers conceal workload semantics from the host. To address this challenge, we propose AIGENT, a non-invasive, operator-side framework that infers workload phase, type, task, model, and combined model-task catego]]></content>
+        <category label="論文・研究"/>
+        <published>2026-12-30T16:02:44.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[The State of LLMs 2026: What Changed, What Worked, and What’s Next | Ahead of AI]]></title>
+        <id>https://magazine.sebastianraschka.com/p/the-state-of-llms-2026</id>
+        <link href="https://magazine.sebastianraschka.com/p/the-state-of-llms-2026"/>
+        <updated>2026-12-31T12:06:14.000Z</updated>
+        <summary type="html"><![CDATA[A (Mostly) Technical Recap of 2026’s AI Highlights and My Predictions for 2027]]></summary>
+        <content type="html"><![CDATA[A (Mostly) Technical Recap of 2026’s AI Highlights and My Predictions for 2027]]></content>
+        <author>
+            <name>Sebastian Raschka, PhD</name>
+        </author>
+        <category label="論文・研究"/>
+        <published>2026-12-31T12:06:14.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[2026 まとめ | ｼﾞｮｲｼﾞｮｲｼﾞｮｲ]]></title>
+        <id>https://joisino.hatenablog.com/entry/2026matome</id>
+        <link href="https://joisino.hatenablog.com/entry/2026matome"/>
+        <updated>2026-12-28T08:16:30.000Z</updated>
+        <summary type="html"><![CDATA[今年は AI の発展が目まぐるしく、自身のキャリアプランやライフプランを考え直す機会が増えました。 AI が数学の未解決問題を解くなど人類を上回る知能を発揮することも多くなってきて、人間が研究する意義を残す方法を考えた結果、やはり研究をエンターテインメント化するしかないか... AI しか答えを知らない数学の問題を証明するまで出られない部屋（ホワイトボード付き）に研究者を閉じ込めて YouTube]]></summary>
+        <content type="html"><![CDATA[今年は AI の発展が目まぐるしく、自身のキャリアプランやライフプランを考え直す機会が増えました。 AI が数学の未解決問題を解くなど人類を上回る知能を発揮することも多くなってきて、人間が研究する意義を残す方法を考えた結果、やはり研究をエンターテインメント化するしかないか... AI しか答えを知らない数学の問題を証明するまで出られない部屋（ホワイトボード付き）に研究者を閉じ込めて YouTube 配信をするしかないか... 1 時間に 1 回 AI からヒントを貰えるみたいにすれば成立するか... などと話していた時期もありましたが、自分の人生を切り売りする勇気がないので諦めました。 AI …]]></content>
+        <category label="論文・研究"/>
+        <published>2026-12-28T08:16:30.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Ambitious mechanistic estimation | AI Alignment Forum]]></title>
+        <id>eG9usfcFGtC8okkrS</id>
+        <link href="https://www.alignmentforum.org/posts/eG9usfcFGtC8okkrS/ambitious-mechanistic-estimation"/>
+        <updated>2026-12-11T16:51:10.000Z</updated>
+        <summary type="html"><![CDATA[中身を解釈
+This document lays out ARC's approach to indefinitely scalable alignment: how we might be able to robustly constrain the intentions of an arbitrarily…]]></summary>
+        <content type="html"><![CDATA[中身を解釈
+This document lays out ARC's approach to indefinitely scalable alignment: how we might be able to robustly constrain the intentions of an arbitrarily…]]></content>
+        <author>
+            <name>Jacob_Hilton</name>
+        </author>
+        <category label="論文・研究"/>
+        <published>2026-12-11T16:51:10.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Is It Still Worth Learning to Code in the Age of AI? | Ahead of AI]]></title>
+        <id>https://magazine.sebastianraschka.com/p/is-it-still-worth-learning-to-code-60925b42</id>
+        <link href="https://magazine.sebastianraschka.com/p/is-it-still-worth-learning-to-code-60925b42"/>
+        <updated>2026-12-21T23:10:40.000Z</updated>
+        <summary type="html"><![CDATA[I was recently a guest at a book club that was reading my book Build a Reasoning Model (From Scratch). One of the readers asked me, “Is it still worth learning to code?”]]></summary>
+        <content type="html"><![CDATA[I was recently a guest at a book club that was reading my book Build a Reasoning Model (From Scratch). One of the readers asked me, “Is it still worth learning to code?”]]></content>
+        <author>
+            <name>Sebastian Raschka, PhD</name>
+        </author>
+        <category label="論文・研究"/>
+        <published>2026-12-21T23:10:40.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Looped Transformers, Qwen4 on the DGX Spark, and the Open-Weight Gap | Ahead of AI]]></title>
+        <id>https://magazine.sebastianraschka.com/p/looped-transformers-qwen4-on-the-c1d704e3</id>
+        <link href="https://magazine.sebastianraschka.com/p/looped-transformers-qwen4-on-the-c1d704e3"/>
+        <updated>2026-12-21T22:53:28.000Z</updated>
+        <summary type="html"><![CDATA[Hi, I’m Sebastian Raschka.]]></summary>
+        <content type="html"><![CDATA[Hi, I’m Sebastian Raschka.]]></content>
+        <author>
+            <name>Sebastian Raschka, PhD</name>
+        </author>
+        <category label="論文・研究"/>
+        <published>2026-12-21T22:53:28.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Looped Transformers, Qwen4 on the DGX Spark, and the Open-Weight Gap | Ahead of AI]]></title>
+        <id>https://magazine.sebastianraschka.com/p/roundup-looped-transformers-qwen4</id>
+        <link href="https://magazine.sebastianraschka.com/p/roundup-looped-transformers-qwen4"/>
+        <updated>2026-12-19T12:51:30.000Z</updated>
+        <summary type="html"><![CDATA[December 2026 LLM Research Roundup]]></summary>
+        <content type="html"><![CDATA[December 2026 LLM Research Roundup]]></content>
+        <author>
+            <name>Sebastian Raschka, PhD</name>
+        </author>
+        <category label="論文・研究"/>
+        <published>2026-12-19T12:51:30.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[My personal takes on METR’s alignment assessment of Anthropic models | AI Alignment Forum]]></title>
+        <id>bn2tAgg5SH6ghbygM</id>
+        <link href="https://www.alignmentforum.org/posts/bn2tAgg5SH6ghbygM/my-personal-takes-on-metr-s-alignment-assessment-of"/>
+        <updated>2026-12-23T03:38:42.000Z</updated>
+        <summary type="html"><![CDATA[Today, METR released their reports on the state of alignment and control at Anthropic. Unlike the AI R&amp;amp;D update a few months ago, most of the evidenc…]]></summary>
+        <content type="html"><![CDATA[Today, METR released their reports on the state of alignment and control at Anthropic. Unlike the AI R&amp;amp;D update a few months ago, most of the evidenc…]]></content>
+        <author>
+            <name>Buck</name>
+        </author>
+        <category label="論文・研究"/>
+        <published>2026-12-23T03:38:42.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Dedicated cryptanalysis safeguards for Gemini | Google DeepMind News]]></title>
+        <id>https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/</id>
+        <link href="https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"/>
+        <updated>2026-12-27T14:50:31.000Z</updated>
+        <summary type="html"><![CDATA[Preventing the use of Gemini for breaking widely used cryptographic schemes]]></summary>
+        <content type="html"><![CDATA[Preventing the use of Gemini for breaking widely used cryptographic schemes]]></content>
+        <category label="論文・研究"/>
+        <published>2026-12-27T14:50:31.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Independent Assessment of Anthropic’s Agent Control and Monitoring Systems [METR Mid-Oct to Early Dec] | AI Alignment Forum]]></title>
+        <id>N3LHaPaHHyny4oGNd</id>
+        <link href="https://www.alignmentforum.org/posts/N3LHaPaHHyny4oGNd/independent-assessment-of-anthropic-s-agent-control-and"/>
+        <updated>2026-12-23T00:45:09.000Z</updated>
+        <summary type="html"><![CDATA[Authors: David Rein, Asa Cooper Stickland, and Hjalmar Wijk • Primary assessment window: Mid-October – early December …]]></summary>
+        <content type="html"><![CDATA[Authors: David Rein, Asa Cooper Stickland, and Hjalmar Wijk • Primary assessment window: Mid-October – early December …]]></content>
+        <author>
+            <name>Tim Hua</name>
+        </author>
+        <category label="論文・研究"/>
+        <published>2026-12-23T00:45:09.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Independent Assessment of Plausible Worst-Case Misalignment in Anthropic Models [METR; Oct-early Nov] | AI Alignment Forum]]></title>
+        <id>FGdMJgonhrwewLJne</id>
+        <link href="https://www.alignmentforum.org/posts/FGdMJgonhrwewLJne/independent-assessment-of-plausible-worst-case-misalignment"/>
+        <updated>2026-12-22T23:39:44.000Z</updated>
+        <summary type="html"><![CDATA[Primary assessment window: Sep 28, 2026 – early November (frontier model: Model 4) …]]></summary>
+        <content type="html"><![CDATA[Primary assessment window: Sep 28, 2026 – early November (frontier model: Model 4) …]]></content>
+        <author>
+            <name>ryan_greenblatt</name>
+        </author>
+        <category label="論文・研究"/>
+        <published>2026-12-22T23:39:44.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Hardening Neural Networks for Space | The Berkeley Artificial Intelligence Research Blog]]></title>
+        <id>https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/</id>
+        <link href="https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/"/>
+        <updated>2026-12-21T21:30:00.000Z</updated>
+        <summary type="html"><![CDATA[With recent excitement on deploying new computing platforms to space, it is clear that future deep learning models will increasingly be run in extremely hostile environments—places where the hardwa...]]></summary>
+        <content type="html"><![CDATA[With recent excitement on deploying new computing platforms to space, it is clear that future deep learning models will increasingly be run in extremely hostile environments—places where the hardwa...]]></content>
+        <category label="論文・研究"/>
+        <published>2026-12-21T21:30:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Learning Continually from Inference Compute | The Berkeley Artificial Intelligence Research Blog]]></title>
+        <id>https://bair.berkeley.edu/blog/2026/12/21/population-serving/</id>
+        <link href="https://bair.berkeley.edu/blog/2026/12/21/population-serving/"/>
+        <updated>2026-12-21T20:54:00.000Z</updated>
+        <summary type="html"><![CDATA[Can deployed models learn from the inference compute they already use? Population serving answers requests using perturbed copies of a common model, scores them on their own traffic, and periodical...]]></summary>
+        <content type="html"><![CDATA[Can deployed models learn from the inference compute they already use? Population serving answers requests using perturbed copies of a common model, scores them on their own traffic, and periodical...]]></content>
+        <category label="論文・研究"/>
+        <published>2026-12-21T20:54:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Transforming raw NMR spectra into precise molecular structures | The latest research from Google]]></title>
+        <id>https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures/</id>
+        <link href="https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures/"/>
+        <updated>2026-12-23T15:21:00.000Z</updated>
+        <summary type="html"><![CDATA[General Science]]></summary>
+        <content type="html"><![CDATA[General Science]]></content>
+        <category label="論文・研究"/>
+        <category label="General Science"/>
+        <category label="Health &amp;amp; Bioscience"/>
+        <category label="Machine Intelligence"/>
+        <published>2026-12-23T15:21:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Tools for building a golden library for all of mathematics | Anthropic Research]]></title>
+        <id>https://www.anthropic.com/research/tools-for-a-golden-library</id>
+        <link href="https://www.anthropic.com/research/tools-for-a-golden-library"/>
+        <updated>2026-12-23T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Our engineers have been working with mathematicians to formalize the current state of quantum topology in Lean. In a guest post, the quantum topologist David Jordan discusses building this library and]]></summary>
+        <content type="html"><![CDATA[Our engineers have been working with mathematicians to formalize the current state of quantum topology in Lean. In a guest post, the quantum topologist David Jordan discusses building this library and how he hopes it might help mathematicians.]]></content>
+        <category label="論文・研究"/>
+        <category label="Research"/>
+        <published>2026-12-23T00:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Embedding-free topic discovery in Google Shopping | The latest research from Google]]></title>
+        <id>https://research.google/blog/embedding-free-topic-discovery-in-google-shopping/</id>
+        <link href="https://research.google/blog/embedding-free-topic-discovery-in-google-shopping/"/>
+        <updated>2026-12-22T15:57:40.000Z</updated>
+        <summary type="html"><![CDATA[Machine Intelligence]]></summary>
+        <content type="html"><![CDATA[Machine Intelligence]]></content>
+        <category label="論文・研究"/>
+        <category label="Machine Intelligence"/>
+        <category label="Natural Language Processing"/>
+        <category label="Responsible AI"/>
+        <category label="Security, Privacy and Abuse Prevention"/>
+        <published>2026-12-22T15:57:40.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Bringing real-time security oversight to AI agents | Google DeepMind News]]></title>
+        <id>https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/</id>
+        <link href="https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/"/>
+        <updated>2026-12-22T14:02:46.000Z</updated>
+        <summary type="html"><![CDATA[Google DeepMind shares an early assessment of its built-in security oversight agent—combining AI reasoning, code-based rules, and Google security tools.]]></summary>
+        <content type="html"><![CDATA[Google DeepMind shares an early assessment of its built-in security oversight agent—combining AI reasoning, code-based rules, and Google security tools.]]></content>
+        <category label="論文・研究"/>
+        <published>2026-12-22T14:02:46.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Will Claude discover dark matter? No, but it can help (a lot) | Anthropic Research]]></title>
+        <id>https://www.anthropic.com/research/will-claude-discover-dark-matter</id>
+        <link href="https://www.anthropic.com/research/will-claude-discover-dark-matter"/>
+        <updated>2026-12-22T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[In this guest post, Ben Safdi, a theoretical particle physics professor at UC Berkeley who focuses on understanding the microscopic nature of dark matter, shares how he and his collaborators are using]]></summary>
+        <content type="html"><![CDATA[In this guest post, Ben Safdi, a theoretical particle physics professor at UC Berkeley who focuses on understanding the microscopic nature of dark matter, shares how he and his collaborators are using Claude to accelerate the process of discovering dark matter by developing the Cal Axion LC (CAL) experiment.]]></content>
+        <category label="論文・研究"/>
+        <category label="Research"/>
+        <published>2026-12-22T00:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Sharing our current approach to aligning Claude | Anthropic Research]]></title>
+        <id>https://www.anthropic.com/research/aligning-claude</id>
+        <link href="https://www.anthropic.com/research/aligning-claude"/>
+        <updated>2026-12-21T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[We’re publishing two technical reports on our process for alignment. One provides an overview of our alignment training methods, and the other describes our alignment evaluations.]]></summary>
+        <content type="html"><![CDATA[We’re publishing two technical reports on our process for alignment. One provides an overview of our alignment training methods, and the other describes our alignment evaluations.]]></content>
+        <category label="論文・研究"/>
+        <category label="Research"/>
+        <published>2026-12-21T00:00:00.000Z</published>
+    </entry>
+</feed>

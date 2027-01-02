@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+    <id>https://higa4yama3.github.io/tech-blog-rss-feed/feeds/picks</id>
+    <title>RSS (今日)</title>
+    <updated>2027-01-02T15:15:41.552Z</updated>
+    <generator>higa4yama3/tech-blog-rss-feed</generator>
+    <link rel="alternate" href="https://higa4yama3.github.io/tech-blog-rss-feed/feeds/picks.atom.xml"/>
+    <link rel="self" href="https://higa4yama3.github.io/tech-blog-rss-feed/feeds/picks.atom.xml"/>
+    <subtitle>毎日、棚ごとに1本ずつ。新しい記事のなかった棚は空けています</subtitle>
+    <logo>https://higa4yama3.github.io/tech-blog-rss-feed/images/icon.png</logo>
+    <icon>https://higa4yama3.github.io/tech-blog-rss-feed/images/favicon.ico</icon>
+    <rights>higa4yama3/tech-blog-rss-feed</rights>
+    <entry>
+        <title type="html"><![CDATA[[論文・研究] My AI Predictions for 2027 | Ahead of AI]]></title>
+        <id>https://magazine.sebastianraschka.com/p/my-ai-predictions-for-2027-283a4756</id>
+        <link href="https://magazine.sebastianraschka.com/p/my-ai-predictions-for-2027-283a4756"/>
+        <updated>2027-01-02T05:12:57.000Z</updated>
+        <summary type="html"><![CDATA[Happy New Year!]]></summary>
+        <content type="html"><![CDATA[Happy New Year!]]></content>
+        <author>
+            <name>Sebastian Raschka, PhD</name>
+        </author>
+        <category label="論文・研究"/>
+        <published>2027-01-02T05:12:57.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[[行政・政策] 古川デジタル大臣の令和9年 年頭所感を掲載しました | デジタル庁 新着・更新]]></title>
+        <id>2b9f7414-e38a-4026-832c-41a5a6a5d204</id>
+        <link href="https://www.digital.go.jp/press/6c805abb-81b4-46e6-bdb6-cf3216dd28e1"/>
+        <updated>2027-01-01T01:53:00.000Z</updated>
+        <summary type="html"><![CDATA[デジタル庁は、デジタル社会形成の司令塔として、未来志向のDX（デジタル・トランスフォーメーション）を大胆に推進し、デジタル時代の官民のインフラを一気呵成に作り上げることを目指します。]]></summary>
+        <content type="html"><![CDATA[デジタル庁は、デジタル社会形成の司令塔として、未来志向のDX（デジタル・トランスフォーメーション）を大胆に推進し、デジタル時代の官民のインフラを一気呵成に作り上げることを目指します。]]></content>
+        <author>
+            <name>デジタル庁</name>
+        </author>
+        <category label="行政・政策"/>
+        <category label="報道発表"/>
+        <published>2027-01-01T01:53:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[[遠い分野] Reading List 01/02/27 | Construction Physics]]></title>
+        <id>https://www.construction-physics.com/p/reading-list-010227</id>
+        <link href="https://www.construction-physics.com/p/reading-list-010227"/>
+        <updated>2027-01-02T13:01:58.000Z</updated>
+        <summary type="html"><![CDATA[China’s lab-grown diamond dominance, banning Chinese cars in the US, small nuclear reactors getting bigger, Japan’s infrastructure time bomb, and more.]]></summary>
+        <content type="html"><![CDATA[China’s lab-grown diamond dominance, banning Chinese cars in the US, small nuclear reactors getting bigger, Japan’s infrastructure time bomb, and more.]]></content>
+        <author>
+            <name>Brian Potter</name>
+        </author>
+        <category label="遠い分野"/>
+        <published>2027-01-02T13:01:58.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[[遠い分野] Under the Right Conditions, Swamps Can Take on a Rainbow-Colored Tinge | Nautilus]]></title>
+        <id>https://nautil.us/?p=1288124</id>
+        <link href="https://nautil.us/under-the-right-conditions-swamps-can-take-on-a-rainbow-colored-tinge-1288124/"/>
+        <updated>2027-01-02T13:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Here’s the science behind the phenomenon]]></summary>
+        <content type="html"><![CDATA[Here’s the science behind the phenomenon]]></content>
+        <author>
+            <name>David Nield</name>
+        </author>
+        <category label="遠い分野"/>
+        <category label="Geoscience"/>
+        <published>2027-01-02T13:00:00.000Z</published>
+    </entry>
+</feed>
